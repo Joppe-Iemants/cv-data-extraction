@@ -2,14 +2,9 @@
 
 from collections import Counter
 
+from ..categories import CATEGORIES
 from .matching import align
 from .normalization import link_identity, normalized
-
-CATEGORIES = (
-    "personal_information", "work_experience", "projects", "education",
-    "skills", "languages", "certifications", "training"
-)
-
 
 COUNTS = ("correct", "missing", "incorrect", "unexpected")
 

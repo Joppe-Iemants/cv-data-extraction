@@ -9,7 +9,8 @@ from pydantic import ValidationError
 
 from ...schemas import RawCV
 from ...storage import save_json
-from .scoring import CATEGORIES, COUNTS, evaluate, metrics
+from ..categories import CATEGORIES
+from .scoring import COUNTS, evaluate, metrics
 from ...extraction.registry import STAGE_METHODS
 
 VERSION = "1.5"

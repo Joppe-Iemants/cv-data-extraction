@@ -12,7 +12,7 @@ RESULTS_DIR = ROOT / "evaluation" / "llm_results"
 
 def _score_attempt(run_id, cv_id, repetition, pair):
     destination = RESULTS_DIR / run_id / "documents" / cv_id / f"repeat_{repetition:03d}.json"
-    scores, timing = judge_cv(pair.reference, pair.extraction)
+    scores, explanations, timing = judge_cv(pair.reference, pair.extraction)
     applicable_scores = [score for score in scores.values() if score is not None]
     overall_score = round(mean(applicable_scores), 2) if applicable_scores else None
     save_json(destination, {
@@ -22,6 +22,7 @@ def _score_attempt(run_id, cv_id, repetition, pair):
         "document_id": cv_id,
         "repetition": repetition,
         "category_scores": scores,
+        "explanations": explanations,
         "overall_score": overall_score,
         "metrics": timing,
     })
