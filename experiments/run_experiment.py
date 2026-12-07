@@ -1,5 +1,4 @@
 import argparse
-import hashlib
 import json
 import platform
 import subprocess
@@ -16,10 +15,6 @@ from cv_extraction.monitoring.reporting import build_document_summaries
 from cv_extraction.monitoring.hardware import capture_hardware
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-
-
-def file_hash(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
 def git_output(*arguments):
@@ -125,21 +120,17 @@ def prepare_config(config_path: Path) -> dict:
             config["inputs"].append({
                 "id": document["id"],
                 "file": path.relative_to(PROJECT_ROOT).as_posix(),
-                "sha256": file_hash(path)
             })
 
     if not config["inputs"]:
         raise ValueError("No documents were selected.")
 
-    # Check if the pdf content changed during rerun from original run.
+    # Check that every selected PDF is available.
     for document in config["inputs"]:
         path = PROJECT_ROOT / document["file"]
 
         if not path.is_file():
             raise FileNotFoundError(f"Required rerun PDF is missing: {document['id']} at {path}")
-        
-        if file_hash(path) != document["sha256"]:
-            raise ValueError(f"PDF contents changed for {document['id']}: {path}")
 
     return config
 

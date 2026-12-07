@@ -15,7 +15,6 @@
   "extraction_status": "error",
   "prediction_source": "repair",
   "prediction_path": "data/archived_runs/20261102T162158_c9b0de83/documents/CV020/repeat_001/repair/extraction.json",
-  "prediction_sha256": "414796c412c97df8e30d7e31051b2cb4b8f33187af0edc5163483dbfecfee183",
   "json_valid": true,
   "schema_valid": true,
   "categories": {

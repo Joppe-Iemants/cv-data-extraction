@@ -1,8 +1,5 @@
 {
   "model": "qwen3:8b",
-  "prompt_sha256": "6a4303e7200fd8b0e1a1a91dd30fff9519cceee1846093638921e2edeb98c91c",
-  "reference_sha256": "75da1aa0be8c8d4a29633c087532caa12a9f0f9a1d5d8a9c8fc54bbb721b78af",
-  "prediction_sha256": "053c5d014f5d9a7d85089698cf988ec3e7cebe7f0748e1d1e94675edac52d27c",
   "prediction_source": "original",
   "run_id": "20261029T215235_8e602a1a",
   "document_id": "CV002",

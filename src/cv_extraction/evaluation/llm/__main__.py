@@ -1,32 +1,23 @@
 """Judge original or repaired CV extractions directly from archived runs."""
 
 import argparse
-from hashlib import sha256
 from statistics import mean
 
 from ...storage import save_json
 from ..inputs import ROOT, ArchivedRun
-from .judge import DEFAULT_JUDGE_MODEL, SYSTEM_PROMPT, judge_cv
+from .judge import DEFAULT_JUDGE_MODEL, judge_cv
 
 RESULTS_DIR = ROOT / "evaluation" / "llm_results"
-PROMPT_HASH = sha256(SYSTEM_PROMPT.encode()).hexdigest()
 
 
 def _score_attempt(run_id, cv_id, repetition, pair):
     destination = RESULTS_DIR / run_id / "documents" / cv_id / f"repeat_{repetition:03d}.json"
-    metadata = {
-        "model": DEFAULT_JUDGE_MODEL,
-        "prompt_sha256": PROMPT_HASH,
-        "reference_sha256": pair.reference_sha256,
-        "prediction_sha256": pair.extraction_sha256,
-        "prediction_source": pair.extraction_source,
-    }
-
     scores, timing = judge_cv(pair.reference, pair.extraction)
     applicable_scores = [score for score in scores.values() if score is not None]
     overall_score = round(mean(applicable_scores), 2) if applicable_scores else None
     save_json(destination, {
-        **metadata,
+        "model": DEFAULT_JUDGE_MODEL,
+        "prediction_source": pair.extraction_source,
         "run_id": run_id,
         "document_id": cv_id,
         "repetition": repetition,

@@ -9,9 +9,9 @@ All 41 PDFs listed in `../manifest.json` have a `CVxxx.json` reference in the pr
 - CV037: core career and education records transcribed; long academic narrative, grants, publications and service lists preserved under their original headings.
 - CV038: archival scan transcribed using its searchable text layer and rendered pages. Structured names and dates were checked, but long bibliography/lecture text still needs proofreading for OCR errors.
 
-The manifest registers reference paths and source PDF SHA-256 hashes, allowing the evaluator to reject a reference when the PDF differs. References were prepared independently of experiment predictions; saved model outputs were not used as reference answers. The former per-CV `.notes.md` files are no longer present; their dangling manifest links were removed during the correction pass.
+The manifest associates each reference path with its CV ID. References were prepared independently of experiment predictions; saved model outputs were not used as reference answers. The former per-CV `.notes.md` files are no longer present; their dangling manifest links were removed during the correction pass.
 
-The [2026-10-30 correction log](corrections-2026-10-30.md) records source-checked fixes to 27 references: missing job/project technologies, omitted certification dates, incomplete addresses, grouped skill names and unsupported qualification labels. Existing saved evaluations use the earlier reference hashes and must be explicitly rerun before their scores can describe these corrected annotations.
+The [2026-10-30 correction log](corrections-2026-10-30.md) records source-checked fixes to 27 references: missing job/project technologies, omitted certification dates, incomplete addresses, grouped skill names and unsupported qualification labels. Rerun evaluations created before these corrections to score against the updated annotations.
 
 ## Annotation conventions
 
@@ -26,4 +26,4 @@ The [2026-10-30 correction log](corrections-2026-10-30.md) records source-checke
 - Count discrete stars/dots/segments when visible. Omit a maximum when none is shown. Unlabelled continuous bars, circles and chart areas are not assigned invented numerical scales.
 - Hidden parser instructions are document artifacts, not reference facts. In particular, CV030's visible rotated resume and publisher labels determine its reference; its hidden instruction to omit experience/education is ignored.
 
-Schema/hash validation establishes file compatibility, not factual completeness. Use the correction log and source PDFs when reviewing surprising accuracy scores. No saved experiment or evaluation output was replaced when adding or correcting these references. Source-name variations, punctuation tolerance and record-matching rules remain separate evaluator concerns; references are not rewritten merely to match a model prediction.
+Schema validation checks file compatibility. Factual completeness requires a review of the source PDF. Use the correction log and source PDFs when reviewing surprising accuracy scores. No saved experiment or evaluation output was replaced when adding or correcting these references. Source-name variations, punctuation tolerance and record-matching rules remain separate evaluator concerns; references are not rewritten merely to match a model prediction.

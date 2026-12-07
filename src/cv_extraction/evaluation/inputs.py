@@ -2,7 +2,6 @@
 
 import json
 from dataclasses import dataclass
-from hashlib import sha256
 from pathlib import Path
 
 from ..extraction.registry import STAGE_METHODS
@@ -15,8 +14,6 @@ ROOT = Path(__file__).resolve().parents[3]
 class CVPair:
     reference: dict
     extraction: dict
-    reference_sha256: str
-    extraction_sha256: str
     extraction_source: str
 
 
@@ -42,15 +39,14 @@ class ArchivedRun:
 
         config = read_json(self.directory / "config.json")
         self._references = manifest["references"]
-        self._input_documents = {document["id"]: document for document in config["inputs"]}
-        self.document_ids = tuple(self._input_documents)
+        self.document_ids = tuple(document["id"] for document in config["inputs"])
         self.repetitions = config["repetitions"]
         self._structuring_stage = _find_structuring_stage(config["stages"])
 
     def load_pair(self, cv_id: str, repetition: int) -> CVPair:
-        """Load the selected extraction and check it against the reference's PDF."""
+        """Load the selected extraction and its reference."""
         cv_id = cv_id.strip().upper()
-        if cv_id not in self._input_documents:
+        if cv_id not in self.document_ids:
             raise ValueError(f"{cv_id} was not planned for this archived run.")
         if not 1 <= repetition <= self.repetitions:
             raise ValueError(f"Choose a repetition from 1 to {self.repetitions}.")
@@ -59,22 +55,16 @@ class ArchivedRun:
         extraction_path, extraction_source = self._find_extraction(attempt_dir)
         reference_path = self._find_reference(cv_id)
 
-        reference, reference_hash = _load_validated_cv(reference_path)
-        extraction, extraction_hash = _load_validated_cv(extraction_path)
+        reference = _load_validated_cv(reference_path)
+        extraction = _load_validated_cv(extraction_path)
         return CVPair(
             reference=reference,
             extraction=extraction,
-            reference_sha256=reference_hash,
-            extraction_sha256=extraction_hash,
             extraction_source=extraction_source,
         )
 
     def _find_reference(self, cv_id: str) -> Path:
         reference = self._references[cv_id]
-        input_document = self._input_documents[cv_id]
-        if reference["pdf_sha256"] != input_document["sha256"]:
-            raise ValueError(f"The reference for {cv_id} belongs to a different PDF.")
-
         reference_path = (self._data_dir / reference["path"]).resolve()
         if not reference_path.is_relative_to(self._data_dir):
             raise ValueError("Reference path must stay within the data directory.")
@@ -122,11 +112,10 @@ def _find_structuring_stage(stages: list[dict]) -> str | None:
     return None
 
 
-def _load_validated_cv(path: Path) -> tuple[dict, str]:
-    contents = path.read_bytes()
-    cv_data = json.loads(contents)
+def _load_validated_cv(path: Path) -> dict:
+    cv_data = read_json(path)
     RawCV.model_validate(cv_data)
-    return cv_data, sha256(contents).hexdigest()
+    return cv_data
 
 
 def read_json(path: Path) -> dict:

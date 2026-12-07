@@ -15,7 +15,6 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261029T215235_8e602a1a/documents/CV019/repeat_004/structure_cv/extraction.json",
-  "prediction_sha256": "e9ec9d69cfcf5dc5e8bb722144fdd4ce2046d86375366a2945dffeadca487716",
   "json_valid": true,
   "schema_valid": true,
   "categories": {

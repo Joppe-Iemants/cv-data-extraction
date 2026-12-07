@@ -2,7 +2,6 @@
 
 from collections import Counter
 from datetime import datetime, timezone
-import hashlib
 import json
 from pathlib import Path
 
@@ -13,15 +12,11 @@ from ...storage import save_json
 from .scoring import CATEGORIES, COUNTS, evaluate, metrics
 from ...extraction.registry import STAGE_METHODS
 
-VERSION = "1.4"
+VERSION = "1.5"
 ROOT = Path(__file__).resolve().parents[4]
 
 def read_json(path):
     return json.loads(path.read_text(encoding="utf-8-sig"))
-
-
-def sha256(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
 def resolve_run(root, manifest, run_id):
@@ -75,8 +70,6 @@ def evaluate_run(root, run_id, overwrite=False):
         reference, reference_error = None, None
         if not entry or not ref_path.exists():
             reference_error = "missing_reference"
-        elif entry.get("pdf_sha256") != document["sha256"]:
-            reference_error = "reference_source_mismatch"
         else:
             try:
                 reference = RawCV.model_validate(read_json(ref_path))
@@ -84,8 +77,7 @@ def evaluate_run(root, run_id, overwrite=False):
                 reference_error = "invalid_reference"
                 references[cv_id] = {"error": str(error)}
         if ref_path.exists():
-            references.setdefault(cv_id, {}).update({"path": str(ref_path.relative_to(root)),
-                "sha256": sha256(ref_path)})
+            references.setdefault(cv_id, {})["path"] = str(ref_path.relative_to(root))
         for repetition in range(1, config["repetitions"] + 1):
             attempt = run_dir / "documents" / cv_id / f"repeat_{repetition:03d}"
             report = {"document_id": cv_id, "repetition": repetition, "overall": None}
@@ -102,7 +94,6 @@ def evaluate_run(root, run_id, overwrite=False):
             else:
                 report["prediction_source"] = "repair" if repair_path else "original"
                 report["prediction_path"] = prediction_path.relative_to(root).as_posix()
-                report["prediction_sha256"] = sha256(prediction_path)
                 try:
                     raw = read_json(prediction_path)
                     report["json_valid"] = True
@@ -126,12 +117,7 @@ def evaluate_run(root, run_id, overwrite=False):
             for category in CATEGORIES:
                 category_totals[category].update({key: report["categories"][category][key] for key in COUNTS})
     settings = {"source_run_id": run_id, "source_path": str(run_dir.relative_to(root)),
-                "source_config_sha256": sha256(config_path), "evaluator_version": VERSION,
-                "evaluator_files_sha256": {
-                    name: sha256(Path(__file__).with_name(name))
-                    for name in ("runner.py", "scoring.py", "matching.py", "normalization.py")
-                },
-                "schema_sha256": sha256(Path(__file__).parents[2] / "schemas.py"),
+                "evaluator_version": VERSION,
                 "evaluated_at_utc": datetime.now(timezone.utc).isoformat(),
                 "references": references, "run_description": manifest.get("archived_runs", {}).get(run_id)}
     summary = {"run_id": run_id, "attempt_count": len(reports),
