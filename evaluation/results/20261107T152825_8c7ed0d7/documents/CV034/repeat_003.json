@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261107T152825_8c7ed0d7/documents/CV034/repeat_003/structure_cv/extraction.json",
-  "prediction_sha256": "e08b9dbe7e4362b095705457d10f3cb708fc6fc30cfac923a69a995255c0fedc",
+  "prediction_sha256": "058c4a645a043aa7228ffc777c4c90054bc91b7ea5c02b9fb6d3b3e9f8b06916",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -376,26 +376,6 @@
   ],
   "matching_review_required": false,
   "matching_warnings": [],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 1,
-    "expected_facts": 0,
-    "predicted_facts": 1,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -436,22 +416,18 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "AWARDS AND RECOGNITION.",
             "text": "Recognized by a Chicago business journal as one of the city's notable young defense attorneys\nNamed to a regional legal publication's list of leading white collar defense attorneys"
           },
           {
-            "source_pages": [],
             "heading": "NOTABLE MATTERS",
             "text": "Healthcare fraud investigation referenced above remains the highest-exposure matter resolved by the practice to date, avoiding criminal charges for 3 individual physicians through a negotiated civil resolution following an 11-month investigation. Coordinated parallel SEC and DOJ proceedings for a corporate client facing simultaneous civil and criminal exposure, resulting in a negotiated non-prosecution agreement after extensive cooperation credit negotiations with both agencies. Represented an individual client in a federal securities fraud grand jury investigation that concluded in a declination without indictment after an 8-month engagement, a result the client’s subsequent civil litigation counsel described as having materially strengthened their negotiating position in a related shareholder suit."
           },
           {
-            "source_pages": [],
             "heading": "PROFESSIONAL AFFILIATIONS",
             "text": "National Association of Criminal Defense Lawyers, member since 2016. Federal Bar Association, Chicago Chapter. Occasional CLE presenter, Illinois State Bar Association white collar practice section, 2020 to present."
           },
           {
-            "source_pages": [],
             "heading": "SPEAKING ENGAGEMENTS & COMMUNITY INVOLVEMENT",
             "text": "Presented on voluntary self-disclosure risk tradeoffs at the Illinois State Bar Association’s White Collar practice CLE series, most recently 2023. Guest panelist, a regional corporate compliance officers’ association annual conference, invited 2022, speaking on parallel civil-criminal proceedings strategy. Provides pro bono consultation, informally and on an as-needed basis, to a nonprofit legal clinic serving small business owners facing regulatory inquiry."
           }

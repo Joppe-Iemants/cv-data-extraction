@@ -15,7 +15,7 @@
   "extraction_status": "error",
   "prediction_source": "repair",
   "prediction_path": "data/archived_runs/20261102T093112_9fe8ecbf/documents/CV024/repeat_003/repair/extraction.json",
-  "prediction_sha256": "94aa9b8e262990eb0e9d88ee2637e846d6f41404fe01e34c0f30b66459ffa237",
+  "prediction_sha256": "b57b283167637616202c3f2ddf680a6cbefc807b485359fc2e0257d00462d6a3",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -238,158 +238,6 @@
   ],
   "matching_review_required": false,
   "matching_warnings": [],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 23,
-    "expected_facts": 0,
-    "predicted_facts": 23,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "work_experience[4->4].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[3->3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[4->4].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[5->5].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[6->6].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[7->7].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[8->8].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[9->9].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[10->10].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[11->11].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[12->12].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[13->13].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[14->14].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "languages[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[3].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -470,27 +318,22 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "Welcome to RenderCV",
             "text": "RenderCV reads a CV written in a YAML file, and generates a PDF with professional typography.\nEach section title is arbitrary.\nYou can choose any of the 9 entry types for each section.\nMarkdown syntax is supported everywhere. This is bold, italic, and link."
           },
           {
-            "source_pages": [],
             "heading": "Publications",
             "text": "Sparse Mixture-of-Experts at Scale: Efficient Routing for Trillion-Parameter Models July 2023\nJohn Doe, Sarah Williams, David Park\n10.1234/neurips.2023.1234 (NeurIPS 2023)\nNeural Architecture Search via Differentiable Pruning Dec 2022\nJames Liu, John Doe\n10.1234/neurips.2022.5678 (NeurIPS 2022, Spotlight)\nMulti-Agent Reinforcement Learning with Emergent Communication July 2022\nMaria Garcia, John Doe, Tom Anderson\n10.1234/icml.2022.9012 (ICML 2022)\nOn-Device Model Compression via Learned Quantization May 2021\nJohn Doe, Kevin Wu\n10.1234/iclr.2021.3456 (ICLR 2021, Best Paper Award)"
           },
           {
-            "source_pages": [],
             "heading": "Selected Honors",
             "text": "• MIT Technology Review 35 Under 35 Innovators (2024)\n• Forbes 30 Under 30 in Enterprise Technology (2024)\n• ACM Doctoral Dissertation Award Honorable Mention (2023)\n• Google PhD Fellowship in Machine Learning (2020 – 2023)\n• Fulbright Scholarship for Graduate Studies (2018)"
           },
           {
-            "source_pages": [],
             "heading": "Patents",
             "text": "1. Adaptive Quantization for Neural Network Inference on Edge Devices (US Patent 11,234,567)\n2. Dynamic Sparsity Patterns for Efficient Transformer Attention (US Patent 11,345,678)\n3. Hardware-Aware Neural Architecture Search Method (US Patent 11,456,789)"
           },
           {
-            "source_pages": [],
             "heading": "Invited Talks",
             "text": "4. Scaling Laws for Efficient Inference — Stanford HAI Symposium (2024)\n3. Building AI Infrastructure for the Next Decade — TechCrunch Disrupt (2024)\n2. From Research to Production: Lessons in ML Systems — NeurIPS Workshop (2023)\n1. Efficient Deep Learning: A Practitioner’s Perspective — Google Tech Talk (2022)"
           }
@@ -577,30 +420,18 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [
-              1
-            ],
             "heading": "Publications",
             "text": "Sparse Mixture-of-Experts at Scale: Efficient Routing for Trillion-Parameter Models\nJohn Doe, Sarah Williams, David Park\n10.1234/neurips.2023.1234 (NeurIPS 2023)\nNeural Architecture Search via Differentiable Pruning\nJames Liu, John Doe\n10.1234/neurips.2022.5678 (NeurIPS 2022, Spotlight)\nMulti-Agent Reinforcement Learning with Emergent Communication\nMaria Garcia, John Doe, Tom Anderson\n10.1234/icml.2022.9012 (ICML 2022)\nOn-Device Model Compression via Learned Quantization\nJohn Doe, Kevin Wu\n10.1234/iclr.2021.3456 (ICLR 2021, Best Paper Award)"
           },
           {
-            "source_pages": [
-              1
-            ],
             "heading": "Selected Honors",
             "text": "MIT Technology Review 35 Under 35 Innovators (2024)\nForbes 30 Under 30 in Enterprise Technology (2024)\nACM Doctoral Dissertation Award Honorable Mention (2023)\nGoogle PhD Fellowship in Machine Learning (2020 – 2023)\nFulbright Scholarship for Graduate Studies (2018)"
           },
           {
-            "source_pages": [
-              1
-            ],
             "heading": "Patents",
             "text": "1. Adaptive Quantization for Neural Network Inference on Edge Devices (US Patent 11,234,567)\n2. Dynamic Sparsity Patterns for Efficient Transformer Attention (US Patent 11,345,678)\n3. Hardware-Aware Neural Architecture Search Method (US Patent 11,456,789)"
           },
           {
-            "source_pages": [
-              2
-            ],
             "heading": "Invited Talks",
             "text": "1. Efficient Deep Learning: A Practitioner’s Perspective – Google Tech Talk (2022)\n2. From Research to Production: Lessons in ML Systems – NeurIPS Workshop (2023)\n3. Building AI Infrastructure for the Next Decade – TechCrunch Disrupt (2024)\n4. Scaling Laws for Efficient Inference – Stanford HAI Symposium (2024)"
           }

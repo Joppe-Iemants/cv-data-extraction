@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261107T152825_8c7ed0d7/documents/CV009/repeat_002/structure_cv/extraction.json",
-  "prediction_sha256": "8c0e6827e38ba2853a19e80ff06bcccbf34faf6deb418a37e942274a6af051db",
+  "prediction_sha256": "4779a08e2e607610d3b793c4886989c08bc29e8cf21bd0e6a3fcb7c6de572557",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -359,86 +359,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 11,
-    "expected_facts": 0,
-    "predicted_facts": 11,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 9,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 9,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 9,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 9,
-        "count": 1
-      },
-      {
-        "path": "work_experience[3->3].source_pages",
-        "result": "unexpected",
-        "page": 9,
-        "count": 1
-      },
-      {
-        "path": "work_experience[4->4].source_pages",
-        "result": "unexpected",
-        "page": 9,
-        "count": 1
-      },
-      {
-        "path": "projects[0->1].source_pages",
-        "result": "unexpected",
-        "page": 9,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 9,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:2].source_pages",
-        "result": "unexpected",
-        "page": 9,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 9,
-        "count": 1
-      },
-      {
-        "path": "education[2->1].source_pages",
-        "result": "unexpected",
-        "page": 9,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -450,12 +370,10 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "EXPERIENCE AND EDUCATION",
             "text": "10/2020 Meteor Impact Conference\n5/2016 Startup Weekend\n9/2013 DELFI Conference"
           },
           {
-            "source_pages": [],
             "heading": "ACTVITIES",
             "text": "7 years of participation at Global Game Jam\nIn my freetime I read lots of news and help others on Stackoverflow. Via bodyweight training I keep my body and mind in balance.\nStackoverflow\nNews\nFitness\nGame Dev"
           }
@@ -546,12 +464,10 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "In my freetime | read lots of news and help others on Stackoverflow. Via body-weight training | keep my body and mind in balance. Fitness of participation at Game Dev"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Events\n\n10/2020 Meteor Impact Conference\n\n9/2016 Software Engineer @UB\n\n5/2016 Startup Weekend\n\n7/2015 M.Sc. Graduation\n\n11/2014 IT Consultant @We4IT\n\nJavascript (a\n\nBlaze (ls\n\nMeir TA Currently, | develop re 9/2013 DELFI Conference\n\naltine apps with Me-\n\nBootstrap teor and Blaze.\n\nMongoDB iii Formerly | worked with 11/2012 Master Project - PriMA\n\nHTML/CSS TAS\n\nLalex 1/2012 Scientific Employee @UB\n\n6/2011 PM Training\n\n| regularly use Me- Webstorm Git Sourcetree Linux Office\n\n6/2010 Student Assistant @UB\n\n5/2009 Semester Abroad\n\nACTVITIES\n\nIn my freetime | read lots Stackoverflow 10/2007 Bachelor Studies\n\nN\n\nbody- ews\n\nweight training | keep my .\n\nbody and mind in balance. Fitness\n\nof participation at Game Dev"
           }

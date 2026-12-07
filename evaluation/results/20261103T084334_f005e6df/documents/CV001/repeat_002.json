@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261103T084334_f005e6df/documents/CV001/repeat_002/structure_cv/extraction.json",
-  "prediction_sha256": "5d26f7a71a839d0f24c83111c98c6a107bfd28b19f912fe55eaed804da1d4a89",
+  "prediction_sha256": "104b568a858801fe591b1d6dc3b5cccc73e14733631850883f9dd713f9baa588",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -335,50 +335,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 5,
-    "expected_facts": 0,
-    "predicted_facts": 5,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -424,27 +380,22 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "A DAY OF MY LIFE",
             "text": "Doughnut chart with five labeled segments. No numeric values or units are printed.\nSleep, beautiful sleep\nHopeful novelist by night\nDaytime job\nSports and relaxation\nSpending time with family"
           },
           {
-            "source_pages": [],
             "heading": "MOST PROUD OF",
             "text": "Fantastic Achievement\nand some details about it\nAnother achievement\nmore details about it of course\nAnother achievement\nmore details about it of course"
           },
           {
-            "source_pages": [],
             "heading": "MY LIFE PHILOSOPHY",
             "text": "“Something smart or heartfelt, preferably in one sentence.”"
           },
           {
-            "source_pages": [],
             "heading": "PUBLICATIONS",
             "text": "E. Someone and T. Lim, A Fictional Research. Somewhere, Some Place, 2010.\nL. T. Wong and E. Someone, “A non-existant paper,” Journal of Carrying On, vol. 12, 2011.\nL. T. Lim, E. Someone, and A. Other, “A study into fireside storytelling,” Journal of Carrying On, vol. 7, 2008.\nE. Someone and L. T. Lim, “Another paper something something,” in Proceedings of the 72nd AmaZing Conference, Far Far Away, 2013."
           },
           {
-            "source_pages": [],
             "heading": "REFEREES",
             "text": "Prof. Alpha Beta\nInstitute\na.beta@university.edu\nAddress Line 1\nAddress Line 2\n\nProf. Gamma Delta\nInstitute\ng.delta@university.edu\nAddress Line 1\nAddress Line 2"
           }
@@ -482,37 +433,30 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "A DAY OF MY LIFE\n\n       Hopeful  nov\n           elist  b y   night:\n\n                  Sleep,\n           beautifu l sleep:\n\nDaytime\n\nSports an d  relaxation:\n\nSpending tim\ne wi th          family"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "MY LIFE PHILOSOPHY\n\n“Something smart or heartfelt, prefer-\nably in one sentence.”"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "MOST PROUD OF\n\n\faTrophyFantastic Achievement    and some details about it\n\n\faHeartbeatAnother achievement    more details about it of course\n\n\faHeartbeatAnother achievement    more details about it of course"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "STRENGTHS\n\n Hard-working   Eye for detail\n\nMotivator & Leader"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "EDUCATION\n\nPh.D. in Your Discipline\n\nYour University\n\n  Date: Sept 2002 – June 2006\n\nThesis title: Wonderful Research\n\nM.Sc. in Your Discipline\n\nYour University\n\n  Date: Sept 2001 – June 2002\n\nB.Sc. in Your Discipline\n\nStanford University\n\n  Date: Sept 1998 – June 2001"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "PUBLICATIONS\n\n  \faBookBooks\n\n•  E. Someone and T. Lim, A Fictional Research. Somewhere, Some\n   Place, 2010.\n\n\n   \faFileJournal Articles\n\n•  L. T. Wong and E. Someone, “A non-existant paper,” Journal of\n   Carrying On, vol. 12, 2011.\n\n•  L. T. Lim, E. Someone, and A. Other, “A study into ﬁreside story-\n    telling,” Journal of Carrying On, vol. 7, 2008.\n\n\faUsersConference Proceedings\n\n•  E. Someone and L. T. Lim, “Another paper something something,”\n   in Proceedings of the 72nd AmaZing Conference, Far Far Away,\n  2013."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "REFEREES\n\n\nProf. Alpha Beta\n@  Institute\n\n#  a.beta@university.edu\n\nAddress Line 1\nAddress Line 2\n\n\nProf. Gamma Delta\n@  Institute\n\n#  g.delta@university.edu\n\nAddress Line 1\nAddress Line 2"
           }

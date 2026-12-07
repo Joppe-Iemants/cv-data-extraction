@@ -15,7 +15,7 @@
   "extraction_status": "error",
   "prediction_source": "repair",
   "prediction_path": "data/archived_runs/20261102T093112_9fe8ecbf/documents/CV011/repeat_001/repair/extraction.json",
-  "prediction_sha256": "39861ae29e32cf8798bea1afef72a04116f90ad031131b02d669e5adc4d3f4fb",
+  "prediction_sha256": "bd84fbd01f3251c6504aefb13561d012ea81e1054109147369b23f8c6fcc0bc1",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -670,19 +670,6 @@
   ],
   "matching_review_required": false,
   "matching_warnings": [],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 0,
-    "expected_facts": 0,
-    "predicted_facts": 0,
-    "precision": null,
-    "recall": null,
-    "f1": null,
-    "differences": []
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -743,7 +730,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "ACTIVITES",
             "text": "Tutoriels\nActualités Tech\nJeux Cérébrale\nSport\n8 repos publique dans mon Compte GitHub"
           }
@@ -804,27 +790,22 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "COMPETENCES",
             "text": "La plus grande partie de ma contribution à mon travail se situe dans le domaine du développement et maintenance informatique."
           },
           {
-            "source_pages": [],
             "heading": "SOFTWARE PROGRAMS",
             "text": "PyCharm\nMD\nCLion\nTerminal\nProteus\ngit"
           },
           {
-            "source_pages": [],
             "heading": "OS",
             "text": "Windows\nmacOS"
           },
           {
-            "source_pages": [],
             "heading": "DEVELOPPEMENT INFORMATIQUE",
             "text": "J'utilise régulièrement pour mes projets de développement PyCharm et CLion comme IDE, et j'utilise pour la capture schématique et la simulation Proteus CAD.\nActuellement, je développe des applications en temps réel avec Python, et crée une interface graphique avec tkinter, et extrait du script 'file.py' un fichier exécutable par pyinstaller en utilisant auto py to exe."
           },
           {
-            "source_pages": [],
             "heading": "ACTIVITES",
             "text": "Tutoriels\nActualités Tech\nJeux Cérébrale\nSport\nParfois les dominantes activités que je pratique est de naviguer sur internet à la recherche de nouvelles sur le monde d'informatique et entraine sur tous les tutoriels qui m'intéresse.\n8 repos publique dans mon Compte GitHub"
           }

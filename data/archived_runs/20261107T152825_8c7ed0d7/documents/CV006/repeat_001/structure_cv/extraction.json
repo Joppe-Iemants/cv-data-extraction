@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "Jan Kiister",
     "headline": null,
     "emails": [
@@ -18,9 +15,6 @@
   "summary": "JAN | KUSTER a a | am a digital media graduate (M.Sc.) with project ex-»Status: — Fullstack JS Engineer, MSc. Digital Media, Consultant) Fields: Project Management, Software Development, Consulting experience in educational research as well as in the private sector. During my studies | focused on e-assessment software and moved over to b2b software for IBM Notes Domino. Currently | develop and evaluate the next generation learning management system with Meteor based on an extensive nursing curriculum for healthcare education. | also love fitness, martial arts, videogames, news and Sci-Fi series.» Tech: Meteor, Javascript, Bootstrap, Mongodb, Git, Webstorm, Sourcetree, Terminal» Loves: Global Game Jam, Sci-Fi series, Stackoverflow, Fitness and Martial Arts",
   "work_experience": [
     {
-      "source_pages": [
-        1
-      ],
       "employer": "University of Bremen",
       "role": "Fullstack Javascript Engineer",
       "client": null,
@@ -37,9 +31,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "We4lT GmbH Bremen",
       "role": "IT Consultant for IBM XPages and Notes Domino",
       "client": null,
@@ -56,9 +47,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "University of Bremen",
       "role": "Scientific Employee / Software Development",
       "client": null,
@@ -75,9 +63,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Getog Consulting",
       "role": "Project Management Simulation Training",
       "client": null,
@@ -94,9 +79,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "otulea.uni-bremen.de",
       "role": "Student Assistant / Programmer",
       "client": null,
@@ -115,9 +97,6 @@
   ],
   "projects": [
     {
-      "source_pages": [
-        1
-      ],
       "name": "Master Project - PriMA",
       "organization": "University of Bremen",
       "client": null,
@@ -134,9 +113,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "Master Thesis: Seri Automated Scoring in Technology Based Assessment",
       "organization": "University of Bremen",
       "client": null,
@@ -154,9 +130,6 @@
   ],
   "education": [
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Bremen",
       "qualification": "M.Sc. Digital Media",
       "dates": {
@@ -169,9 +142,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Bremen",
       "qualification": "Master Project - PriMA",
       "dates": {
@@ -185,9 +155,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Bremen",
       "qualification": "Master Studies Digital Media",
       "dates": {
@@ -201,9 +168,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Melbourne",
       "qualification": "Semester Abroad",
       "dates": {
@@ -217,9 +181,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Bremen",
       "qualification": "Bachelor Studies Digital Media",
       "dates": {
@@ -235,7 +196,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Meteor",
       "proficiency": {
         "text": "Fluent",
@@ -248,7 +208,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Javascript",
       "proficiency": {
         "text": "Fluent",
@@ -261,7 +220,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Bootstrap",
       "proficiency": {
         "text": "Fluent",
@@ -274,7 +232,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Mongodb",
       "proficiency": {
         "text": "Fluent",
@@ -287,7 +244,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Git",
       "proficiency": {
         "text": "Fluent",
@@ -300,7 +256,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Webstorm",
       "proficiency": {
         "text": "Fluent",
@@ -313,7 +268,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Sourcetree",
       "proficiency": {
         "text": "Fluent",
@@ -326,7 +280,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Terminal",
       "proficiency": {
         "text": "Fluent",
@@ -341,7 +294,6 @@
   ],
   "languages": [
     {
-      "source_pages": [],
       "name": "English",
       "proficiency": {
         "text": "Fluent",
@@ -358,7 +310,6 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "» Loves: Global Game Jam, Sci-Fi series, Stackoverflow, Fitness and Martial Arts"
     }

@@ -1,6 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [],
     "full_name": "Debarghya Das",
     "headline": null,
     "emails": [
@@ -44,9 +43,6 @@
   "summary": null,
   "work_experience": [
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Facebook",
       "role": "Software Engineer",
       "client": null,
@@ -60,9 +56,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Coursera",
       "role": "KPCB Fellow + Software Engineering Intern",
       "client": null,
@@ -80,9 +73,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Google",
       "role": "Software Engineering Intern",
       "client": null,
@@ -99,9 +89,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Phabricator",
       "role": "Open Source Contributor & Team Leader",
       "client": null,
@@ -122,9 +109,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        1
-      ],
       "institution": "Cornell University",
       "qualification": "MEng in Computer Science",
       "dates": {
@@ -137,9 +121,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "Cornell University",
       "qualification": "BS in Computer Science",
       "dates": {
@@ -156,9 +137,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "La Martiniere for Boys",
       "qualification": "Grad.",
       "dates": {
@@ -173,97 +151,81 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Java",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Shell",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Python",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Javascript",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "OCaml",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Matlab",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Rails",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "ETEX",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "C++",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "CSS",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "PHP",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Assembly",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "AS3",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "iOS",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Android",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "MySQL",
       "proficiency": null,
       "details": []
@@ -274,37 +236,30 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": "EDUCATION",
       "text": "CORNELL UNIVERSITY\nMEng in Computer Science\nDec 2014 | Ithaca, NY\n\nCORNELL UNIVERSITY\nBS in Computer Science\nMay 2014 | Ithaca, NY\nCollege of Engineering\nMagna Cum Laude\nCum. GPA: 3.83 / 4.0\nMajor GPA: 3.9 / 4.0\n\nLA MARTINIERE FOR BOYS\nGrad. May 2011 Kolkata, India"
     },
     {
-      "source_pages": [],
       "heading": "EXPERIENCE",
       "text": "FACEBOOK | SOFTWARE ENGINEER\nJan 2015 - Present | New York, NY\n\nCOURSERA | KPCB FELLOW + SOFTWARE ENGINEERING INTERN\nJune 2014 - Sep 2014 | Mountain View, CA\n• 52 out of 2500 applicants chosen to be a KPCB Fellow 2014.\n• Led and shipped Yoda - the admin interface for the new Phoenix platform.\n• Full-stack developer - Wrote and reviewed code for JS using Backbone, Jade, Stylus and Require and Scala using Play\n\nGOOGLE | SOFTWARE ENGINEERING INTERN\nMay 2013 - Aug 2013 | Mountain View, CA\n• Worked on the YouTube Captions team, in Javascript and Python to plan, to design and develop the full stack to add and edit Automatic Speech Recognition captions.\n• Created a backbone.js-like framework for the Captions editor.\n\nPHABRICATOR | OPEN SOURCE CONTRIBUTOR & TEAM LEADER\nJan 2013 - May 2013 | Palo Alto, CA & Ithaca, NY\n• Phabricator is used daily by Facebook, Dropbox, Quora, Asana and more.\n• I created the Meme generator and more in PHP and Shell.\n• Led a team from MIT, Cornell, IC London and UHelsinki for the project."
     },
     {
-      "source_pages": [],
       "heading": "LINKS",
       "text": "Facebook://dd\nGithub://deedydas\nLinkedIn://debarghyadas\nYouTube://DeedyDash007\nTwitter://@Deebarghya-Das\nQuora://Debarghya-Das"
     },
     {
-      "source_pages": [],
       "heading": "COURSEWORK",
       "text": "GRADUATE\nAdvanced Machine Learning\nOpen Source Software Engineering\nAdvanced Interactive Graphics\nCompilers & Practicum\nCloud Computing\nEvolving Computation\nDefending Computer Networks\nMachine Learning\n\nUNDERGRADUATE\nInformation Retrieval\nOperating Systems\nArtificial Intelligence + Practicum\nFunctional Programming\nComputer Graphics + Practicum (Research Asst. & Teaching Asst 2x)\nUnix Tools and Scripting"
     },
     {
-      "source_pages": [],
       "heading": "RESEARCH",
       "text": "CORNELL ROBOT LEARNING LAB | RESEARCHER\nJan 2014 - Jan 2015 | Ithaca, NY\nWorked with Ashesh Jain and Prof Ashutosh Saxena to create PlanIt, a tool which learns from large scale user preference feedback to plan robot trajectories in human environments.\n\nCORNELL PHONETICS LAB | HEAD UNDERGRADUATE RESEARCHER\nMar 2012 - May 2013 | Ithaca, NY\nLed the development of QuickTongue, the first ever breakthrough tongue-controlled game with Prof Sam Tilsen to aid in Linguistics research."
     },
     {
-      "source_pages": [],
       "heading": "AWARDS",
       "text": "2014 top 52/2500 KPCB Engineering Fellow\n2014 1st/50 Microsoft Coding Competition, Cornell\n2013 National Jump Trading Challenge Finalist\n2013 7th/120 CS 3410 Cache Race Bot Tournament\n2012 2nd/150 CS 3110 Biannual Intra-Class Bot Tournament\n2011 National Indian National Mathematics Olympiad (INMO) Finalist"
     },
     {
-      "source_pages": [],
       "heading": "PUBLICATIONS",
       "text": "[1] A. Jain, D. Das, and A. Saxena. PlanIt: A crowdsourcing approach for learning to plan paths from large scale preference feedback. Tech Report, ICRA, in press.\n[2] S. Tilsen, D. Das, and B. McKee. Real-time articulatory biofeedback with electromagnetic articulography. Linguistics Vanguard, in press."
     }

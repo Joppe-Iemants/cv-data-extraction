@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261029T215235_8e602a1a/documents/CV018/repeat_001/structure_cv/extraction.json",
-  "prediction_sha256": "6d9b3456f938240955171904e3db3587898087e278c34697d422c978b1be5523",
+  "prediction_sha256": "973f20a7b454f717324043585b6084b242d31f890c465c1a24bc59447e313e75",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -425,38 +425,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 3,
-    "expected_facts": 0,
-    "predicted_facts": 3,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -532,17 +500,14 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "Publications",
             "text": "S. Petridis, J. Shen, D. Cetin, and M. Pantic, “Visual-Only Recognition of Normal, Whispered and Silent Speech”, in 2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Apr. 2018, pp. 6219–6223."
           },
           {
-            "source_pages": [],
             "heading": "Scholarships and Awards",
             "text": "• ETH Zurich Direct Doctorate Scholarship 2018–2020\n• 3rd place in METU Ceng Demo Day 2018, final year project exhibition of the department 2018\n• Erasmus+ Traineeship Scholarship 2017\n• Summer@EPFL Scholarship 2016\n• METU Development Foundation Scholarship for Outstanding Success 2013–2018\n• Merit based Prime Ministry Scholarship 2013–2018\n• Isbank Altın Gençler Award and mobility grant 2013\n• Ranked 4th among 1.9 million participants nationwide in Undergraduate Placement Examination (LYS) 2013"
           },
           {
-            "source_pages": [],
             "heading": "Volunteering & Mentoring",
             "text": "• Career Mentor at Crossing Paths 2017–Current\nHelping undergraduate students on their career goals, also took part in their Career Chats program\n• Master Helper at ETH VIS Welcome Day 2019 Fall 2019\nMentored newcomer Master students, gave a campus tour and aided them in Study Planning Workshop\n• C Programming Language Tutor at IEEE METU Student Branch Fall 2016\nAn introduction to programming and a tutorial for the school courses for non-CS students\n• Official Turkish localization of the video game Human Resource Machine Winter 2015\nA puzzle game by Tomorrow Corporation, simulating a simple computer in an office environment"
           }
@@ -590,17 +555,14 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "Publications\n\n[1]  S. Petridis, J. Shen, D. Cetin, and M. Pantic, “Visual-Only Recognition of Normal, Whispered and\n     Silent Speech”, in 2018 IEEE International Conference on Acoustics, Speech and Signal Processing\n    (ICASSP), Apr. 2018, pp. 6219–6223."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Scholarships and Awards\n\n• ETH Zurich Direct Doctorate Scholarship                                                         2018–2020\n\n• 3rd place in METU Ceng Demo Day 2018, final year project exhibition of the department               2018\n\n• Erasmus+ Traineeship Scholarship                                                                2017\n\n• Summer@EPFL Scholarship                                                                     2016\n\n• METU Development Foundation Scholarship for Outstanding Success                                 2013–2018\n\n• Merit based Prime Ministry Scholarship                                                           2013–2018\n\n• Isbank Altın Gençler Award and mobility grant                                                    2013\n\n• Ranked 4th among 1.9 million participants nationwide in Undergraduate Placement Examination (LYS)   2013"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Volunteering & Mentoring\n\n• Career Mentor at Crossing Paths                                                              2017–Current\n   Helping undergraduate students on their career goals, also took part in their Career Chats program\n\n• Master Helper at ETH VIS Welcome Day 2019                                                                 Fall 2019\n   Mentored newcomer Master students, gave a campus tour and aided them in Study Planning Workshop\n\n• C Programming Language Tutor at IEEE METU Student Branch                                             Fall 2016\n  An introduction to programming and a tutorial for the school courses for non-CS students\n\n• Official Turkish localization of the video game Human Resource Machine                           Winter 2015\n  A puzzle game by Tomorrow Corporation, simulating a simple computer in an office environment"
           }

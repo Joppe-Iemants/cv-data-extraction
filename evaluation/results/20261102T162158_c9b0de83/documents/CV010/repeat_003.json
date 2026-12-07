@@ -15,7 +15,7 @@
   "extraction_status": "error",
   "prediction_source": "repair",
   "prediction_path": "data/archived_runs/20261102T162158_c9b0de83/documents/CV010/repeat_003/repair/extraction.json",
-  "prediction_sha256": "ef5e306dc75cbe944f36192b082f2e716e1ed0306bc5bbd453850503720f5e24",
+  "prediction_sha256": "9880903a1b7c7091b3d17957a39c3a05b79d503ca19ec27e5571249caab69e02",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -575,19 +575,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 0,
-    "expected_facts": 0,
-    "predicted_facts": 0,
-    "precision": null,
-    "recall": null,
-    "f1": null,
-    "differences": []
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -648,7 +635,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "ACTIVITIES",
             "text": "Tutorials\nTech News\nBrain Games\nSport\n8 public repos in my GitHub Account"
           }
@@ -701,32 +687,26 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "EDUCATION & PROJECT & EXPERIENCE",
             "text": "2022\nEducation Project Experience Event\n\n7/2021 One intensive month in UM6P Piscine of 137 school 42 network\ngithub.com/NajmiAchraf/137_Piscine\n\n3/2021 Scientific Computing with Python Developer Certification\nfreeCodeCamp.org/certification/najmiachraf/scientific-computing-with-python-v7\n\n2/2021 Start the Hydrogeology Project\nGroundwater Hydrology\ngithub.com/NajmiAchraf/Hydrogeologie (PROJET PRIVÉ)\n\n9/2020 Start the Gmail Project\nCSV Google-mail Sender\ngithub.com/NajmiAchraf/Gmail\n\n4/2020 Set MathPy Project in GitHub\nPROJET PRIVÉ\nMathPy Project is constantly updating\n\n12/2019 Start the MathPy Project\nModern Scientific Calculator\n\n9/2019 Beginning of learning Python\n\n6/2019 Bachelor of General Studies (BGS)\nSeries: Matter Science Physics\nCourse: Electronic"
           },
           {
-            "source_pages": [],
             "heading": "SKILLS",
             "text": "Most of my contribution to my work is in the field of IT development and maintenance."
           },
           {
-            "source_pages": [],
             "heading": "SOFTWARE PROGRAMS",
             "text": "PyCharm\nMD\nClio\nTerminal\nProteus\ngit\n\nI regularly use for my development projects PyCharm and Clio as IDE, and I use for schematic capture and simulation Proteus CAD."
           },
           {
-            "source_pages": [],
             "heading": "OS",
             "text": "Windows\nmacOS"
           },
           {
-            "source_pages": [],
             "heading": "IT DEVELOPMENT",
             "text": "Currently, I am developing realtime applications with Python, and creating a GUI with tkinter, and extracting from the script 'file.py' an executable file by pyinstaller using auto py to exe."
           },
           {
-            "source_pages": [],
             "heading": "ACTIVITIES",
             "text": "Tutorials\nTech News\nBrain Games\nSport\n\nAmong the dominant activities that I practice is to browse the internet in search of news on the computer world and trained on all the tutorials that interests me.\n\n8 public repos in my GitHub Account"
           }

@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "Ilya Rumyantsev",
     "headline": "Freelance Automation Consultant and Developer",
     "emails": [
@@ -18,9 +15,6 @@
   "summary": "IT Consultant with strong theoretical skills and a passion for OpenSource software. DevOps Engineer, specialized both in automation and in custom application development, experienced with large projects and heterogeneous infrastructures. The link between development and operations, comfortable in both. Customer-oriented and structured method of working, focused on quality and maintainability. Highly motivated to work in a team, both comfortable in big companies as in small teams.",
   "work_experience": [
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Research and Development",
       "role": "DevOps/FullStack developer",
       "client": null,
@@ -38,9 +32,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Research and Development",
       "role": "DevOps engineer",
       "client": null,
@@ -60,9 +51,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Research and Development",
       "role": "Systems Analyst",
       "client": null,
@@ -82,9 +70,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Tourism industry",
       "role": "Systems Analyst",
       "client": null,
@@ -104,9 +89,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Tourism industry",
       "role": "Systems Analyst",
       "client": null,
@@ -126,9 +108,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Accenture Tech. Solutions",
       "role": "IT Consultant",
       "client": null,
@@ -151,9 +130,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        1
-      ],
       "institution": "Universitat Bonn",
       "qualification": "M. Sc. Physics. Main thematic priority of those master studies was numerical time series analysis of non-linear dynamical systems. Beside data analysis and transformation, great importance was attached to fast algorithms and efficient software architecture. In the master thesis a numerical approach for the detection of the direction of interaction was proposed. Analysis of this new approach was performed with the help computer simulations to find out its limits and to compare it to another commonly used approaches. This numerical approach was highly optimised for cluster computing and implemented in c++ . For those purposes a distributed computing cluster had to be set up and administrated.",
       "dates": {
@@ -164,9 +140,6 @@
       "details": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "Universitat Bonn",
       "qualification": "B. Sc. Physics. The topic for the bachelor's thesis Was 'Feshbach resonance' A numerical application was built to calculate the diagrams.",
       "dates": {
@@ -179,7 +152,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Python",
       "proficiency": {
         "text": "5+ yrs",
@@ -190,7 +162,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Ansible",
       "proficiency": {
         "text": "5+ yrs",
@@ -201,7 +172,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Linux",
       "proficiency": {
         "text": "5+ yrs",
@@ -212,7 +182,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Open Source Tools",
       "proficiency": {
         "text": "5+ yrs",
@@ -223,7 +192,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Django",
       "proficiency": {
         "text": "5+ yrs",
@@ -234,7 +202,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Html/CSS",
       "proficiency": {
         "text": "3+ yrs",
@@ -245,7 +212,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Javascript",
       "proficiency": {
         "text": "3+ yrs",
@@ -256,7 +222,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "IT",
       "proficiency": {
         "text": "3+ yrs",
@@ -270,35 +235,30 @@
   "languages": [],
   "certifications": [
     {
-      "source_pages": [],
       "name": "LPIC 1 - Linux administrator",
       "issuer": "Linux Professional Institute",
       "date": "Certificate issued by the Linux Professional Institute to prove abilities in Linux administration",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "IBM InfoSphere Advanced DataStage Essentials",
       "issuer": "IBM",
       "date": "Intense course about the ETL technologies and the use of IBM DataStage.",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Jump Start Program",
       "issuer": "Other",
       "date": "Two months full-time training in object oriented programming in Java SE/EE, software development, testing and modern enterprise | web-frameworks. Other topics were object oriented design patterns, test-driven development, SQL-databases and webservers in Java environment (Tomcat / Glasfish / JBoss / Jety)",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Online Classes",
       "issuer": "Other",
       "date": "It is important for me to stay up to date with the newest topics in the field of IT. ln DevOps it is also important to have a general overview and a hands-on experience on them. Therefore, besides intense article studies, | also keep myself up to date with online classes.",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "NOVELL eDirectory",
       "issuer": "Other",
       "date": "Shibboleth as identity Provider combined with ldap e SLES11 e Git for configuration and documentation versioning",
@@ -312,7 +272,6 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "NOVELL eDirectory\nShibboleth as identity Provider combined with ldap\n e SLES11\n e Git for configuration and documentation versioning\n\nAchievements include:\n e Drastically accelerated ( 20x faster) the update process and improved its reliability by introduction of centralized configuration management\n e Extended the python-ldap library with interfaces for simplified access and modification of LDAP-Objects and searches\n e Introduction of a complete and reliable centralized logging solution including log filtering and alerting for both windows and Linux systems"
     }

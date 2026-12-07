@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "Debarghya Das",
     "headline": null,
     "emails": [
@@ -48,9 +45,6 @@
   "summary": null,
   "work_experience": [
     {
-      "source_pages": [
-        1
-      ],
       "employer": "FACEBOOK",
       "role": "SOFTWARE ENGINEER",
       "client": null,
@@ -64,9 +58,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "COURSERA",
       "role": "KPCB FELLOW + SOFTWARE ENGINEERING INTERN",
       "client": null,
@@ -83,9 +74,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "GOOGLE",
       "role": "SOFTWARE ENGINEERING INTERN",
       "client": null,
@@ -104,9 +92,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "PHABRICATOR",
       "role": "OPEN SOURCE CONTRIBUTOR & TEAM LEADER",
       "client": null,
@@ -127,9 +112,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        1
-      ],
       "institution": "CORNELL UNIVERSITY",
       "qualification": "MENG IN COMPUTER SCIENCE",
       "dates": {
@@ -145,9 +127,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "CORNELL UNIVERSITY",
       "qualification": "BS IN COMPUTER SCIENCE",
       "dates": {
@@ -160,9 +139,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "LA MARTINIERE FOR BOYS",
       "qualification": "Grad.",
       "dates": {
@@ -175,7 +151,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "PROGRAMMING",
       "proficiency": null,
       "details": [
@@ -191,12 +166,10 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "COURSEWORK\n                  RESEARCH\nGRADUATE\n                        CORNELL ROBOT LEARNING LAB   | RESEARCHERAdvanced Machine Learning\n                                  Jan 2014 – Jan 2015 | Ithaca, NYOpen Source Software Engineering\n                                Worked with Ashesh Jain and Prof Ashutosh Saxena to create PlanIt, a tool whichAdvanced Interactive Graphics\n                                          learns from large scale user preference feedback to plan robot trajectories in humanCompilers + Practicum\n                                       environments.Cloud Computing\nEvolutionary Computation                        CORNELL PHONETICS LAB   | HEAD UNDERGRADUATE RESEARCHER\nDefending Computer Networks                               Mar 2012 – May 2013 | Ithaca, NY\n                                   Led the development of QuickTongue, the ﬁrst ever breakthrough tongue-controlled\nInformation Retrieval\nOperating Systems         AWARDS\nArtiﬁcial Intelligence + Practicum\nFunctional Programming               2014   top 52/2500  KPCB Engineering Fellow\nComputer Graphics + Practicum         2014   1st/50         Microsoft Coding Competition, Cornell\n(Research Asst. & Teaching Asst 2x)             2013   National     Jump Trading Challenge Finalist\nUnix Tools and Scripting               2013   7th/120     CS 3410 Cache Race Bot Tournament\n                                 2012  2nd/150     CS 3110 Biannual Intra-Class Bot Tournament\nSKILLS                        2011   National       Indian National Mathematics Olympiad (INMO) Finalist"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "PUBLICATIONS\n                                              [1] A. Jain, D. Das, and A. Saxena. Planit: A crowdsourcing approach for learning to\nplan paths from large scale preference feedback. Tech Report, ICRA, in press.\n                                              [2] S. Tilsen, D. Das, and B. McKee. Real-time articulatory biofeedback with\nemagnetic articulography. Linguistics Vanguard, in press."
     }

@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261029T215235_8e602a1a/documents/CV008/repeat_001/structure_cv/extraction.json",
-  "prediction_sha256": "1f51909f987908a4c95a6599162e07c142e37b90ed37e3ecae34a995f68043c3",
+  "prediction_sha256": "9418c4a02e52d490e791e0aa8a2c238934c6329ab8df9b778e6d515620e3e352",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -689,68 +689,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 8,
-    "expected_facts": 0,
-    "predicted_facts": 8,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[3->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[4->3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[5->4].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -964,7 +902,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "It is important for me to stay up to date with the newest topics in the field of IT. In DevOps it is also important to have a general overview and a hands-on experience on them. Therefore, besides intense article studies, I also keep myself up to date with online classes.\n\nTechnologies include: Python, Git, Linux (Debian)\n\nAchievements include: Implementing code coverage and dynamic code checker for c++ legacy source code based on gcov, Introduction of Python + Environment in project"
           }

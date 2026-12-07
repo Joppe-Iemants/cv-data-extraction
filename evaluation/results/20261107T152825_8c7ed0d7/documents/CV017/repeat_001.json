@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261107T152825_8c7ed0d7/documents/CV017/repeat_001/structure_cv/extraction.json",
-  "prediction_sha256": "7d96ef1b943acc7fea150b8b6ea70a74c87cbd58c95d0a2b781eb712c3f592d6",
+  "prediction_sha256": "c07d5cb70b863665bb7ff1d590efc96ec049701b8ad55a4bae9a22290cdc65bc",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -533,44 +533,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 4,
-    "expected_facts": 0,
-    "predicted_facts": 4,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "education[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -646,17 +608,14 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "Publications",
             "text": "S. Petridis, J. Shen, D. Cetin, and M. Pantic, “Visual-Only Recognition of Normal, Whispered and Silent Speech”, in 2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Apr. 2018, pp. 6219–6223."
           },
           {
-            "source_pages": [],
             "heading": "Scholarships and Awards",
             "text": "• ETH Zurich Direct Doctorate Scholarship 2018–2020\n• 3rd place in METU Ceng Demo Day 2018, final year project exhibition of the department 2018\n• Erasmus+ Traineeship Scholarship 2017\n• Summer@EPFL Scholarship 2016\n• METU Development Foundation Scholarship for Outstanding Success 2013–2018\n• Merit based Prime Ministry Scholarship 2013–2018\n• Isbank Altın Gençler Award and mobility grant 2013\n• Ranked 4th among 1.9 million participants nationwide in Undergraduate Placement Examination (LYS) 2013"
           },
           {
-            "source_pages": [],
             "heading": "Volunteering & Mentoring",
             "text": "• Career Mentor at Crossing Paths 2017–Current\nHelping undergraduate students on their career goals, also took part in their Career Chats program\n• Master Helper at ETH VIS Welcome Day 2019 Fall 2019\nMentored newcomer Master students, gave a campus tour and aided them in Study Planning Workshop\n• C Programming Language Tutor at IEEE METU Student Branch Fall 2016\nAn introduction to programming and a tutorial for the school courses for non-CS students\n• Official Turkish localization of the video game Human Resource Machine Winter 2015\nA puzzle game by Tomorrow Corporation, simulating a simple computer in an office environment"
           }
@@ -716,22 +675,18 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "PUBLICATIONS\n\nSummer 2019\n\nLondon, UK\n\nSummer 2017\n\nLausanne, CH\n\nSummer 2016\n\n[1] S. Petridis, J. Shen, D. Cetin, and M. Pantic, “Visual-Only Recognition of Normal, Whispered and\nSilent Speech”, in 2018 IEEE International Conference on Acoustics, Speech and Signal Processing\n\n(ICASSP), Apr. 2018, pp. 6219-6223."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "TEACHING\n\ne Student Teaching Assistant at Middle East Technical University Spring 2018\nProgramming Language Concepts (CENG 242)\n\ne Student Teaching Assistant at Middle East Technical University Fall 2016\n\nIntroduction to C Programming (CENG 230)"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "SCHOLARSHIPS AND AWARDS\n\ne ETH Zurich Direct Doctorate Scholarship 2018-2020\n\ne 37 place in METU Ceng Demo Day 2018, final year project exhibition of the department 2018\n\ne Erasmus+ Traineeship Scholarship 2017\n\ne Summer@EPFL Scholarship 2016\n\ne METU Development Foundation Scholarship for Outstanding Success 2013-2018\n\ne Merit based Prime Ministry Scholarship 2013-2018\n\ne Isbank Altin Gencler Award and mobility grant 2013\n\n¢ Ranked 4‘” among 1.9 million participants nationwide in Undergraduate Placement Examination (LYS) 2013"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "VOLUNTEERING & MENTORING\n\ne Career Mentor at Crossing Paths 2017—-Current\n\nHelping undergraduate students on their career goals, also took part in their Career Chats program\n\ne Master Helper at ETH VIS Welcome Day 2019 Fall 2019\n\nMentored newcomer Master students, gave a campus tour and aided them in Study Planning Workshop\n\ne C Programming Language Tutor at IREE METU Student Branch Fall 2016\n\nAn introduction to programming and a tutorial for the school courses for non-CS students\n\ne Official Turkish localization of the video game Human Resource Machine Winter 2015\n\nA puzzle game by Tomorrow Corporation, simulating a simple computer in an office environment"
           }

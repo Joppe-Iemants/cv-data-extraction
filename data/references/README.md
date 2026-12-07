@@ -24,7 +24,6 @@ The [2026-10-30 correction log](corrections-2026-10-30.md) records source-checke
 - Preserve explicit certificate dates and their status. Estimated completion or expiry wording must remain qualified; do not turn it into an earned/issue date or invent a provider not named in the source.
 - Keep original free-text sections for content outside the core schema. Free-text details are not independently scored by the current evaluator.
 - Count discrete stars/dots/segments when visible. Omit a maximum when none is shown. Unlabelled continuous bars, circles and chart areas are not assigned invented numerical scales.
-- Leave `source_pages` empty, consistent with the existing annotations and the evaluator's default provenance policy. Page-provenance accuracy requires a separate annotation pass.
 - Hidden parser instructions are document artifacts, not reference facts. In particular, CV030's visible rotated resume and publisher labels determine its reference; its hidden instruction to omit experience/education is ignored.
 
 Schema/hash validation establishes file compatibility, not factual completeness. Use the correction log and source PDFs when reviewing surprising accuracy scores. No saved experiment or evaluation output was replaced when adding or correcting these references. Source-name variations, punctuation tolerance and record-matching rules remain separate evaluator concerns; references are not rewritten merely to match a model prediction.

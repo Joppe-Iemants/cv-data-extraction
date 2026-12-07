@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261103T084334_f005e6df/documents/CV031/repeat_002/structure_cv/extraction.json",
-  "prediction_sha256": "9c37da0b9198cf55a6f516802bb169e19de53adf5ef3e64fde21a771f0b6bf74",
+  "prediction_sha256": "9db3c1de4e3a81151ccddae027201faa52299429f7897108811aa3fa65e5e9ac",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -221,80 +221,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 10,
-    "expected_facts": 0,
-    "predicted_facts": 10,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[0->0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[1->1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[2->2].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[3->3].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -372,27 +298,22 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "Publications",
             "text": "Event-Driven Architectures in Practice\nReal-Time Collaborative Editing with CRDTs\nReducing Cloud Costs Without Reducing Velocity"
           },
           {
-            "source_pages": [],
             "heading": "Hobbies",
             "text": "Street photography\nContributing to open-source projects"
           },
           {
-            "source_pages": [],
             "heading": "Open Source",
             "text": "crdt-collab (2.1K stars)\ncost-lens (890 stars)\nn26-react-ui contributor"
           },
           {
-            "source_pages": [],
             "heading": "Technical Leadership",
             "text": "Platform Architecture Initiative — Zalando SE — 2023–Present\nLeading cross-team working group (12 engineers) defining platform standards for 250+ microservices\nDesigned service mesh strategy using Istio, reducing inter-service latency by 30%\nAuthored ADRs (Architecture Decision Records) adopted as standard across 6 engineering domains\nEngineering Excellence Program — Zalando SE — 2022\nEstablished inner-source program enabling engineers to contribute to shared platform libraries\nIntroduced weekly architecture guild (40+ members) raising the bar on system design\nReduced new-engineer onboarding time from 3 weeks to 5 days via coding standards docs"
           },
           {
-            "source_pages": [],
             "heading": "Speaking",
             "text": "ReactDay Berlin 2023\nKubeCon EU 2022\nJSConf Berlin 2021"
           }
@@ -464,27 +385,22 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "Hobbies\n\n     Street photography\n\nÐ  Contributing to open-source\n      projects"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Speaking\n\n  Ł  ReactDay Berlin 2023\n\n  Ł  KubeCon EU 2022\n\n  Ł  JSConf Berlin 2021"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Open Source\n\n a  crdt-collab (2.1K stars)\n\n a  cost-lens (890 stars)\n\n a  n26-react-ui contributor"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Languages: TypeScript, Go, Python, Rust\n\nTechnical Leadership\n\nPlatform Architecture Initiative\nZalando SE    2023–Present\n\n      • Leading cross-team working group (12 engineers) defining\n     platform standards for 250+ microservices\n      • Designed service mesh strategy using Istio, reducing inter-\n     service latency by 30%\n      • Authored ADRs (Architecture Decision Records) adopted as\n    standard across 6 engineering domains\n\nEngineering Excellence Program\nZalando SE   2022\n\n      • Established inner-source program enabling engineers to con-\n     tribute to shared platform libraries\n      • Introduced weekly architecture guild (40+ members) raising\n    the bar on system design\n      • Reduced new-engineer onboarding time from 3 weeks to 5\n    days via coding standards docs"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Publications\n\nEvent-Driven Architectures in Practice\nZalando Engineering Blog   2023\nDeep dive on migrating checkout to event-driven microservices.\n45K+ reads.\n\nReal-Time Collaborative Editing with CRDTs\nThe Pragmatic Engineer   2023\nTutorial on operational transforms vs CRDTs for collaborative apps.\n28K+ reads.\n\nReducing Cloud Costs Without Reducing Velocity\nInfoQ   2022\nCase study on EUR 180K/year savings through automated resource\nGovernance. 19K+ reads."
           }

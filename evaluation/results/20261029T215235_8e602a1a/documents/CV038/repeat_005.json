@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261029T215235_8e602a1a/documents/CV038/repeat_005/structure_cv/extraction.json",
-  "prediction_sha256": "00b66ce0be73f59e7f2bbcbc4bb8bbf4a26aa15f984f5c789c2c98d6498efc0b",
+  "prediction_sha256": "63914ef394a08a439f480cd8191b10367d9e537df3dd07e420cf3ad67b571488",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -1145,128 +1145,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 18,
-    "expected_facts": 0,
-    "predicted_facts": 18,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[3->3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[4->4].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[5->5].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[6->6].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[7->7].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[8->8].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[9->9].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:4].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:5].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:6].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -1327,17 +1205,14 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "Professional Societies",
             "text": "The American College of Radiology\nThe Radiological Society of North America\nThe Society of Nuclear Medicine\nAmerican Medical Association (Military)\nAmerican Society of Therapeutic Radiologists\nCalifornia Radiation Therapy Association\nSan Diego Radiological Society\nAssociation of Military Surgeons of the United States"
           },
           {
-            "source_pages": [],
             "heading": "Bibliography",
             "text": "1. Crews, Q.E.: Observations on the Combined Use of 5-Fluorouracil and 2 MEV\nRadiation in Advanced Solid Tumors in Man. Cancer Chemotherapy Reports, No.\n14, October 1961.\n2. Hare, H.F., and Crews, Q.E.: Nasopharyngeal Tumors: Three to Five Year\nSurvivals. The American Journal of Roentgenology, Radium Therapy and Nuclear\nMedicine. Vol. 89, No. 1, January 1963.\n3. Rosenzweig, A. L., Crews, Q. E., and Hopwood, H. G.: Vinblastine Sulfate\nin Hodgkins' Disease in Pregnancy. Annals of Internal Medicine, Vol. 61, No. 1\n1964.\n4. Crews, Q. E., and Fletcher, G. H.: Comparative Evaluation of the Sequential\nUse of Radiation and Surgery in Primary Tumors of the Oral Cavity, Oropharynx,\nLarynx and HyPopharynx. The American Journal of Roentgenology, Radium Therapy\nand Nuclear Medicine. Vol. III:73, No. 1, January 1971.\n5. Schroeder, A.F., Crews, Q.E., and Rotner, M.B.: Combined Treatment of Non-\nSeminoma Testicular Cancer. Frontiers of Radiation Therapy and Oncology. Vol. 5,\npp 240-250, 1970.\n6. Asher, W. M .• and Crews, Q. E.: Radiation Therapy Applications of Diagnostic\nUltrasound. Abstract published in the proceedings of the Third international Con-\nference on Medical Physics, Goteborg, Sweden, 1972.\n7. Hill, D.R., Crews, Q. E., and Walsh, P.D.: Prostate Carcinoma: Radiation\nTherapy of Primary and Regional Lymphatics. Cancer, 34-156-60, July 1974.\n8. Safer, M.L., Green, J.P., Crews, Q.E., and Hill, D.R.: Lymphangiogram\nAccuracy in the Staging of Testicular Tumors. Cancer Journal, Vol. 35, pp _160-163,\nJune 1975.\n9. Williams, D. M., Wilcox, J. R., Asher, W. M., Crews, Q. E.: A Non-Invasive\nTechnique for Estimating Renal Volume in Vivo. \"Work in Progress,\" RSNA, Dec 1975.\nBibliography (Continued):\n10. Green, N., Kurohara, S.S., George, F. W., Crews, Q. E.: Postresection\nIrradiation for Primary Lung Cancer. Radiology. Vol. 116, No. 2, pp 405-407,\nAugust 1975.\n11. Green, J.P., Marriott, J.D., Halpern, S.E., Crews, Q.E.: Thyroid Uptake\nof 131 - I: Further Comparisons of Capsules and Liquid Preparation. Journal of\nNuclear Medicine. Vol, 17, No. 4, pp 310-312, April 1976.\n12. Stolz, Jonathan L., Rominger, C. Jules, Crews, Q. E.: Radiologic Technology\nand Education: The Role of the Radiologist. Radiology. Vol. 134, No. 3, pp 787-\n788, March, 1980.\n"
           },
           {
-            "source_pages": [],
             "heading": "Lectures",
             "text": "1. \"Radium and Interstial Therapy Techniques. \" Radiation Oncology Lecture\n\\ Series - Naval Re.gional Medical Center, San Diego, California, 1973-1976.\n2. \"Early Detection of Breast Cancer.\" Ambulatory Heal.th Care Symposium,\n1975, Hilton Hotel, San Diego, California.\n3. \"History of Radioactivity - How, When and Why It All Began.\" Nuclear\nAccident Symposium, 7 April 1979, Naval Support Activity, Long Beach,\nCalifornia.\n4. \"Overview Radiation Oncology.\" 28 April 1980, Lorna Linda University\nSchool of Medicine, Lorna Linda, California.."
           }
@@ -1349,17 +1224,14 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "Professional Licenses",
             "text": "Professional Licenses:  Texas #C-5017 (20 Aug S5)\n                                        California #18479 (8 Apr 57)\n                                Guam, Marianas Islands #oOOOlll (7 May 67)"
           },
           {
-            "source_pages": [],
             "heading": "Professional Societies",
             "text": "Professional Societies:  The American College of Radiology\n                                  The Radiological Society of North America\n                                  The Society of C-ilclear Medicine\n                                 American Medical Association (Military)\n                                 American Society of Therapeutic Radiologists\n                                       California Radiation Therapy Association\n                                   San Diego Radiological Society\n                                      Association of Military Surgeons of the United States"
           },
           {
-            "source_pages": [],
             "heading": "Bibliograp.!!Y_",
             "text": "Bibliograp.!!Y_: \n\n1.  Crews, Q.E.: Observations on the Combined Use of 5-Fluorouracil and 2 MEV\nRadiation in Advanced Solid Tumors in Man.  Cancer Chemotherapy Reports, No.\n14, October 1961.\n\n2.  Hare, H.F., and Crews, Q.E.: Nasopharyngeal Tumors: Three to Five Year\nSurvivals.  The American Journal of Roentgenology, Radium Therapy and Nuclear\nMedicine.  Vol. 89, No.  1, January 1963.\n\n3.   Rosenzweig, A. L., Crews, Q. E., and Hopwood, H. G.:  Vinbalstine Sulfate\nin Hodgkins' Disease in Pregnancy.  Annals of Internal Medicine, Vol. 61, No. 1\n1964.\n\n4.  Crews, Q. E., and Fletcher, G. H.: Comparative Evaluation of the Sequential\nUse of Radiation and Surgery in Primary Tumors of the Oral Cavity, Oropharynx,\nLarynx and HyPopharynx.  The American Journal of Roentgenology, Radium Therapy\nand Nuclear Medicine.  Vol.  III:73, No.  1, January 1971.\n\n5.   Schroeder, A.F., Crews, Q.E., and Rotner, M.B.: CornbinedTreatmentofNon-\nSeminoma Testicular Cancer.  Frontiers of Radiation Therapy and Oncology. Vol.  5,\npp 240-250, 1970.\n\n6.  Asher, W. M .• and Crews, Q. E.:  Radiation Therapy Applications of Diagnostic\nUltrasound.  Abstract published in the proceedings of the Third international Con-\nference on Medical Physics, Goteborg, Sweden, 1972.\n\n7.   Hill, D.R., Crews, Q. E., and Walsh, P.D.:  Prostate Carcinoma:  Radiation\nTherapy of Primary and Regional Lymphatics.  Cancer, 34-156-60, July 1974.\n\n8.   Safer, M.L., Green, J.P., Crews, Q.E., and Hill, D.R.: Lymphangiogram\nAccuracy in the Staging of Testicular Tumors.  Cancer Journal, Vol. 35, pp _160-163,\nJune 1975.\n\n9.   Williams, D. M., Wilcox,  J. R., Asher, W. M., Crews, Q. E.: A Non-Invasive\n Tec.:hnlque for Estimating Renal Volume in Vivo.  \"Work in Progress,\" RSNA, Dec  197.S.\n                                        3\n\n            QUINTOUS EARL CREWS, Jr., M.D. (Continued)\n\n                 Bibliography (Continued):\n\n                   10.  Green, N., Kurohara, S.S., George, F. W., Crews, Q. E.: Postresection\n                  Irradiation for Primary Lung Cancer.  Radiology.  Vol. 116, No.  2, pp 405-407,\n               August 1975.\n\n                   11.  Green, J.P., Marriott, J.D., Halpern, S.E., Crews, Q.E.:  Thyroid Uptake\n                of 131  - I:  Furtger Comparisons of Capsules and Liquid Preparation.  Journal of\n               Nuclear Medicine.  Vol,  17, No.  4, pp 310-312, April 1976.\n\n                   12.  Stolz, Jonathan L., Rominger, C. Jules, Crews, Q. E.:  Radiologic Technology\n               and Education: The Role of the Radiologist.  Radiology.  Vol. 134, No.  3, pp 787-\n                  788, March, 1980.\n\n                Lectures:\n\n                      1.  \"Radium and Interstial Therapy Techniques. \"  Radiation Oncology Lecture\n\backup:  Series  - Naval Re.gional Medical Center, San Diego, California, 1973-1976.\n\n                     2.   \"Early Detection of Breast Cancer.\" Ambulatory Heal.th Care Symposium,\n                  1975, Hilton Hotel, San Diego, California.\n\n                    3.   \"History of Radioactivity  - How, When and Why It All Began.\" Nuclear\n                Accident Symposium, 7 April 1979, Naval Support Activity, Long Beach,\n                  California.\n\n                    4.  \"Overview Radiation Oncology.\"  28 April 1980, Lorna Linda University\n                School of Medicine, Lorna Linda,  California."
           }

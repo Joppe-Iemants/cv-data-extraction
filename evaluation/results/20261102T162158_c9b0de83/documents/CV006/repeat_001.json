@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261102T162158_c9b0de83/documents/CV006/repeat_001/structure_cv/extraction.json",
-  "prediction_sha256": "10b1eb006bbe6612dd1f440909aaa0ab020cc19e4a01822f990149bfa583562c",
+  "prediction_sha256": "74ba73f69d1c375f210b7b056c6d9253cb3b016e116c8df04c1b01e455200392",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -491,86 +491,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 11,
-    "expected_facts": 0,
-    "predicted_facts": 11,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[3->3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[4->4].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[1->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[2->3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[3->4].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "training[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -658,7 +578,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "Loves",
             "text": "Global Game Jam, Sci-Fi series, Stackoverflow, Fitness and Martial Arts"
           }
@@ -757,22 +676,18 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "Status",
             "text": "Fullstack JS Engineer, M.Sc. Digital Media, Consultant"
           },
           {
-            "source_pages": [],
             "heading": "Fields",
             "text": "Project Management, Software Development, Consulting"
           },
           {
-            "source_pages": [],
             "heading": "Tech",
             "text": "Meteor, Javascript, Bootstrap, MongoDB, Git, Webstorm, Sourcetree, Terminal"
           },
           {
-            "source_pages": [],
             "heading": "Loves",
             "text": "Global Game Jam, Sci-Fi series, Stackoverflow, Fitness and Martial Arts"
           }

@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "YOUR NAME HERE",
     "headline": "Your Position or Tagline Here",
     "emails": [
@@ -47,9 +44,6 @@
   "summary": null,
   "work_experience": [
     {
-      "source_pages": [
-        2
-      ],
       "employer": "Company 1",
       "role": "Job Title 1",
       "client": null,
@@ -73,9 +67,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "Company 2",
       "role": "Job Title 2",
       "client": null,
@@ -98,9 +89,6 @@
   ],
   "projects": [
     {
-      "source_pages": [
-        3
-      ],
       "name": "Project 1",
       "organization": "Funding agency/institution",
       "client": null,
@@ -119,9 +107,6 @@
       ]
     },
     {
-      "source_pages": [
-        3
-      ],
       "name": "Project 2",
       "organization": "Funding agency/institution",
       "client": null,
@@ -141,9 +126,6 @@
   ],
   "education": [
     {
-      "source_pages": [
-        4
-      ],
       "institution": "Your University",
       "qualification": "Ph.D. in Your Discipline",
       "dates": {
@@ -156,9 +138,6 @@
       ]
     },
     {
-      "source_pages": [
-        4
-      ],
       "institution": "Your University",
       "qualification": "M.Sc. in Your Discipline",
       "dates": {
@@ -169,9 +148,6 @@
       "details": []
     },
     {
-      "source_pages": [
-        4
-      ],
       "institution": "Stanford University",
       "qualification": "B.Sc. in Your Discipline",
       "dates": {
@@ -184,7 +160,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "C++",
       "proficiency": {
         "text": "Embedded Systems",
@@ -195,7 +170,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Statistical Analysis",
       "proficiency": {
         "text": "Embedded Systems",
@@ -208,7 +182,6 @@
   ],
   "languages": [
     {
-      "source_pages": [],
       "name": "English",
       "proficiency": {
         "text": "5",
@@ -219,7 +192,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Spanish",
       "proficiency": {
         "text": "4",
@@ -230,7 +202,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "German",
       "proficiency": {
         "text": "3 . 5",
@@ -245,12 +216,10 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "A DAY OF MY LIFE\n\nDaytime\n\nHopeful  nov\n\nelist  b y   night:\n\nSports an d  relaxation:\n\nSleep,                                           Spending tim\n\nbeautifu l sleep:                                                                                                                                                          Date: Sept 2002 – June 2006                            e wi th          family"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "PUBLICATIONS                  REFEREES\n\n  \faBookBooks                                                                  Prof. Alpha Beta\n                                     @  Institute\n•  E. Someone and T. Lim, A Fictional Research. Somewhere, Some\n   Place, 2010.                              #  a.beta@university.edu\n                                                                 Address Line 1\n                                                                 Address Line 2\n\n   \faFileJournal Articles\n                                                                              Prof. Gamma Delta•  L. T. Wong and E. Someone, “A non-existant paper,” Journal of\n                                     @  Institute   Carrying On, vol. 12, 2011.\n                                     #  g.delta@university.edu•  L. T. Lim, E. Someone, and A. Other, “A study into ﬁreside story-\ntelling,” Journal of Carrying On, vol. 7, 2008.                          Address Line 1\n                                                                 Address Line 2\n\n    \faUsersConference Proceedings\n\n•  E. Someone and L. T. Lim, “Another paper something something,”\n   in Proceedings of the 72nd AmaZing Conference, Far Far Away,\n  2013."
     }

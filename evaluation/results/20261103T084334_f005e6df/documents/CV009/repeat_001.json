@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261103T084334_f005e6df/documents/CV009/repeat_001/structure_cv/extraction.json",
-  "prediction_sha256": "2760d1a2a85385f678f1f3e4762fc1c80fb071f4264e0f6ff2a992d6f81f401f",
+  "prediction_sha256": "7c2ab8f60a313d5c08c4a5b675b74fdd8914367dc25a72fcbe64013890b52e63",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -287,86 +287,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 11,
-    "expected_facts": 0,
-    "predicted_facts": 11,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[3->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[4->3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[0->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[2->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -378,12 +298,10 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "EXPERIENCE AND EDUCATION",
             "text": "10/2020 Meteor Impact Conference\n5/2016 Startup Weekend\n9/2013 DELFI Conference"
           },
           {
-            "source_pages": [],
             "heading": "ACTVITIES",
             "text": "7 years of participation at Global Game Jam\nIn my freetime I read lots of news and help others on Stackoverflow. Via bodyweight training I keep my body and mind in balance.\nStackoverflow\nNews\nFitness\nGame Dev"
           }
@@ -558,17 +476,14 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "And I am always look-\nning  for new  exciting\nand   interdisciplinary\nprojects worldwide.\n\n www.jankuester.com\n\n    github.com/jankapunkt\n\n   7 @Kuester_Jan"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "EXPERIENCE AND EDUCATION\n\nJAN KÜSTER\nCONSULTANT/ SOFTWARE ENG.\n\nJAN KÜSTER\nC        / S       E\n\nI am a digital media\ngraduate with working\nexperience in research\nprojects as well as in\nthe private sector.\n\nM.Sc.\n    Digital Media\n\nas latest degree from\nUniversity of Bremen\n\n2021\n\n\n 2007\n\nExperience Events Education\n\n10/2020 Meteor Impact Conference\n\n10/2018 Software Engineer @UB\n\n9/2016 Software Engineer @UB\n\n5/2016 Startup Weekend\n\n7/2015 M.Sc. Graduation\n\n11/2014 IT Consultant @We4IT\n\n9/2013 DELFI Conference\n\n11/2012 Master Project - PrIMA\n\n1/2012 Scientiﬁc Employee @UB\n\n6/2011 PM Training\n\n6/2010 Student Assistant @UB\n\n5/2009 Semester Abroad\n\n10/2007 Bachelor Studies\n\n\n     @UB = University of Bremen"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "SKILLS AND TECHNOLOGIES\n\nThe biggest  part   I con-\ntribute to my work is in the\narea of Software Engineer-                               Projects\ning.\n\n\n LANGUAGES\n\n ^  German (native)\n\n ^  English (c1)\n\n\n\n  Javascript\n      Blaze\n     Metor\n  Bootstrap\n MongoDB\nHTML/CSS\n      LaTex\nResearch\n                        Consulting\n\n                           Design\n\n\n                 Software Engineering\n\n\n                Currently, I develop re-\n               altime apps with Me-\n                teor and Blaze.\n              Formerly I worked with\n              Java and XPages.\n\nWebstorm    Git   Sourcetree  Linux   Oﬃce\n\nI regularly use Me-\nteor,  Git and Web-\nstorm  for my dev\nprojects.\n\n\n ACTVITIES\n\n  7\n   years\n\nof participation at\nGlobal Game Jam\n\nStackoverﬂow\n\nNews\n\nFitness\n\nGame Dev\n\nIn my freetime  I read lots\nof news and help others on\nStackoverﬂow.  Via body-\nweight training  I keep my\nbody and mind in balance."
           }

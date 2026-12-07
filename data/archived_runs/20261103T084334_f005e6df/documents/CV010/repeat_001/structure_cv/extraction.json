@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "ACHRAF NAJMI",
     "headline": null,
     "emails": [
@@ -37,9 +34,6 @@
   "work_experience": [],
   "projects": [
     {
-      "source_pages": [
-        2
-      ],
       "name": "1337_Piscine",
       "organization": "UM6P",
       "client": null,
@@ -56,9 +50,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "name": "Scientific Computing with Python",
       "organization": "freecodecamp.org",
       "client": null,
@@ -74,9 +65,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "name": "Hydrogeologie (PROJET PRIVÉ)",
       "organization": "github.com/NajmiAchraf",
       "client": null,
@@ -92,9 +80,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "name": "Gmail",
       "organization": "github.com/NajmiAchraf",
       "client": null,
@@ -110,9 +95,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "name": "MathPy",
       "organization": "github.com/NajmiAchraf",
       "client": null,
@@ -128,9 +110,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "name": "MathPy",
       "organization": "github.com/NajmiAchraf",
       "client": null,
@@ -146,9 +125,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "name": "MathPy",
       "organization": "github.com/NajmiAchraf",
       "client": null,
@@ -166,9 +142,6 @@
   ],
   "education": [
     {
-      "source_pages": [
-        2
-      ],
       "institution": "University Hassan II of Casablanca",
       "qualification": "Bachelor of General Studies (BGS) : Series : Matter Science Physics, Course : Electronic",
       "dates": {
@@ -181,31 +154,26 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Electronic",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Electrical Engineering",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Digital",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Telecommunication",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Network",
       "proficiency": null,
       "details": []
@@ -213,7 +181,6 @@
   ],
   "languages": [
     {
-      "source_pages": [],
       "name": "French",
       "proficiency": {
         "text": "B2",
@@ -224,7 +191,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "English",
       "proficiency": {
         "text": "A2",
@@ -237,7 +203,6 @@
   ],
   "certifications": [
     {
-      "source_pages": [],
       "name": "Scientific Computing with Python",
       "issuer": "freecodecamp.org",
       "date": "3/2021",
@@ -249,17 +214,14 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "Maintenance\n\n        Schematization\n\nPyCharm\n\n   B\n\nWindows\n\nmacOS\n\nCLion\n\nTerminal\n\nProteus\n\nMD\n\nOS\n\nI regularly use for my development projects\n  PyCharm and CLion as IDE, and I use for\n schematic capture and simulation Proteus\n                 CAD."
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "Language Front End Back End\n\n                * & ] & LATEX\n\n                â  built-in\n\n                  B  pyinstaller\n\n                matplotlib\n            & sympy\n\nIT DEVELOPMENT\n\n*  Python 3  ]\n\n  Î Syntax\n\n  d Libraries\n\nÑ Data Science\n\n          GUI\n\n¡ Data Analysis\n\ntkinter\nnumpy\npandas\n\nCurrently, I am developing realtime applications with\nPython, and creating a GUI with tkinter, and extracting\nfrom the script ‘file.py‘ an executable file by pyinstaller\n               using auto py to exe."
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "ACTIVITIES\n\nAmong the dominant\n activities that I practice\nis to browse the internet\n  in search of news on\n  the computer world\n and trained on all the\n tutorials that interests\n        me.\n\n Tutorials   8\n\nZ Tech News          public\n\nZ Tech News\n\nrepos\n\n      in my\nGitHub Account\n\n§ Brain Games\n\nÎ Sport /no_think"
     }

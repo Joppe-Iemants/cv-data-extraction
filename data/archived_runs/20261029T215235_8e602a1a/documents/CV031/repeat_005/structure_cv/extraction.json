@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "Elena Vasquez",
     "headline": "she/her",
     "emails": [
@@ -33,9 +30,6 @@
   "summary": null,
   "work_experience": [
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Zalando SE",
       "role": "Full-time, Senior Full-Stack Engineer",
       "client": "Full-Stack Developer",
@@ -54,9 +48,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "N26 GmbH",
       "role": "Full-time, Software Engineer",
       "client": null,
@@ -74,9 +65,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Freelance",
       "role": "Contract, Web Developer",
       "client": null,
@@ -95,9 +83,6 @@
   ],
   "projects": [
     {
-      "source_pages": [
-        2
-      ],
       "name": "Real-time Collaboration Engine",
       "organization": "Zalando SE",
       "client": null,
@@ -118,9 +103,6 @@
       ]
     },
     {
-      "source_pages": [
-        2
-      ],
       "name": "Cloud Cost Optimizer",
       "organization": "Zalando SE",
       "client": null,
@@ -141,9 +123,6 @@
       ]
     },
     {
-      "source_pages": [
-        2
-      ],
       "name": "Open-source Component Library",
       "organization": "N26",
       "client": null,
@@ -164,9 +143,6 @@
       ]
     },
     {
-      "source_pages": [
-        2
-      ],
       "name": "E-commerce Platform Redesign",
       "organization": "Freelance",
       "client": null,
@@ -189,9 +165,6 @@
   ],
   "education": [
     {
-      "source_pages": [
-        1
-      ],
       "institution": "TU Berlin",
       "qualification": "Computer Science (M.Sc.)",
       "dates": {
@@ -206,9 +179,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "Univ. of Valencia",
       "qualification": "Computer Science (B.Sc.)",
       "dates": {
@@ -224,7 +194,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "TypeScript",
       "proficiency": {
         "text": "Fluent",
@@ -235,7 +204,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "JavaScript",
       "proficiency": {
         "text": "Fluent",
@@ -246,7 +214,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Python",
       "proficiency": {
         "text": "Fluent",
@@ -257,7 +224,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Go",
       "proficiency": {
         "text": "Fluent",
@@ -268,7 +234,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Rust",
       "proficiency": {
         "text": "Fluent",
@@ -279,7 +244,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "PostgreSQL",
       "proficiency": {
         "text": "Fluent",
@@ -290,7 +254,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "MongoDB",
       "proficiency": {
         "text": "Fluent",
@@ -301,7 +264,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Redis",
       "proficiency": {
         "text": "Fluent",
@@ -312,7 +274,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "GraphQL",
       "proficiency": {
         "text": "Fluent",
@@ -323,7 +284,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "HTML",
       "proficiency": {
         "text": "Fluent",
@@ -334,7 +294,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "CSS",
       "proficiency": {
         "text": "Fluent",
@@ -345,7 +304,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Sass",
       "proficiency": {
         "text": "Fluent",
@@ -356,7 +314,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Tailwind",
       "proficiency": {
         "text": "Fluent",
@@ -367,7 +324,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Docker",
       "proficiency": {
         "text": "Fluent",
@@ -378,7 +334,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Kubernetes",
       "proficiency": {
         "text": "Fluent",
@@ -389,7 +344,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Terraform",
       "proficiency": {
         "text": "Fluent",
@@ -400,7 +354,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "AWS",
       "proficiency": {
         "text": "Fluent",
@@ -411,7 +364,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "GCP",
       "proficiency": {
         "text": "Fluent",
@@ -422,7 +374,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Linux",
       "proficiency": {
         "text": "Fluent",
@@ -433,7 +384,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "macOS",
       "proficiency": {
         "text": "Fluent",
@@ -444,7 +394,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "VS Code",
       "proficiency": {
         "text": "Fluent",
@@ -455,7 +404,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "IntelliJ",
       "proficiency": {
         "text": "Fluent",
@@ -466,7 +414,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Neovim",
       "proficiency": {
         "text": "Fluent",
@@ -477,7 +424,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Git",
       "proficiency": {
         "text": "Fluent",
@@ -488,7 +434,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "CI/CD",
       "proficiency": {
         "text": "Fluent",
@@ -499,7 +444,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Agile/Scrum",
       "proficiency": {
         "text": "Fluent",
@@ -512,7 +456,6 @@
   ],
   "languages": [
     {
-      "source_pages": [],
       "name": "Spanish",
       "proficiency": {
         "text": "Mother tongue",
@@ -523,7 +466,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "English",
       "proficiency": {
         "text": "Fluent",
@@ -534,7 +476,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "German",
       "proficiency": {
         "text": "C1",
@@ -547,35 +488,30 @@
   ],
   "certifications": [
     {
-      "source_pages": [],
       "name": "AWS Solutions Architect Professional",
       "issuer": "AWS",
       "date": "2023",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Certified Kubernetes Administrator",
       "issuer": "2023",
       "date": "2022",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Google Cloud Professional Cloud Architect",
       "issuer": "Google Cloud",
       "date": "2021",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "HashiCorp Terraform Associate",
       "issuer": "2020",
       "date": "2020",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "MongoDB Certified Developer",
       "issuer": "2019",
       "date": "2019",
@@ -585,12 +521,10 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "Technical Leadership\n\nPlatform Architecture Initiative\n\nZalando SE    2023–Present\n\nSpeaking\n\n• Leading cross-team working group (12 engineers) defining platform standards for 250+ microservices\n\n• Designed service mesh strategy using Istio, reducing inter-service latency by 30%\n\n• Authored ADRs (Architecture Decision Records) adopted as standard across 6 engineering domains\n\nEngineering Excellence Program\n\nOpen Source                                Zalando SE   2022\n\n• Established inner-source program enabling engineers to contribute to shared platform libraries\n\n• Introduced weekly architecture guild (40+ members) raising the bar on system design\n\n• Reduced new-engineer onboarding time from 3 weeks to 5 days via coding standards docs\n\nPublications\n\nEvent-Driven Architectures in Practice\n\nZalando Engineering Blog   2023\n\nDeep dive on migrating checkout to event-driven microservices.\n\n45K+ reads.\n\nReal-Time Collaborative Editing with CRDTs\n\nThe Pragmatic Engineer   2023\n\nTutorial on operational transforms vs CRDTs for collaborative apps.\n\n28K+ reads.\n\nReducing Cloud Costs Without Reducing Velocity\n\nInfoQ   2022\n\nCase study on EUR 180K/year savings through automated resource governance. 19K+ reads."
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "Languages: TypeScript, Go, Python, Rust                                                 Page 3of 3"
     }

@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261103T084334_f005e6df/documents/CV028/repeat_002/structure_cv/extraction.json",
-  "prediction_sha256": "7f52ef1aa98a695565ad98c870f26ef9a312fb0d8a000e89318b18c10d840408",
+  "prediction_sha256": "a3196c75fb4df563932a96bea0a32a27f4c18c6272141b513cf9a74e3bc471dc",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -503,74 +503,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 9,
-    "expected_facts": 0,
-    "predicted_facts": 9,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[3->3].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[4->4].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[5->5].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "education[1->1].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -642,22 +574,18 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "PUBLICATIONS",
             "text": "Distributed Systems Review ICCCEEE19"
           },
           {
-            "source_pages": [],
             "heading": "TRAINING COURSES OFFERED",
             "text": "training in the use of the Canvas system - Dubai Pharmacy College\ntraining on the use of the Canvas system - Skyline University College"
           },
           {
-            "source_pages": [],
             "heading": "WORKSHOPS AND CONFERENCES",
             "text": "Modern Database Query Optimization at University of Sharjah.\nEfficient Resource Allocation Methods\nNovel Approaches to Network Security\nScalable Machine Learning Frameworks"
           },
           {
-            "source_pages": [],
             "heading": "SOFTWARE",
             "text": "Windows 7, 8, 10, 11, and Fedora.\nGoogle Workspace\nPHP, XSL, XML\nDrupal."
           }
@@ -720,17 +648,14 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "WORKSHOPS AND CONFERENCES",
             "text": "WORKSHOPS AND CONFERENCES\n\n   Modern Database Query Optimization at University of Sharjah.\n    Efficient Resource Allocation Methods\n   Novel Approaches to Network Security\n    Scalable Machine Learning Frameworks"
           },
           {
-            "source_pages": [],
             "heading": "PUBLICATIONS",
             "text": "PUBLICATIONS\n\n   Distributed Systems Review ICCCEEE19"
           },
           {
-            "source_pages": [],
             "heading": "SOFTWARE",
             "text": "SOFTWARE\n\n  Windows 7, 8, 10, 11, and Fedora.\n  Google Workspace\n   PHP, XSL, XML\n    Drupal."
           }

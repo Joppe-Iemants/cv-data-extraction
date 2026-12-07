@@ -1,6 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [],
     "full_name": "Jan Küster",
     "headline": "Consultant and Software Engineer",
     "emails": [
@@ -27,9 +26,6 @@
   "summary": "I am a digital media graduate (M.Sc.) with project experience in educational research as well as in the private sector. During my studies I focused on e-assessment software and moved over to b2b software for IBM Notes Domino. Currently I develop and evaluate the next generation learning management system with Meteor based on an extensive nursing curriculum for healthcare education. I also love fitness, martial arts, videogames, news and Sci-Fi series.",
   "work_experience": [
     {
-      "source_pages": [
-        1
-      ],
       "employer": "University of Bremen",
       "role": "Fullstack Javascript Engineer",
       "client": null,
@@ -50,9 +46,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "We4IT GmbH Bremen",
       "role": "IT Consultant for IBM XPages and Notes Domino",
       "client": null,
@@ -69,9 +62,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "University of Bremen",
       "role": "Scientific Employee / Software Development",
       "client": null,
@@ -88,9 +78,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Getaq Consulting",
       "role": "Project Management Simulation Training",
       "client": null,
@@ -107,9 +94,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "otulea.uni-bremen.de",
       "role": "Student Assistant / Programmer",
       "client": null,
@@ -129,9 +113,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Bremen",
       "qualification": "M.Sc. Digital Media",
       "dates": {
@@ -145,9 +126,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Bremen",
       "qualification": "Master Project - PrIMA",
       "dates": {
@@ -161,9 +139,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Bremen",
       "qualification": "Master Studies Digital Media",
       "dates": {
@@ -177,9 +152,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Melbourne",
       "qualification": "Semester Abroad",
       "dates": {
@@ -193,9 +165,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Bremen",
       "qualification": "Bachelor Studies Digital Media",
       "dates": {
@@ -211,235 +180,196 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Meteor",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "JavaScript",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Bootstrap",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "MongoDB",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Git",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Webstorm",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Sourcetree",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Terminal",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Project Management",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Software Development",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Consulting",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Java",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Flex",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Camunda",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "BPMN",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "BPMN.IO",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "XPages",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Notes Domino",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "e-assessment",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Scrum",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Debian",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Machine Programming",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Information Visualization",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Professional Essay Writing",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "User Interface Design",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Usability Testing",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Change Management",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Customer Contracts",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Operational Tasks",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Software Architecture",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Realtime Classroom Management",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Learning Management System",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Healthcare Education",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Fitness",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Martial Arts",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Videogames",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "News",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Sci-Fi Series",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Stackoverflow",
       "proficiency": null,
       "details": []
@@ -449,9 +379,6 @@
   "certifications": [],
   "training": [
     {
-      "source_pages": [
-        1
-      ],
       "name": "Project Management Simulation Training",
       "provider": "Getaq Consulting",
       "dates": {
@@ -467,22 +394,18 @@
   ],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": "Status",
       "text": "Fullstack JS Engineer, M.Sc. Digital Media, Consultant"
     },
     {
-      "source_pages": [],
       "heading": "Fields",
       "text": "Project Management, Software Development, Consulting"
     },
     {
-      "source_pages": [],
       "heading": "Tech",
       "text": "Meteor, Javascript, Bootstrap, MongoDB, Git, Webstorm, Sourcetree, Terminal"
     },
     {
-      "source_pages": [],
       "heading": "Loves",
       "text": "Global Game Jam, Sci-Fi series, Stackoverflow, Fitness and Martial Arts"
     }

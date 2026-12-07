@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261107T152825_8c7ed0d7/documents/CV011/repeat_003/structure_cv/extraction.json",
-  "prediction_sha256": "91ead5abbb2ecd7e928d01bbb12b8215312aa6bd7d7a1a4cdb23cc25921fa14c",
+  "prediction_sha256": "62a8db0a5c85a0ecf81db5352fa738a3a1e030d9a44fc4b19902f2ad2c1a4a99",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -545,26 +545,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 1,
-    "expected_facts": 0,
-    "predicted_facts": 1,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -625,7 +605,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "ACTIVITES",
             "text": "Tutoriels\nActualités Tech\nJeux Cérébrale\nSport\n8 repos publique dans mon Compte GitHub"
           }
@@ -740,37 +719,30 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "Je suis toujours ala recherche de nouveaux projets interdisciplinaires passionnants liés a la physique."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "LEF\nJe suis dipl6me en Physique Electronique avec une experience de travail dans des projets de recherche.\n\n_ Physique Electronique,\ncomme dernier dipl6me de Université Hassan II de Casablanca : Faculté des Sciences Ben M'’sik."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "COMPETENCES\nLa plus grande partie de ma contribution a mon travail se situe dans le domaine du développement et maintenance informatique.\n\nFrang¢ais (B2)\n\nDéveloppement\nMaintenance =\n‘ Désigne\n\nAnglais (A2) Schématisation\nSOFTWARE PROGRAMS\nPyCharm ™ CLion Terminal Proteus git\n\nJ'utilise regulierement pour mes projets de développement PyCharm et CLion comme IDE, et j'utilise pour la capture schematique et la simulation Proteus CAD."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "D\nGo\n| OS\n\nwt [ windows)\nFe [macos)\n\nDEVELOPPEMENT INFORMATIQUE\ncE\n\nis c Langage Front End Back End\n\n/> Syntaxe\nuu Bibliothé¢quess\n‘ir DataScience IIIT,\nOo Dii-  ___!\n@ DataAnalyse IIIT\n\nActuellement, je developpe des applications en temps réel avec Python, et crée une interface graphique avec tkinter, et extrait du script ‘file.py' un fichier exécutable par pyinstaller en utilisant auto py to exe."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "ACTIVITES\n=\n=\nO-\n@Q\nx\nf\n\ni\"\nyinstaller\natplotlib\n\nxe)\n3\n\ntkinter\nnumpy\n\nEIBINEIGEIES\nHEGE\n2\n\npandas\n\nParmis les dominantes activites que je pratique est de naviguer sur internet a la recherche de nouvelles sur le monde d'informatique et entraineé sur tous les\n\nCompte GitHub ae qu\nfs) miinteresse.\n\n© Tutoriels\nB® Actualités Tech\n¥#y Jeux Cérébrale\ndans mon\n\n& Sport"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Né le: 24/07/1994\n@ | Casablanca, Maroc\nCi +212 6 22 90 22 21\n\n/@ | najmi.achraf@gmail.com\ngithub.com/NajmiAchraf\n\nstackoverflow.com/users/12854948\n| linkedin.com/in/najmiachraf"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "EDUCATION ET PROJET ET EXPERIENCE\nEducation Projet Expérience Evenement\n\n7/2021 Un mois intensif dans UM6P\nPiscine d'école 1337 42 network\nQ github.com/NajmiAchraf/1337_Piscine\n\n3/2021 Scientific Computing with Python\nDeveloper Certification\n\n(4) freecodecamp.org/certification/\nnajmiachraf/scientific-computing-with-\npython-v7\n\n2/2021 Début du Projet Hydrogeologie\n- Hydrologie des eaux souterraines\n\nQ github.com/NajmiAchraf\n/Hydrogeologie (PROJET PRIVE)\n\n9/2020 Début du Projet Gmail\n- Expéditeur CSV de Google messagerie\n© github.com/NajmiAchraf/Gmail\n\n4/2020 Mis le projet MathPy dans GitHub\nQ github.com/NajmiAchraf/MathPy\n(PROJET PRIVE)\n\nProjet MathPy est constamment mis a jour\n\n12/2019 Debut du Projet MathPy\n* Calculatrice Scientifique Moderne\n\n9/2019 Debuter a apprendre Python\n\n6/2019 Licence d'Etudes Fondamentales\n(LEF)\n\n+ Filiere : Science Matiere Physique\n- Parcours ; Electronique /no_think"
           }

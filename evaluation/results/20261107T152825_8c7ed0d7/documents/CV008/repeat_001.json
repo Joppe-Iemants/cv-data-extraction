@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261107T152825_8c7ed0d7/documents/CV008/repeat_001/structure_cv/extraction.json",
-  "prediction_sha256": "559eef2e97f1480755784ae7bda54806158de5a7f3b18626121c4bfd3e397e07",
+  "prediction_sha256": "ec7a8759501e87c1e275db45cd47a00f511dc6292da621908fb70685d04459ed",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -809,74 +809,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 9,
-    "expected_facts": 0,
-    "predicted_facts": 9,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[3->3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[4->4].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[5->5].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -1074,7 +1006,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "NOVELL eDirectory\nShibboleth as identity Provider combined with ldap\n e SLES11\n e Git for configuration and documentation versioning\n\nAchievements include:\n e Drastically accelerated ( 20x faster) the update process and improved its reliability by introduction of centralized configuration management\n e Extended the python-ldap library with interfaces for simplified access and modification of LDAP-Objects and searches\n e Introduction of a complete and reliable centralized logging solution including log filtering and alerting for both windows and Linux systems"
           }

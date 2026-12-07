@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "Mia Evans",
     "headline": null,
     "emails": [
@@ -23,10 +20,6 @@
   "summary": "Cybersecurity professional with 10+ years across enterprises, MSPs, and outsourced operations. Focused on audits, vuln testing, secure design, and systems design.",
   "work_experience": [
     {
-      "source_pages": [
-        1,
-        2
-      ],
       "employer": "CyberCX",
       "role": "Senior Security Engineer",
       "client": null,
@@ -48,9 +41,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "Sense of Security",
       "role": "Security Team Lead",
       "client": null,
@@ -71,10 +61,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2,
-        3
-      ],
       "employer": "Brennan IT Pty Ltd",
       "role": "Security Advisor",
       "client": null,
@@ -96,10 +82,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        3,
-        4
-      ],
       "employer": "Transurban",
       "role": "Systems Security Analyst",
       "client": null,
@@ -125,9 +107,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        4
-      ],
       "institution": "Edith Cowan University",
       "qualification": "Bachelor of Science (Computer & Security) (HON)",
       "dates": null,
@@ -136,7 +115,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Firewalls",
       "proficiency": null,
       "details": [
@@ -144,7 +122,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Threat detection",
       "proficiency": null,
       "details": [
@@ -152,7 +129,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Routing",
       "proficiency": null,
       "details": [
@@ -160,7 +136,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "OS",
       "proficiency": null,
       "details": [
@@ -168,7 +143,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Telemetry",
       "proficiency": null,
       "details": [
@@ -176,7 +150,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "IAM",
       "proficiency": null,
       "details": [
@@ -184,7 +157,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Languages",
       "proficiency": null,
       "details": [
@@ -192,7 +164,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Devices",
       "proficiency": null,
       "details": [
@@ -202,7 +173,6 @@
   ],
   "languages": [
     {
-      "source_pages": [],
       "name": "Spanish",
       "proficiency": null,
       "details": []
@@ -210,7 +180,6 @@
   ],
   "certifications": [
     {
-      "source_pages": [],
       "name": "GIAC Certified Incident Handler (GCIH)",
       "issuer": null,
       "date": null,
@@ -219,7 +188,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "COBIT 5 Foundation",
       "issuer": null,
       "date": null,
@@ -229,7 +197,6 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "Referees available upon request"
     }

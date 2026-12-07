@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "MAJID AL SUWAIDI",
     "headline": null,
     "emails": [
@@ -25,9 +22,6 @@
   "summary": null,
   "work_experience": [
     {
-      "source_pages": [
-        1
-      ],
       "employer": "EMIRCOM, UAE",
       "role": "HYBRID CONTRACT",
       "client": null,
@@ -44,9 +38,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "DUBAI POLICE ACADEMY, UAE",
       "role": "ASSISTANT HEAD OF ICT AND LMS LEAD",
       "client": null,
@@ -65,9 +56,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "DUBAI PHARMACY COLLEGE, UAE",
       "role": "IT SUPPORT",
       "client": null,
@@ -87,9 +75,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "SKYLINE UNIVERSITY COLLEGE, UAE",
       "role": "IT SUPPORT",
       "client": null,
@@ -108,9 +93,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "AJMAN UNIVERSITY, UAE",
       "role": "OFFICE SECRETARY",
       "client": null,
@@ -126,9 +108,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "AJMAN UNIVERSITY, UAE",
       "role": "ACADEMIC SECRETARY",
       "client": null,
@@ -147,9 +126,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        1
-      ],
       "institution": "AJMAN UNIVERSITY, UAE",
       "qualification": "MSC., INFORMATION SYSTEMS AJMAN UNIVERSITY MSC. IN INFORMATION SYSTEMS",
       "dates": {
@@ -160,9 +136,6 @@
       "details": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "AJMAN UNIVERSITY, UAE",
       "qualification": "BSC., COMPUTER SCIENCE AJMAN UNIVERSITY BSc. in Computer Science",
       "dates": {
@@ -175,67 +148,56 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Robust analysis ability",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Education focused",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "workplace problem-solving skills",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Analytical mindset to diagnose issues, find root causes, and deliver effective fixes",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Practical grasp of OS, software, and coding",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Outstanding troubleshooting and reasoning",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Inventive troubleshooting to create workarounds or short-term fixes when instant solutions are unavailable",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "High attention to detail",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Skilled in organizing, time, and prioritization",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Efficient diagnostic skills",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Clear communication abilities, covering speaking, writing, and active listening",
       "proficiency": null,
       "details": []
@@ -243,7 +205,6 @@
   ],
   "languages": [
     {
-      "source_pages": [],
       "name": "Arabic",
       "proficiency": {
         "text": "native",
@@ -254,7 +215,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "English",
       "proficiency": {
         "text": "fluent writing and speaking",
@@ -267,42 +227,36 @@
   ],
   "certifications": [
     {
-      "source_pages": [],
       "name": "Cisco CCNA",
       "issuer": null,
       "date": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "SAP TERP10",
       "issuer": null,
       "date": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "CIW Web Design",
       "issuer": null,
       "date": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Office Management Certificate",
       "issuer": null,
       "date": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "QuickBooks ProAdvisor",
       "issuer": null,
       "date": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Online Teaching Certificate, Coursera",
       "issuer": null,
       "date": null,
@@ -311,7 +265,6 @@
   ],
   "training": [
     {
-      "source_pages": [],
       "name": "training in the use of the Canvas system",
       "provider": "Dubai Pharmacy College",
       "dates": {
@@ -322,7 +275,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "training on the use of the Canvas system",
       "provider": "Skyline University College",
       "dates": {
@@ -335,17 +287,14 @@
   ],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": "PUBLICATIONS",
       "text": "° Distributed Systems Review ICCCEEE19"
     },
     {
-      "source_pages": [],
       "heading": "TRAINING COURSES OFFERED",
       "text": "° training in the use of the Canvas system - Dubai Pharmacy College e training on the use of the Canvas system - Skyline University College"
     },
     {
-      "source_pages": [],
       "heading": "WORKSHOPS AND CONFERENCES",
       "text": "¢ Modern Database Query Optimization at University of Sharjah. e Efficient Resource Allocation Methods ¢ Novel Approaches to Network Security ¢ Scalable Machine Learning Frameworks"
     }

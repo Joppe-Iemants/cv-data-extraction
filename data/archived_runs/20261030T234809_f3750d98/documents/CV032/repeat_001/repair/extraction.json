@@ -1,12 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1,
-      2,
-      3,
-      4,
-      5
-    ],
     "full_name": "MARCUS T. WILLIAMS",
     "headline": "Senior Data Scientist",
     "emails": [
@@ -27,7 +20,6 @@
   "summary": "Senior Data Scientist with 12 years of progressive federal experience in statistical modeling, machine learning, and cybersecurity analytics. Demonstrated expertise in designing and deploying large-scale data infrastructure supporting national security missions. Proven track record of leading cross-agency analytical initiatives, mentoring junior data scientists, and translating complex analytical findings into actionable intelligence for senior leadership. Skilled in Python, R, Spark, and cloud-based ML platforms with extensive experience processing classified datasets at scale. Holds active Top Secret/SCI clearance with CI polygraph.",
   "work_experience": [
     {
-      "source_pages": [],
       "employer": "Department of Homeland Security, Cybersecurity and Infrastructure Security Agency (CISA)",
       "role": "Senior Data Scientist (Lead)",
       "client": null,
@@ -62,9 +54,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "National Security Agency (NSA), Cybersecurity Directorate",
       "role": "Data Scientist",
       "client": null,
@@ -99,9 +88,6 @@
       ]
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "U.S. Census Bureau, Center for Statistical Research and Methodology",
       "role": "Mathematical Statistician",
       "client": null,
@@ -142,9 +128,6 @@
       ]
     },
     {
-      "source_pages": [
-        3
-      ],
       "employer": "Department of Homeland Security, Office of Intelligence and Analysis (I&A)",
       "role": "Data Analyst (Pathways Recent Graduate)",
       "client": null,
@@ -188,9 +171,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        3
-      ],
       "institution": "University of Michigan, Ann Arbor, MI",
       "qualification": "Doctor of Philosophy (Ph.D.) in Statistics",
       "dates": {
@@ -205,9 +185,6 @@
       ]
     },
     {
-      "source_pages": [
-        4
-      ],
       "institution": "Georgia Institute of Technology, Atlanta, GA",
       "qualification": "Master of Science (M.S.) in Computational Science and Engineering",
       "dates": {
@@ -222,9 +199,6 @@
       ]
     },
     {
-      "source_pages": [
-        5
-      ],
       "institution": "Howard University, Washington, DC",
       "qualification": "Bachelor of Science (B.S.) in Mathematics, Magna Cum Laude",
       "dates": {
@@ -241,9 +215,6 @@
   ],
   "skills": [
     {
-      "source_pages": [
-        6
-      ],
       "name": "Python",
       "proficiency": null,
       "details": [
@@ -252,9 +223,6 @@
       ]
     },
     {
-      "source_pages": [
-        6
-      ],
       "name": "R",
       "proficiency": null,
       "details": [
@@ -263,9 +231,6 @@
       ]
     },
     {
-      "source_pages": [
-        6
-      ],
       "name": "Big Data",
       "proficiency": null,
       "details": [
@@ -274,9 +239,6 @@
       ]
     },
     {
-      "source_pages": [
-        6
-      ],
       "name": "Cloud/DevOps",
       "proficiency": null,
       "details": [
@@ -285,9 +247,6 @@
       ]
     },
     {
-      "source_pages": [
-        6
-      ],
       "name": "Databases",
       "proficiency": null,
       "details": [
@@ -296,9 +255,6 @@
       ]
     },
     {
-      "source_pages": [
-        6
-      ],
       "name": "Visualization",
       "proficiency": null,
       "details": [
@@ -307,9 +263,6 @@
       ]
     },
     {
-      "source_pages": [
-        6
-      ],
       "name": "Security Tools",
       "proficiency": null,
       "details": [
@@ -318,9 +271,6 @@
       ]
     },
     {
-      "source_pages": [
-        6
-      ],
       "name": "Classified Systems",
       "proficiency": null,
       "details": [
@@ -332,90 +282,60 @@
   "languages": [],
   "certifications": [
     {
-      "source_pages": [
-        4
-      ],
       "name": "AWS Certified Machine Learning – Specialty",
       "issuer": "Amazon Web Services",
       "date": "2023",
       "details": []
     },
     {
-      "source_pages": [
-        4
-      ],
       "name": "Certified Information Systems Security Professional (CISSP)",
       "issuer": "SANS Institute",
       "date": "2022",
       "details": []
     },
     {
-      "source_pages": [
-        4
-      ],
       "name": "GIAC Cyber Threat Intelligence (GCTI)",
       "issuer": "SANS Institute",
       "date": "2021",
       "details": []
     },
     {
-      "source_pages": [
-        4
-      ],
       "name": "Databricks Certified Machine Learning Professional",
       "issuer": "Databricks",
       "date": "2022",
       "details": []
     },
     {
-      "source_pages": [
-        4
-      ],
       "name": "Google Cloud Professional Data Engineer",
       "issuer": "Google",
       "date": "2020",
       "details": []
     },
     {
-      "source_pages": [
-        4
-      ],
       "name": "Intelligence Community Officer Training (ICOT)",
       "issuer": "ODNI",
       "date": "2017",
       "details": []
     },
     {
-      "source_pages": [
-        4
-      ],
       "name": "Federal Executive Institute – Leadership for a Democratic Society",
       "issuer": "OPM",
       "date": "2023",
       "details": []
     },
     {
-      "source_pages": [
-        4
-      ],
       "name": "Certified Analytics Professional (CAP)",
       "issuer": "INFORMS",
       "date": "2019",
       "details": []
     },
     {
-      "source_pages": [
-        4
-      ],
       "name": "SANS SEC504: Hacker Tools, Techniques, and Incident Handling",
       "issuer": "SANS Institute",
       "date": "2018",
       "details": []
     },
     {
-      "source_pages": [
-        4
-      ],
       "name": "DHS Cybersecurity Workforce Development Program – Advanced Track",
       "issuer": "DHS CDM",
       "date": "2021",
@@ -425,31 +345,18 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [
-        4,
-        5
-      ],
       "heading": "PUBLICATIONS",
       "text": "1. Williams, M.T., Richardson, A.L., & Park, S. (2023). \"Graph Neural Networks for Lateral Movement Detection in Enterprise Networks.\" Proceedings of the ACM Conference on Computer and Communications Security (CCS), pp. 1847–1862.\n2. Williams, M.T. & Okonkwo, J.K. (2020). \"Deep Learning Approaches to Encrypted Traffic Classification for Cyber Threat Detection.\" IEEE Transactions on Information Forensics and Security, 15(4), pp. 2891–2904.\n3. Williams, M.T., Huang, P., & Torres, R. (2017). \"Bayesian Hierarchical Models for Small Area Estimation in the American Community Survey.\" Journal of the American Statistical Association, 112(518), pp. 564–578.\n4. Williams, M.T. & Rothwell, S.T. (2016). \"Scalable Entity Resolution Using Locality-Sensitive Hashing with Applications to Administrative Records.\" Survey Methodology, 42(1), pp. 89–107.\n5. Williams, M.T., Chen, R.M., & Foster, K. (2015). \"Statistical Methods for Detecting Anomalous Patterns in Suspicious Activity Reporting.\" Journal of Homeland Security and Emergency Management, 12(3), pp. 445–468.\n6. Williams, M.T. (2012). \"Bayesian Nonparametric Methods for Large-Scale Record Linkage with Applications to National Security Databases.\" Doctoral Dissertation, University of Michigan."
     },
     {
-      "source_pages": [
-        5
-      ],
       "heading": "AWARDS AND RECOGNITION",
       "text": "• DHS Secretary’s Award for Excellence in Cybersecurity | 2023\n• Presidential Rank Award – Meritorious Service (Nominated) | 2023\n• NSA Director’s Distinguished Service Medal | 2020\n• DHS Under Secretary’s Special Act Award ($5,000) | 2022\n• Federal Employee of the Year – Data Science Category | 2019\n• Census Bureau Bronze Medal | 2016"
     },
     {
-      "source_pages": [
-        6
-      ],
       "heading": "PROFESSIONAL AFFILIATIONS",
       "text": "• American Statistical Association (ASA) – Member, Section on National Defense and Homeland Security (2012–Present); Program Committee, JSM Government Statistics Section (2019–2021)\n• Institute for Operations Research and Management Sciences (INFORMS) – Member, Analytics Society (2014–Present)\n• Association for Computing Machinery (ACM) – Member, Special Interest Group on Security, Audit and Control (SIGSAC) (2017–Present)\n• Intelligence and National Security Alliance (INSA) – Member, Cyber Council (2021–Present)\n• National Society of Black Engineers (NSBE) – Member; Mentor, NSBE Jr. Data Science Pipeline Program (2015–Present)\n• Federal Data Science Community of Practice – Co-Chair (2022–Present); Founding member (2019)"
     },
     {
-      "source_pages": [
-        6
-      ],
       "heading": "REFERENCES",
       "text": "Available upon request. Federal supervisor references can be verified through the DHS Office of Human Capital, (202) 555-0100."
     }

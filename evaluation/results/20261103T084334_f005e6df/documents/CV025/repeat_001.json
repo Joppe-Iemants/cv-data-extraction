@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261103T084334_f005e6df/documents/CV025/repeat_001/structure_cv/extraction.json",
-  "prediction_sha256": "3fb79c98a6696524ee3945f363d0c61eb720205cca4d8706e656250b604b4fea",
+  "prediction_sha256": "55769c9b1979cd17e39c7943dd22b72d09315c5d14272b63211c10b11959483a",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -377,80 +377,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 10,
-    "expected_facts": 0,
-    "predicted_facts": 10,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[3->3].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[4->4].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[5->5].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[6->6].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "education[1->1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [

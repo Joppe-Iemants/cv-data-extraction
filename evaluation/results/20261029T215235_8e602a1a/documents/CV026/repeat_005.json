@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261029T215235_8e602a1a/documents/CV026/repeat_005/structure_cv/extraction.json",
-  "prediction_sha256": "03c3d459c02a792d3285c33e416393fca9f5d8145db2b878cb02a34926397489",
+  "prediction_sha256": "c241272726fc950c0ed783a17e7e79ec5e3a1f7edc431f2911d89699263236cf",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -431,68 +431,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 8,
-    "expected_facts": 0,
-    "predicted_facts": 8,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[3->3].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "education[1->1].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "education[2->2].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -527,12 +465,10 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "HONORS & RECOGNITIONS",
             "text": "Bronze Star Medal\nMeritorious Service Medal\nArmy Commendation Medal\nArmy Achievement Medal"
           },
           {
-            "source_pages": [],
             "heading": "TECHNICAL STRENGTHS",
             "text": "Google Workspace\nConfluence\nSAP ERP"
           }
@@ -578,12 +514,10 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "Google Workspace | Confluence | SAP ERP"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Bronze Star Medal, 2004, 2009\nMeritorious Service Medal, 2017, 2019, 2023\nArmy Commendation Medal, 2005, 2007, 2008, 2009, 2014\nArmy Achievement Medal, 2001, 2002, 2003, 2004, 2005, 2006"
           }

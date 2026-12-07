@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261107T152825_8c7ed0d7/documents/CV010/repeat_004/structure_cv/extraction.json",
-  "prediction_sha256": "7a57653d5ebaa2737676761062c750e2119c40b05ef9ebff548533a7059a6539",
+  "prediction_sha256": "bc51028870b9ec89ad4eb016ba362a2e5f60433dfdb3b37b7dd63ad4513e88f1",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -383,26 +383,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 1,
-    "expected_facts": 0,
-    "predicted_facts": 1,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -463,7 +443,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "ACTIVITIES",
             "text": "Tutorials\nTech News\nBrain Games\nSport\n8 public repos in my GitHub Account"
           }
@@ -481,17 +460,14 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "SOFTWARE PROGRAMS\n\nPyCharm = CLion Terminal Proteus git\n\nD\nG0O0cd0°o\nOs |\n\n| regularly use for my development projects\nPyCharm and CLion as IDE, and | use for\n\na | schematic capture and simulation Proteus\n\n| & | macos| CAD.\n® Pythons © Cc\n\n</> Syntax\n\nDevelopment\n\nMaintenance\n\nQn Design\n\nSchematization\n\nCE“\nLanguage Front End Back End\n\nuilt-in\n\niu, Libraries\n\n4lr Data Science\n& Gui\n\n@ Data Analysis\n\nyinstaller\natplotlib\n\nod ee be\n3\nKe}\n<\n\ntkinter\n\nCurrently, | am developing realtime applications with numpy\nPython, and creating a GUI with tkinter, and extracting\nfrom the script ‘file.py’ an executable file by pyinstaller\nusing auto py to exe."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "ACTIVITIES\n\nLT © Tutorials 8\n\nAmong the dominant\nactivities that | practice\n\npublic\nrepos\n\nTech News in search of news on\n\nthe computer world\nand trained on all the\n tutorials that interests\ne.\n\n¥#¥ Brain Games\nin my\nGitHub Account\n)\n\n& Sport\n\n3\n\nFY 801m : 7/24/1994\n@ | Casablanca, Morocco github.com/NajmiAchraf\nPE] 212 6 22 90 22 21\n| Driver's license : B\n\nis to browse the internet\n\n@ | najmi.achraf@gmail.com\n\na stackoverflow.com/users/12854948\n| linkedin.com/in/najmiachraf"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "EDUCATION & PROJECT & EXPERIENCE\n\nee ee\nEducation Project Experience Event\n\n7/2021 One intensive month in UM6P\nPiscine of 1337 school 42 network\nQ github.com/NajmiAchraf/1337_Piscine\n\n3/2021 Scientific Computing with Python\nDeveloper Certification\n\n(4) freecodecamp.org/certification/\nnajmiachraf/scientific-computing-with-\npython-v7\n\n2/2021 Start the Hydrogeology Project\n+ Groundwater Hydrology\n\n© github.com/NajmiAchraf\n/Hydrogeologie (PROJET PRIVE)\n\n9/2020 Start the Gmail Project\n+ CSV Google-mail Sender\n\n© github.com/NajmiAchraf/Gmail\n\n4/2020 Set MathPy Project in GitHub\nQ github.com/NajmiAchraf/MathPy\n(PROJET PRIVE)\n\nMathPy Project is constantly updating\n\n12/2019 Start the MathPy Project\n* Modern Scientific Calculator\n\n9/2019 Beginning of learning Python\n\n6/2019 Bachelor of General Studies (BGS)\n* Series : Matter Science Physics\n+ Course : Electronic"
           }

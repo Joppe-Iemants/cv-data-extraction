@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261103T084334_f005e6df/documents/CV010/repeat_001/structure_cv/extraction.json",
-  "prediction_sha256": "dd5861528cf4cfbb991662d0c7cc655f004b4276e4c5319e7fc3b1e014a21f75",
+  "prediction_sha256": "1fb2d253991a778b5da07797d58fc0097913fff56188082a3f9029e449b0f8d1",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -617,74 +617,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 9,
-    "expected_facts": 0,
-    "predicted_facts": 9,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:2].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:3].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:4].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:5].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:6].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -745,7 +677,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "ACTIVITIES",
             "text": "Tutorials\nTech News\nBrain Games\nSport\n8 public repos in my GitHub Account"
           }
@@ -815,17 +746,14 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "Maintenance\n\n        Schematization\n\nPyCharm\n\n   B\n\nWindows\n\nmacOS\n\nCLion\n\nTerminal\n\nProteus\n\nMD\n\nOS\n\nI regularly use for my development projects\n  PyCharm and CLion as IDE, and I use for\n schematic capture and simulation Proteus\n                 CAD."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Language Front End Back End\n\n                * & ] & LATEX\n\n                â  built-in\n\n                  B  pyinstaller\n\n                matplotlib\n            & sympy\n\nIT DEVELOPMENT\n\n*  Python 3  ]\n\n  Î Syntax\n\n  d Libraries\n\nÑ Data Science\n\n          GUI\n\n¡ Data Analysis\n\ntkinter\nnumpy\npandas\n\nCurrently, I am developing realtime applications with\nPython, and creating a GUI with tkinter, and extracting\nfrom the script ‘file.py‘ an executable file by pyinstaller\n               using auto py to exe."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "ACTIVITIES\n\nAmong the dominant\n activities that I practice\nis to browse the internet\n  in search of news on\n  the computer world\n and trained on all the\n tutorials that interests\n        me.\n\n Tutorials   8\n\nZ Tech News          public\n\nZ Tech News\n\nrepos\n\n      in my\nGitHub Account\n\n§ Brain Games\n\nÎ Sport /no_think"
           }

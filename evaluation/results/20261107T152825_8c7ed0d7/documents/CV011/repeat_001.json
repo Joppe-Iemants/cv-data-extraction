@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261107T152825_8c7ed0d7/documents/CV011/repeat_001/structure_cv/extraction.json",
-  "prediction_sha256": "01bb932e0373b874a9f6876c289f2645e5318798ac71d7ca3de978115c64ef56",
+  "prediction_sha256": "54b869e3c5b50968d758e92b5c7ede8258ac78f8ec6a6c33d0d5dd06b9a31d3c",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -797,26 +797,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 1,
-    "expected_facts": 0,
-    "predicted_facts": 1,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -877,7 +857,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "ACTIVITES",
             "text": "Tutoriels\nActualités Tech\nJeux Cérébrale\nSport\n8 repos publique dans mon Compte GitHub"
           }
@@ -1040,87 +1019,70 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "Né le: 24/07/1994"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Casablanca, Maroc"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Ci +212 6 22 90 22 21"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "/@ | najmi.achraf@gmail.com"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "github.com/NajmiAchraf"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "stackoverflow.com/users/12854948"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "linkedin.com/in/najmiachraf"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Education Projet Expérience Evenement"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "7/2021 Un mois intensif dans UM6P Piscine d'école 1337 42 network Q github.com/NajmiAchraf/1337_Piscine"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "3/2021 Scientific Computing with Python Developer Certification (4) freecodecamp.org/certification/najmiachraf/scientific-computing-with-python-v7"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "2/2021 Début du Projet Hydrogeologie - Hydrologie des eaux souterraines Q github.com/NajmiAchraf/Hydrogeologie (PROJET PRIVE)"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "9/2020 Début du Projet Gmail - Expéditeur CSV de Google messagerie © github.com/NajmiAchraf/Gmail"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "4/2020 Mis le projet MathPy dans GitHub Q github.com/NajmiAchraf/MathPy (PROJET PRIVE)"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Projet MathPy est constamment mis a jour"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "12/2019 Debut du Projet MathPy * Calculatrice Scientifique Moderne"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "9/2019 Debuter a apprendre Python"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "6/2019 Licence d'Etudes Fondamentales (LEF) + Filiere : Science Matiere Physique - Parcours ; Electronique /no_think"
           }

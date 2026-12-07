@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "Mia Evans",
     "headline": "Cybersecurity professional with 10+ years across enterprises, MSPs, and outsourced operations. Focused on audits, vuln testing, secure design, and systems design.",
     "emails": [
@@ -25,10 +22,6 @@
   "summary": "CyberCX                                 2019 – 2023\n                                         Senior Security Engineer     vulnerability scan, secure design,\n   and system design.\n                                    Sense of Security                           2016 – 2019\n                                         Security Team Lead\n                                    Brennan IT Pty Ltd                         2014 – 2016\n                                         Security Advisor\n                                    Transurban                               2011– 2013\n                                         Systems Security Analyst",
   "work_experience": [
     {
-      "source_pages": [
-        1,
-        3
-      ],
       "employer": "CyberCX",
       "role": "Senior Security Engineer",
       "client": null,
@@ -58,10 +51,6 @@
       ]
     },
     {
-      "source_pages": [
-        1,
-        3
-      ],
       "employer": "Sense of Security",
       "role": "Security Team Lead",
       "client": null,
@@ -91,10 +80,6 @@
       ]
     },
     {
-      "source_pages": [
-        1,
-        3
-      ],
       "employer": "Brennan IT Pty Ltd",
       "role": "Security Advisor",
       "client": null,
@@ -129,10 +114,6 @@
       ]
     },
     {
-      "source_pages": [
-        1,
-        3
-      ],
       "employer": "Transurban",
       "role": "Systems Security Analyst",
       "client": null,
@@ -170,9 +151,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        5
-      ],
       "institution": "Edith Cowan University",
       "qualification": "Bachelor of Science (Computer & Security) (HON)",
       "dates": {
@@ -185,7 +163,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Firewalls",
       "proficiency": {
         "text": "Palo Alto, pfSense, Fortinet, Juniper, SonicWall, Check Point, iptables, nftables, ipfw, pf, etc.",
@@ -196,7 +173,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Threat detection",
       "proficiency": {
         "text": "UEBA, IDS, Suricata, Zeek, Tripwire",
@@ -207,7 +183,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Routing",
       "proficiency": {
         "text": "IPv6, 802.1X, Wi-Fi LAN, BGP, OSPF, IKEv2, TLS, GRE, IPsec, PSK, EAP, etc.",
@@ -218,7 +193,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "OS",
       "proficiency": {
         "text": "Windows Server, Linux, AIX, macOS",
@@ -229,7 +203,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Telemetry",
       "proficiency": {
         "text": "NMS, Icinga, Cacti",
@@ -240,7 +213,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "IAM",
       "proficiency": {
         "text": "Duo MFA, YubiKey, SAML, SSO",
@@ -251,7 +223,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Languages",
       "proficiency": {
         "text": "Python, PowerShell, PHP, Perl, KQL, SQL, C, Bash",
@@ -262,7 +233,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Devices",
       "proficiency": {
         "text": "HP, HPE blades, Cisco NX-OS, F5 BIG-IP",
@@ -275,7 +245,6 @@
   ],
   "languages": [
     {
-      "source_pages": [],
       "name": "Spanish",
       "proficiency": {
         "text": "Conversant",
@@ -288,7 +257,6 @@
   ],
   "certifications": [
     {
-      "source_pages": [],
       "name": "GIAC Certified Incident Handler (GCIH)",
       "issuer": "GIAC",
       "date": "2019",
@@ -297,7 +265,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "COBIT 5 Foundation",
       "issuer": "COBIT",
       "date": "2019",
@@ -307,27 +274,22 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "AREAS OF EXPERTISE\n•  Strong background in varied\n    technical aspects of\n    Cybersecurity, including\n    Firewalls, IDS/IPS, Routing,\n   OS, and dedicated cyber tools.\n\n•   Expertise in security review and\n    vulnerability scan, secure design,\n   and system design.\n\n•  Proven track record of\n    stakeholder influence and\n    progressing Cybersecurity\n     initiatives.\n\n•  Outstanding presentation skills.\n•  Conversant in Spanish."
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "CAREER SUMMARY\nCyberCX                                 2019 – 2023\n                                         Senior Security Engineer     vulnerability scan, secure design,\n   and system design.\n                                    Sense of Security                           2016 – 2019\n                                         Security Team Lead\n                                    Brennan IT Pty Ltd                         2014 – 2016\n                                         Security Advisor\n                                    Transurban                               2011– 2013\n                                         Systems Security Analyst"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "TERTIARY EDUCATION\n•   Edith Cowan University\n   Bachelor of Science (Computer & Security) (HON)"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "FURTHER PROFESSIONAL DEVELOPMENT\n•  GIAC Certified Incident Handler (GCIH)\n   Achieved exam scores of 97% and 99%\n\n•  COBIT 5 Foundation"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "TECHNICAL PROFICIENCY\n•   Firewalls: Palo Alto, pfSense, Fortinet, Juniper, SonicWall, Check Point, iptables,\n    nftables, ipfw, pf, etc.\n•  Threat detection: UEBA, IDS, Suricata, Zeek, Tripwire\n•   Routing: IPv6, 802.1X, Wi‑Fi LAN, BGP, OSPF, IKEv2, TLS, GRE, IPsec, PSK, EAP, etc.\n\n•  OS: Windows Server, Linux, AIX, macOS\n•   Telemetry: NMS, Icinga, Cacti\n•  IAM: Duo MFA, YubiKey, SAML, SSO\n•  Languages: Python, PowerShell, PHP, Perl, KQL, SQL, C, Bash\n•  Devices: HP, HPE blades, Cisco NX-OS, F5 BIG-IP"
     }

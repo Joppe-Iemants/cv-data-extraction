@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261029T215235_8e602a1a/documents/CV011/repeat_001/structure_cv/extraction.json",
-  "prediction_sha256": "5995cdbefbd3071be5b20770fa873c0df2d8b6d90ddf8b69a869e0ed13a38883",
+  "prediction_sha256": "0dc284ca8fb7eddba764e56b8749e142a5e92d65a3418c35d19c8136ef903d51",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -449,56 +449,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 6,
-    "expected_facts": 0,
-    "predicted_facts": 6,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -559,7 +509,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "ACTIVITES",
             "text": "Tutoriels\nActualités Tech\nJeux Cérébrale\nSport\n8 repos publique dans mon Compte GitHub"
           }
@@ -631,27 +580,22 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "Je suis diplômé en Physique, Électronique avec une expérience de travail dans des projets de recherche. comme dernier diplôme de Physique."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Je suis toujours à la recherche de nouveaux projets interdisciplinaires passionnants liés à la physique."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "SOFTWARE PROGRAMS\n      PyCharm  MD     CLion   Terminal  Proteus  £             ¥ github.com/NajmiAchraf\n                                                                                /Hydrogeologie (PROJET PRIVÉ)\n\n       B   ð     B   \\\n      û     Ï\n\n                                                                     9/2020 Début du Projet Gmail\n                                                                                                                          • Expéditeur CSV de Google messagerie\n OS                                 J’utilise régulièrement pour mes projets de        ¥ github.com/NajmiAchraf/Gmail\n                          développement PyCharm et CLion comme\n ü  Windows                                IDE, et j’utilise pour la capture schématique et\n                                              la simulation Proteus CAD.\n   macOS"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "DEVELOPPEMENT INFORMATIQUE                                         4/2020 Mis le projet MathPy dans GitHub\n                                            ¥ github.com/NajmiAchraf/MathPy\n *  Python 3  ]  C                                                        (PROJET PRIVÉ)\n                         Langage  Front End Back End                               Projet MathPy est constamment mis à jour\n\n  Î Syntaxe                       * & ] & LATEX\n d Bibliothèques                       â  intégré\n Ñ Data Science                           B  pyinstaller              12/2019 Début du Projet MathPy\n                                                                                                                          • Calculatrice Scientifique Moderne\n           GUI                      matplotlib\n ¡ Data Analyse                  & sympy\n\n                            ;  tkinter\n Actuellement, je développe des applications en temps                              9/2019 Débuter à apprendre Python\n                                              numpy\n réel avec Python, et crée une interface graphique avec\n tkinter, et extrait du script ‘file.py‘ un fichier exécutable   L  pandas\n       par pyinstaller en utilisant auto py to exe.                                                                          6/2019 Licence d’Études Fondamentales\n                                                                                            (LEF)"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "ACTIVITES                                                                                                         • Filière : Science Matière Physique\n                                                Parmis les dominantes        Tutoriels\n                                                           activités que je pratique\n                                                       est de naviguer sur         8\n                                                         internet à la recherche      Z Actualités Tech      repos\n                                 publique       de nouvelles sur le\n       § Jeux Cérébrale               monde d’informatique\n                                                       et entraîné sur tous les\n                               dans mon\n        Î Sport                                         tutoriels qui\n                         Compte GitHub                                                             m’intéresse.         2019"
           }

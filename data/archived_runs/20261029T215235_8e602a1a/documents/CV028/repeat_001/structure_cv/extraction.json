@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "MAJID AL SUWAIDI",
     "headline": null,
     "emails": [
@@ -23,9 +20,6 @@
   "summary": "IT professional with 7+ years in site administration, e-learning, and academic office roles. Duties cover publishing content, building and maintaining pages, and administering Plesk (mail, backups, etc.).  I also oversee the ERP and LMS, including virtual classes, e-exams, admin accounts, training, and exam uploads. I also instruct courses like Intro to CS, Modeling, and Simulation.",
   "work_experience": [
     {
-      "source_pages": [
-        1
-      ],
       "employer": "EMIRCOM, UAE",
       "role": "HYBRID CONTRACT",
       "client": null,
@@ -42,9 +36,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "DUBAI POLICE ACADEMY, UAE",
       "role": "ASSISTANT HEAD OF ICT AND LMS LEAD",
       "client": null,
@@ -63,9 +54,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "DUBAI PHARMACY COLLEGE, UAE",
       "role": "IT SUPPORT",
       "client": null,
@@ -85,9 +73,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "SKYLINE UNIVERSITY COLLEGE, UAE",
       "role": "IT SUPPORT",
       "client": null,
@@ -106,9 +91,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "OFFICE SECRETARY",
       "role": null,
       "client": null,
@@ -124,9 +106,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "AJMAN UNIVERSITY, UAE",
       "role": "ACADEMIC SECRETARY",
       "client": null,
@@ -145,9 +124,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        1
-      ],
       "institution": "AJMAN UNIVERSITY",
       "qualification": "MSC., INFORMATION SYSTEMS AJMAN UNIVERSITY",
       "dates": {
@@ -160,9 +136,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "AJMAN UNIVERSITY",
       "qualification": "BSC., COMPUTER SCIENCE AJMAN UNIVERSITY",
       "dates": {
@@ -177,57 +150,36 @@
   ],
   "skills": [
     {
-      "source_pages": [
-        1
-      ],
       "name": "Robust analysis ability",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "workplace problem-solving skills.",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "Practical grasp of OS, software, and coding",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "Outstanding troubleshooting and reasoning skills",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "High attention to detail",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "Skilled in organizing, time, and prioritization",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "Clear communication abilities, covering speaking, writing, and active listening.",
       "proficiency": null,
       "details": []
@@ -235,7 +187,6 @@
   ],
   "languages": [
     {
-      "source_pages": [],
       "name": "Arabic",
       "proficiency": {
         "text": "native",
@@ -246,7 +197,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "English",
       "proficiency": {
         "text": "fluent writing and speaking",
@@ -259,42 +209,36 @@
   ],
   "certifications": [
     {
-      "source_pages": [],
       "name": "Cisco CCNA",
       "issuer": null,
       "date": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "SAP TERP10",
       "issuer": null,
       "date": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "CIW Web Design",
       "issuer": null,
       "date": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Office Management Certificate",
       "issuer": null,
       "date": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "QuickBooks ProAdvisor",
       "issuer": null,
       "date": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Online Teaching Certificate, Coursera",
       "issuer": null,
       "date": null,
@@ -303,7 +247,6 @@
   ],
   "training": [
     {
-      "source_pages": [],
       "name": "training in the use of the Canvas system - Dubai Pharmacy College",
       "provider": null,
       "dates": {
@@ -314,7 +257,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "training on the use of the Canvas system - Skyline University College",
       "provider": null,
       "dates": {
@@ -327,22 +269,18 @@
   ],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": "PUBLICATIONS",
       "text": "PUBLICATIONS\n\n   Distributed Systems Review ICCCEEE19"
     },
     {
-      "source_pages": [],
       "heading": "WORKSHOPS AND CONFERENCES",
       "text": "WORKSHOPS AND CONFERENCES\n\n   Modern Database Query Optimization at University of Sharjah.\n    Efficient Resource Allocation Methods\n   Novel Approaches to Network Security\n    Scalable Machine Learning Frameworks"
     },
     {
-      "source_pages": [],
       "heading": "SOFTWARE",
       "text": "SOFTWARE\n\n  Windows 7, 8, 10, 11, and Fedora.\n  Google Workspace\n  PHP, XSL, XML\n   Drupal."
     },
     {
-      "source_pages": [],
       "heading": "CERTIFICATES",
       "text": "CERTIFICATES\n\n    Cisco CCNA\n   SAP TERP10\n   CIW Web Design\n    Office Management Certificate\n   QuickBooks ProAdvisor\n   Online Teaching Certificate, Coursera"
     }

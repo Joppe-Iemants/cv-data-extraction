@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261103T084334_f005e6df/documents/CV007/repeat_003/structure_cv/extraction.json",
-  "prediction_sha256": "f43a80738f95b5e2151a92bf1873b09429d638fb136bbacd32c3d2dcd4bf4fa2",
+  "prediction_sha256": "54d67237acfb0773fe7f3be272d238b46ec0b27dec0172dad71432d612610c6a",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -347,74 +347,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 9,
-    "expected_facts": 0,
-    "predicted_facts": 9,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[3->3].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "education[1->2].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "education[2->3].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -488,7 +420,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "ACTIVITIES",
             "text": "Gaming, music, cycling (icons)"
           }
@@ -563,27 +494,22 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "FIELDS\n\n/ Software Development\n⋆⋆⋆⋆⋆⋆⋆⋆⋆⋆\n\n: Consulting\n⋆⋆⋆⋆⋆⋆⋆⋆⋆⋆\n\n0  Project Management\n⋆⋆⋆⋆⋆⋆⋆⋆⋆⋆"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "TECHNOLOGIES\n\n/ JavaScript\n\n/ Meteor\n\n         t Blaze\n\n         MongoDB\n\n             0  Git"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "TOOLS\n\n/ Webstorm  0 SourceTree\n\n& Terminal ` Inkscape \" Blender"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "ACTIVITIES\n\n    e"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "OPERATING SYSTEMS\n\nCoypright 2018 jkuester@uni-bremen.de · licensed under MIT license"
           }

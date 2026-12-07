@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261107T152825_8c7ed0d7/documents/CV027/repeat_001/structure_cv/extraction.json",
-  "prediction_sha256": "76aabc7ccd2741404e2219946f22a9f0e9ee35b28513cd2d664e24a4f00b6467",
+  "prediction_sha256": "4cbc14372f18dec6549b0a16bcd615dd8f4a4e9335150ca27628cc47c3410890",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -281,50 +281,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 5,
-    "expected_facts": 0,
-    "predicted_facts": 5,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -374,7 +330,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "AWARDS & RECOGNITION",
             "text": "Rising Star Recognition\nKey Contributor"
           }
@@ -422,12 +377,10 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "¢ Rising Star Recognition - Infosys\n¢ Key Contributor - Cognizant"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "LANGUAGES\nEnglish | Telugu | Hindi | Kannada"
           }

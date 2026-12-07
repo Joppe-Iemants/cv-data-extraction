@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261103T084334_f005e6df/documents/CV008/repeat_001/structure_cv/extraction.json",
-  "prediction_sha256": "ef8d1ba2922787e745a325c190577024474a1f58f23b9dc1f7b7704d955af6ae",
+  "prediction_sha256": "bb176806789d373553a8c15ba3ac2becd241b2fb7a06812adea3a35ea44b55b8",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -526,74 +526,6 @@
   ],
   "matching_review_required": false,
   "matching_warnings": [],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 9,
-    "expected_facts": 0,
-    "predicted_facts": 9,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[3->3].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "work_experience[4->4].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "work_experience[5->5].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 4,
-        "count": 1
-      },
-      {
-        "path": "education[1->1].source_pages",
-        "result": "unexpected",
-        "page": 4,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -830,22 +762,18 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "Achievements include:\n\n• Drastically accelerated ( 20x faster) the update process and improved its reliability by introduction of centralized configuration management\n\n• Extended the python-ldap library with interfaces for simplified access and modification of LDAP-Objects and searches\n\n• Introduction of a complete and reliable centralized logging solution including log filtering and alerting for both windows and Linux systems"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Achievements include:\n\n• Implementing code coverage and dynamic code checker for c++ legacy source code based on gcov\n\n• Introduction of Python + Environment in project"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Achievements include:\n\n• Customized wiki and documentation application for developers with Jenkins and Git integration\n\n• Django web application to test the product performance using selenium tests in background with customizable tests / test environments ad a graphical evaluation using the jqPlot library (also Jaiascript / jQuery)\n\n• Improvement of the overall code quality by raising test coverage (+ ˜30%) and identification + elimination of potential code flaws"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Achievements include:\n\n• Definition of uniform standards\n\n• Introduction of the standard Linux stack as global toolset for data analysis in project"
           }

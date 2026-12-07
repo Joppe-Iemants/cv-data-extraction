@@ -1,6 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [],
     "full_name": "ACHRAF NAJMI",
     "headline": "ELECTRO INFO PHYSICIST",
     "emails": [
@@ -32,7 +31,6 @@
   "work_experience": [],
   "projects": [
     {
-      "source_pages": [],
       "name": "Hydrogeology Project",
       "organization": "Groundwater Hydrology",
       "client": "PROJET PRIVÉ",
@@ -48,7 +46,6 @@
       "skills": []
     },
     {
-      "source_pages": [],
       "name": "Gmail Project",
       "organization": "CSV Google-mail Sender",
       "client": "PROJET PRIVÉ",
@@ -64,7 +61,6 @@
       "skills": []
     },
     {
-      "source_pages": [],
       "name": "MathPy Project",
       "organization": "Modern Scientific Calculator",
       "client": "PROJET PRIVÉ",
@@ -82,7 +78,6 @@
   ],
   "education": [
     {
-      "source_pages": [],
       "institution": "University Hassan II of Casablanca",
       "qualification": "BGS Physics Electronic",
       "dates": {
@@ -98,7 +93,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Python 3",
       "proficiency": {
         "text": null,
@@ -109,7 +103,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "C",
       "proficiency": {
         "text": null,
@@ -120,7 +113,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "C++",
       "proficiency": {
         "text": null,
@@ -131,7 +123,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Syntax",
       "proficiency": {
         "text": null,
@@ -142,7 +133,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Libraries",
       "proficiency": {
         "text": null,
@@ -153,7 +143,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Data Science",
       "proficiency": {
         "text": null,
@@ -164,7 +153,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "GUI",
       "proficiency": {
         "text": null,
@@ -175,7 +163,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Data Analysis",
       "proficiency": {
         "text": null,
@@ -186,7 +173,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Development",
       "proficiency": {
         "text": null,
@@ -197,7 +183,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Maintenance",
       "proficiency": {
         "text": null,
@@ -208,7 +193,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Design",
       "proficiency": {
         "text": null,
@@ -219,7 +203,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Schematization",
       "proficiency": {
         "text": null,
@@ -232,7 +215,6 @@
   ],
   "languages": [
     {
-      "source_pages": [],
       "name": "French",
       "proficiency": {
         "text": "B2",
@@ -243,7 +225,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "English",
       "proficiency": {
         "text": "A2",
@@ -256,7 +237,6 @@
   ],
   "certifications": [
     {
-      "source_pages": [],
       "name": "Scientific Computing with Python Developer Certification",
       "issuer": "freeCodeCamp.org",
       "date": "3/2021",
@@ -267,7 +247,6 @@
   ],
   "training": [
     {
-      "source_pages": [],
       "name": "Beginning of learning Python",
       "provider": null,
       "dates": {
@@ -280,32 +259,26 @@
   ],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": "EDUCATION & PROJECT & EXPERIENCE",
       "text": "2022\nEducation Project Experience Event\n\n7/2021 One intensive month in UM6P Piscine of 137 school 42 network\ngithub.com/NajmiAchraf/137_Piscine\n\n3/2021 Scientific Computing with Python Developer Certification\nfreeCodeCamp.org/certification/najmiachraf/scientific-computing-with-python-v7\n\n2/2021 Start the Hydrogeology Project\nGroundwater Hydrology\ngithub.com/NajmiAchraf/Hydrogeologie (PROJET PRIVÉ)\n\n9/2020 Start the Gmail Project\nCSV Google-mail Sender\ngithub.com/NajmiAchraf/Gmail\n\n4/2020 Set MathPy Project in GitHub\nPROJET PRIVÉ\nMathPy Project is constantly updating\n\n12/2019 Start the MathPy Project\nModern Scientific Calculator\n\n9/2019 Beginning of learning Python\n\n6/2019 Bachelor of General Studies (BGS)\nSeries: Matter Science Physics\nCourse: Electronic"
     },
     {
-      "source_pages": [],
       "heading": "SKILLS",
       "text": "Most of my contribution to my work is in the field of IT development and maintenance."
     },
     {
-      "source_pages": [],
       "heading": "SOFTWARE PROGRAMS",
       "text": "PyCharm\nMD\nClio\nTerminal\nProteus\ngit\n\nI regularly use for my development projects PyCharm and Clio as IDE, and I use for schematic capture and simulation Proteus CAD."
     },
     {
-      "source_pages": [],
       "heading": "OS",
       "text": "Windows\nmacOS"
     },
     {
-      "source_pages": [],
       "heading": "IT DEVELOPMENT",
       "text": "Currently, I am developing realtime applications with Python, and creating a GUI with tkinter, and extracting from the script 'file.py' an executable file by pyinstaller using auto py to exe."
     },
     {
-      "source_pages": [],
       "heading": "ACTIVITIES",
       "text": "Tutorials\nTech News\nBrain Games\nSport\n\nAmong the dominant activities that I practice is to browse the internet in search of news on the computer world and trained on all the tutorials that interests me.\n\n8 public repos in my GitHub Account"
     }

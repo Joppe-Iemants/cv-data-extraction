@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261103T084334_f005e6df/documents/CV009/repeat_002/structure_cv/extraction.json",
-  "prediction_sha256": "d7afa6e80ebede598a7b6809efac87702c521e9bccf5c1cdecce9b126edaa60c",
+  "prediction_sha256": "41cfb40e6ba77350359e799c187c45c9752bf7ac67dc88ba40580bc8e616d6ac",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -479,110 +479,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 15,
-    "expected_facts": 0,
-    "predicted_facts": 15,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[3->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[4->3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->6].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[prediction:4].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[prediction:5].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[prediction:7].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -594,12 +490,10 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "EXPERIENCE AND EDUCATION",
             "text": "10/2020 Meteor Impact Conference\n5/2016 Startup Weekend\n9/2013 DELFI Conference"
           },
           {
-            "source_pages": [],
             "heading": "ACTVITIES",
             "text": "7 years of participation at Global Game Jam\nIn my freetime I read lots of news and help others on Stackoverflow. Via bodyweight training I keep my body and mind in balance.\nStackoverflow\nNews\nFitness\nGame Dev"
           }
@@ -740,17 +634,14 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "Currently, I develop re-\nrealtime apps with Me-\ntor and Blaze.\nFormerly I worked with\nJava and XPages."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "I regularly use Me-\ntor,  Git and Web-\nstorm  for my dev\nprojects."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "In my freetime  I read lots\nof news and help others on\nStackoverﬂow.  Via body-\nweight training  I keep my\nbody and mind in balance."
           }

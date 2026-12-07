@@ -15,7 +15,7 @@
   "extraction_status": "error",
   "prediction_source": "repair",
   "prediction_path": "data/archived_runs/20261030T234809_f3750d98/documents/CV033/repeat_001/repair/extraction.json",
-  "prediction_sha256": "e17c31b422616f8d8eb9e1d9aa3b01e2d65bb4ba1586b47b56971d4cbefcd862",
+  "prediction_sha256": "bf479d59db88415bdd4218885d3a1633b1b891ba841a6daca1d9f6a138a13cba",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -227,146 +227,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 21,
-    "expected_facts": 0,
-    "predicted_facts": 21,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "work_experience[1->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[0->0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[1->1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[2->2].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[3->3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[4->4].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[prediction:2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[prediction:5].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[prediction:6].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[prediction:7].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[prediction:8].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -409,7 +269,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "CORE COMPONENTS",
             "text": "Integration: Hands on experience with Mulesoft for WMS integrations.\nLeadership: Proven track record in leading UAT and end-to-end functional delivery.\nTraining: Conducted extensive user training to accelerate business adoption."
           }
@@ -485,23 +344,14 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [
-              1
-            ],
             "heading": "SKILLS",
             "text": "Domain: Oracle Fusion Supply chain Management\nProgramming Languages: Oracle SQL\nOperating system / ERP Version: R13\nTools / DB / packages / Frame work: Oracle Fusion Applications, SQL Developer\n\nCORE COMPONENTS:\nIntegration: Hands on experience with Mulesoft for WMS integrations.\nLeadership: Proven track record in leading UAT and end-to-end functional delivery.\nTraining: Conducted extensive users training to accelerate business adoption."
           },
           {
-            "source_pages": [
-              1
-            ],
             "heading": "PROFESSIONAL EXPERIENCE",
             "text": "* Worked as a Senior Consultant - Package Implementation at LTM from Jan 2023 to July 2026\n* Worked as a Senior Medical Coder at ONQE India private Limited from Nov 2021 to Oct 2022\n* Worked as Senior Medical Coding Analyst at Global Solutions from Sep 2021 to Sep 2021"
           },
           {
-            "source_pages": [
-              1
-            ],
             "heading": "EDUCATION",
             "text": "B.Sc (Nursing) | Dr. NTR University of Health sciences | 2013\nIntermediate | Board of Intermediate Education, AP | 2009\n10th Grade | Board of Secondary Education, AP | 2007"
           }

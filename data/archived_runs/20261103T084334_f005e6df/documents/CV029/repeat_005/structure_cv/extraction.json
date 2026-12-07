@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "Mia Evans",
     "headline": null,
     "emails": [
@@ -23,10 +20,6 @@
   "summary": "Cybersecurity professional with 10+ years across enterprises, MSPs, and outsourced operations. Focused on audits, vuln testing, secure design, and systems design.",
   "work_experience": [
     {
-      "source_pages": [
-        1,
-        2
-      ],
       "employer": "CyberCX",
       "role": "Senior Security Engineer",
       "client": null,
@@ -48,9 +41,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "Sense of Security",
       "role": "Security Team Lead",
       "client": null,
@@ -71,10 +61,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2,
-        3
-      ],
       "employer": "Brennan IT Pty Ltd",
       "role": "Security Advisor",
       "client": null,
@@ -96,10 +82,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        3,
-        4
-      ],
       "employer": "Transurban",
       "role": "Systems Security Analyst",
       "client": null,
@@ -125,9 +107,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        4
-      ],
       "institution": "Edith Cowan University",
       "qualification": "Bachelor of Science (Computer & Security) (HON)",
       "dates": {
@@ -140,7 +119,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Firewalls",
       "proficiency": {
         "text": "Palo Alto, pfSense, Fortinet, Juniper, SonicWall, Check Point, iptables, nftables, ipfw, pf, etc.",
@@ -151,7 +129,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Threat detection",
       "proficiency": {
         "text": "UEBA, IDS, Suricata, Zeek, Tripwire",
@@ -162,7 +139,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Routing",
       "proficiency": {
         "text": "IPv6, 802.1X, Wi-Fi LAN, BGP, OSPF, IKEv2, TLS, GRE, IPsec, PSK, EAP, etc.",
@@ -173,7 +149,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "OS",
       "proficiency": {
         "text": "Windows Server, Linux, AIX, macOS",
@@ -184,7 +159,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Telemetry",
       "proficiency": {
         "text": "NMS, Icinga, Cacti",
@@ -195,7 +169,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "IAM",
       "proficiency": {
         "text": "Duo MFA, YubiKey, SAML, SSO",
@@ -206,7 +179,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Languages",
       "proficiency": {
         "text": "Python, PowerShell, PHP, Perl, KQL, SQL, C, Bash",
@@ -217,7 +189,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Devices",
       "proficiency": {
         "text": "HP, HPE blades, Cisco NX-OS, F5 BIG-IP",
@@ -230,7 +201,6 @@
   ],
   "languages": [
     {
-      "source_pages": [],
       "name": "Spanish",
       "proficiency": {
         "text": "Conversant",
@@ -243,14 +213,12 @@
   ],
   "certifications": [
     {
-      "source_pages": [],
       "name": "GIAC Certified Incident Handler (GCIH)",
       "issuer": "GIAC",
       "date": "Achieved exam scores of 97% and 99%",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "COBIT 5 Foundation",
       "issuer": "COBIT",
       "date": null,
@@ -260,7 +228,6 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "Referees available upon request"
     }

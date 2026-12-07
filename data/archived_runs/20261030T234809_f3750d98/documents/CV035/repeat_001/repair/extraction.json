@@ -1,6 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [],
     "full_name": "Jane Doe",
     "headline": "Genetic Counsellor",
     "emails": [
@@ -23,9 +22,6 @@
   "summary": "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals. Skilled in patient-centred care, assessment, complex pedigree analysis, genomic test interpretation, and psychosocial support for individuals and families navigating hereditary conditions. Proven track record leading multidisciplinary care conference, mentoring genetic counselling students, and contributing to service redesign that improved patient throughput by over 30%. Deep expertise in NATA-accredited laboratory liaison, Medicare Benefits Schedule (MBS) genetic testing item numbers, and the NSW VIC public health genomics landscape. Committed to evidence-based, culturally safe care in alignment with the Human Genetics Society of Australia (HGSA) and Australasian Society of Genetic Counsellors (ASGC) standards.",
   "work_experience": [
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Familial Cancer Centre, Peter MacCallum Cancer Centre",
       "role": "Senior Genetic Counsellor",
       "client": null,
@@ -50,9 +46,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Victorian Clinical Genetics Services (VCGS), Royal Children's Hospital",
       "role": "Genetic Counsellor",
       "client": null,
@@ -77,9 +70,6 @@
       ]
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "Prenatal Genetics Unit, Royal Hospital for Women",
       "role": "Genetic Counsellor",
       "client": null,
@@ -104,9 +94,6 @@
       ]
     },
     {
-      "source_pages": [
-        3
-      ],
       "employer": "Clinical Genetics Service, Women's and Children's Hospital",
       "role": "Genetic Counsellor (Rotational)",
       "client": null,
@@ -128,9 +115,6 @@
       ]
     },
     {
-      "source_pages": [
-        4
-      ],
       "employer": "General Genetics Services, Westmead Hospital",
       "role": "Genetic Counsellor",
       "client": null,
@@ -154,9 +138,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        4
-      ],
       "institution": "University of Melbourne, Melbourne, VIC",
       "qualification": "Master of Genetic Counselling",
       "dates": null,
@@ -165,9 +146,6 @@
       ]
     },
     {
-      "source_pages": [
-        4
-      ],
       "institution": "University of Sydney, Sydney, NSW",
       "qualification": "Bachelor of Science (Honours), Genetics",
       "dates": null,
@@ -178,7 +156,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Prenatal, paediatric, adult-onset and cancer genetic counselling",
       "proficiency": null,
       "details": [
@@ -186,7 +163,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Pedigree construction and hereditary risk assessment",
       "proficiency": null,
       "details": [
@@ -194,7 +170,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Pre and post-test genetic counselling",
       "proficiency": null,
       "details": [
@@ -202,7 +177,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Non-invasive prenatal testing (NIPT). Counselling",
       "proficiency": null,
       "details": [
@@ -210,7 +184,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Multidisciplinary team (MDT) case management",
       "proficiency": null,
       "details": [
@@ -218,7 +191,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Patient psychological support and crisis counselling",
       "proficiency": null,
       "details": [
@@ -226,7 +198,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Genetic counselling student supervision and clinical placement",
       "proficiency": null,
       "details": [
@@ -234,7 +205,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Clinical documentation",
       "proficiency": null,
       "details": [
@@ -244,9 +214,6 @@
   ],
   "languages": [
     {
-      "source_pages": [
-        5
-      ],
       "name": "English",
       "proficiency": null,
       "details": [
@@ -254,9 +221,6 @@
       ]
     },
     {
-      "source_pages": [
-        5
-      ],
       "name": "Spanish",
       "proficiency": null,
       "details": [
@@ -266,9 +230,6 @@
   ],
   "certifications": [
     {
-      "source_pages": [
-        4
-      ],
       "name": "Certified Genetic Counsellor, Human Genetics Society of Australia (HGSA)",
       "issuer": "Human Genetics Society of Australia (HGSA)",
       "date": "Certified 2011, Recertified 2016, 2021",
@@ -277,9 +238,6 @@
       ]
     },
     {
-      "source_pages": [
-        4
-      ],
       "name": "Full member, Australasian Society of Genetic Counsellors (ASGC)",
       "issuer": "Australasian Society of Genetic Counsellors (ASGC)",
       "date": null,
@@ -288,9 +246,6 @@
       ]
     },
     {
-      "source_pages": [
-        4
-      ],
       "name": "Cardiopulmonary Resuscitation (CPR) Certification",
       "issuer": "Cardiopulmonary Resuscitation (CPR) Certification",
       "date": null,
@@ -302,23 +257,14 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [
-        5
-      ],
       "heading": "PROFESSIONAL MEMBERSHIPS",
       "text": "• Australasian Society of Genetic Counsellors (ASGC)\n• Human Genetics Society of Australia (HGSA)\n• Familial Cancer Special Interest Group; HGSA"
     },
     {
-      "source_pages": [
-        5
-      ],
       "heading": "LANGUAGES",
       "text": "• English\n• Spanish"
     },
     {
-      "source_pages": [
-        5
-      ],
       "heading": "REFEREES",
       "text": "Available upon request."
     }

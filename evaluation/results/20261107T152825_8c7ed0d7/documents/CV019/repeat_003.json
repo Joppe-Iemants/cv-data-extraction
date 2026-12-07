@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261107T152825_8c7ed0d7/documents/CV019/repeat_003/structure_cv/extraction.json",
-  "prediction_sha256": "3ff2ba3cd5f49c3031d516bf88fd377b9a77a5917e414b4e1b4ea1fc3c837a14",
+  "prediction_sha256": "6e4f621c3e46431d66f583890910adb074ff53b08ec65c02f6e18ed181a76b73",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -749,116 +749,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 16,
-    "expected_facts": 0,
-    "predicted_facts": 16,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[3->3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[4->4].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->5].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[prediction:6].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[prediction:7].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[prediction:8].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[prediction:9].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[0->0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[1->1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -939,27 +829,22 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "Welcome to RenderCV",
             "text": "RenderCV reads a CV written in a YAML file, and generates a PDF with professional typography.\nEach section title is arbitrary.\nYou can choose any of the 9 entry types for each section.\nMarkdown syntax is supported everywhere. This is bold, italic, and link."
           },
           {
-            "source_pages": [],
             "heading": "Publications",
             "text": "Sparse Mixture-of-Experts at Scale: Efficient Routing for Trillion-Parameter Models July 2023\nJohn Doe, Sarah Williams, David Park\n10.1234/neurips.2023.1234 (NeurIPS 2023)\nNeural Architecture Search via Differentiable Pruning Dec 2022\nJames Liu, John Doe\n10.1234/neurips.2022.5678 (NeurIPS 2022, Spotlight)\nMulti-Agent Reinforcement Learning with Emergent Communication July 2022\nMaria Garcia, John Doe, Tom Anderson\n10.1234/icml.2022.9012 (ICML 2022)\nOn-Device Model Compression via Learned Quantization May 2021\nJohn Doe, Kevin Wu\n10.1234/iclr.2021.3456 (ICLR 2021, Best Paper Award)"
           },
           {
-            "source_pages": [],
             "heading": "Selected Honors",
             "text": "• MIT Technology Review 35 Under 35 Innovators (2024)\n• Forbes 30 Under 30 in Enterprise Technology (2024)\n• ACM Doctoral Dissertation Award Honorable Mention (2023)\n• Google PhD Fellowship in Machine Learning (2020 – 2023)\n• Fulbright Scholarship for Graduate Studies (2018)"
           },
           {
-            "source_pages": [],
             "heading": "Patents",
             "text": "1. Adaptive Quantization for Neural Network Inference on Edge Devices (US Patent 11,234,567)\n2. Dynamic Sparsity Patterns for Efficient Transformer Attention (US Patent 11,345,678)\n3. Hardware-Aware Neural Architecture Search Method (US Patent 11,456,789)"
           },
           {
-            "source_pages": [],
             "heading": "Invited Talks",
             "text": "4. Scaling Laws for Efficient Inference — Stanford HAI Symposium (2024)\n3. Building AI Infrastructure for the Next Decade — TechCrunch Disrupt (2024)\n2. From Research to Production: Lessons in ML Systems — NeurIPS Workshop (2023)\n1. Efficient Deep Learning: A Practitioner’s Perspective — Google Tech Talk (2022)"
           }
@@ -1052,22 +937,18 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "Publications\n\nJan 2023 - present\n\nJohn Doe, Sarah Williams, David Park\n10.1234/neurips.2023.1234 (NeurlPS 2023)\n\nJames Liu, John Doe\n\nMaria Garcia, John Doe, Tom Anderson\n10.1234/icml.2022.9012 (ICML 2022)\n\nJan 2021\n\nAutomated neural network pruning toolkit with differentiable masks\n\nReduced model size by 90% with less than 1% accuracy degradation on ImageNet\n\nFeatured in PyTorch ecosystem tools, 4,200+ GitHub stars\nSparse Mixture-of-Experts at Scale: Efficient Routing for Trillion-Parameter Models July 2023\nNeural Architecture Search via Differentiable Pruning Dec 2022\n10.1234/neurips.2022.5678 (NeurlPS 2022, Spotlight)\nMulti-Agent Reinforcement Learning with Emergent Communication July 2022\nOn-Device Model Compression via Learned Quantization May 2021\n\nJohn Doe, Kevin Wu\n10.1234/iclr.2021.3456 (ICLR 2021, Best Paper Award)"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Selected Honors\n\n* MIT Technology Review 35 Under 35 Innovators (2024)\n\n¢ Forbes 30 Under 30 in Enterprise Technology (2024)\n\n« ACM Doctoral Dissertation Award Honorable Mention (2023)\n* Google PhD Fellowship in Machine Learning (2020 - 2023)\n\n¢ Fulbright Scholarship for Graduate Studies (2018)"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Patents\n\n1. Adaptive Quantization for Neural Network Inference on Edge Devices (US Patent 11,234,567)\n\n2. Dynamic Sparsity Patterns for Efficient Transformer Attention (US Patent 11,345,678)\n3. Hardware-Aware Neural Architecture Search Method (US Patent 11,456,789)"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Invited Talks\n\n4. Scaling Laws for Efficient Inference — Stanford HAI Symposium (2024)\n\n3. Building Al Infrastructure for the Next Decade — TechCrunch Disrupt (2024)\n\n2. From Research to Production: Lessons in ML Systems — NeurIPS Workshop (2023)\n1. Efficient Deep Learning: A Practitioner’s Perspective — Google Tech Talk (2022)"
           }

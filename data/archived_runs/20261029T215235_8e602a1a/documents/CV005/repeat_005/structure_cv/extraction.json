@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "JAN KüSTER",
     "headline": "Consultant and Software Engineer",
     "emails": [
@@ -29,9 +26,6 @@
   "summary": null,
   "work_experience": [
     {
-      "source_pages": [
-        1
-      ],
       "employer": "University of Bremen",
       "role": "Fullstack Javascript Engineer",
       "client": null,
@@ -60,9 +54,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "We4IT GmbH Bremen",
       "role": "IT Consultant for IBM XPages and Notes Domino",
       "client": null,
@@ -91,9 +82,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "University of Bremen",
       "role": "Scientiﬁc Employee / Software Development",
       "client": null,
@@ -122,9 +110,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Getoq Consulting",
       "role": "Project Management Simulation Training",
       "client": null,
@@ -153,9 +138,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "otulea.uni-bremen.de",
       "role": "Student Assistant / Programmer",
       "client": null,
@@ -186,9 +168,6 @@
   ],
   "projects": [
     {
-      "source_pages": [
-        1
-      ],
       "name": "Master Project - PrIMA",
       "organization": "University of Bremen",
       "client": null,
@@ -208,9 +187,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "Master Thesis",
       "organization": "University of Bremen",
       "client": null,
@@ -232,9 +208,6 @@
   ],
   "education": [
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Bremen",
       "qualification": "M.Sc. Digital Media",
       "dates": {
@@ -248,9 +221,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Melbourne",
       "qualification": "Semester Abroad",
       "dates": {
@@ -266,91 +236,76 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Meteor",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Mongo",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "React",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Bootstrap",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Fontawesome",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Mocha",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Git",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Sourcetree",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Travis",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Webstorm",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Terminal",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Java",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Debian",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Algorithm",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Spreadsheet",
       "proficiency": null,
       "details": []
@@ -361,7 +316,6 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "Check out my open source projects at - github.com/jankapunkt"
     }

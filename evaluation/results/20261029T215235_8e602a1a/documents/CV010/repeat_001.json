@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261029T215235_8e602a1a/documents/CV010/repeat_001/structure_cv/extraction.json",
-  "prediction_sha256": "cbc487a45d9ad7ea0ad9fb3675c9a322f2af96d6db8ca9bb97d156087651976f",
+  "prediction_sha256": "5cace7cff17ea527207fafb818aacbcfbc20fe748cd902f851af69f61676ae08",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -527,62 +527,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 7,
-    "expected_facts": 0,
-    "predicted_facts": 7,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:4].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -643,7 +587,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "ACTIVITIES",
             "text": "Tutorials\nTech News\nBrain Games\nSport\n8 public repos in my GitHub Account"
           }
@@ -761,7 +704,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "I am a graduate in Physics Electronic with working experience in research projects. I am always looking for exciting new interdisciplinary projects related to physics.\n\nMost of my contribution to my work is in the field of IT development and maintenance.\n\nI regularly use for my development projects PyCharm and CLion as IDE, and I use for schematic capture and simulation Proteus CAD.\n\nCurrently, I am developing realtime applications with Python, and creating a GUI with tkinter, and extracting from the script ‘file.py‘ an executable file by pyinstaller using auto py to exe.\n\nAmong the dominant activities that I practice is to browse the internet in search of news on tech news, public repos, and trained on all the tutorials that interests me."
           }

@@ -15,7 +15,7 @@
   "extraction_status": "error",
   "prediction_source": "repair",
   "prediction_path": "data/archived_runs/20261102T093112_9fe8ecbf/documents/CV034/repeat_002/repair/extraction.json",
-  "prediction_sha256": "923a99e68da7ecdf9dcc8305a2b9d0e5f96478cc027c500d22124234722f05a0",
+  "prediction_sha256": "37581a024ecdeb5ea1c427e2b0ae82ef3e407481fc1a969382285d299769a143",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -317,122 +317,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 17,
-    "expected_facts": 0,
-    "predicted_facts": 17,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "education[1->1].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "certifications[2->0].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "certifications[0->1].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "training[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "training[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[2].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[3].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[4].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[5].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[6].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -473,22 +357,18 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "AWARDS AND RECOGNITION.",
             "text": "Recognized by a Chicago business journal as one of the city's notable young defense attorneys\nNamed to a regional legal publication's list of leading white collar defense attorneys"
           },
           {
-            "source_pages": [],
             "heading": "NOTABLE MATTERS",
             "text": "Healthcare fraud investigation referenced above remains the highest-exposure matter resolved by the practice to date, avoiding criminal charges for 3 individual physicians through a negotiated civil resolution following an 11-month investigation. Coordinated parallel SEC and DOJ proceedings for a corporate client facing simultaneous civil and criminal exposure, resulting in a negotiated non-prosecution agreement after extensive cooperation credit negotiations with both agencies. Represented an individual client in a federal securities fraud grand jury investigation that concluded in a declination without indictment after an 8-month engagement, a result the client’s subsequent civil litigation counsel described as having materially strengthened their negotiating position in a related shareholder suit."
           },
           {
-            "source_pages": [],
             "heading": "PROFESSIONAL AFFILIATIONS",
             "text": "National Association of Criminal Defense Lawyers, member since 2016. Federal Bar Association, Chicago Chapter. Occasional CLE presenter, Illinois State Bar Association white collar practice section, 2020 to present."
           },
           {
-            "source_pages": [],
             "heading": "SPEAKING ENGAGEMENTS & COMMUNITY INVOLVEMENT",
             "text": "Presented on voluntary self-disclosure risk tradeoffs at the Illinois State Bar Association’s White Collar practice CLE series, most recently 2023. Guest panelist, a regional corporate compliance officers’ association annual conference, invited 2022, speaking on parallel civil-criminal proceedings strategy. Provides pro bono consultation, informally and on an as-needed basis, to a nonprofit legal clinic serving small business owners facing regulatory inquiry."
           }
@@ -540,51 +420,30 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [
-              2
-            ],
             "heading": "NOTABLE MATTERS",
             "text": "Healthcare fraud investigation referenced above remains the highest-exposure matter resolved by the practice to date, avoiding criminal charges for 3 individual physicians through a negotiated civil resolution following an 11-month investigation. Coordinated parallel SEC and DOJ proceedings for a corporate client facing simultaneous civil and criminal exposure, resulting in a negotiated non-prosecution agreement after extensive cooperation credit negotiations with both agencies. Represented an individual client in a federal securities fraud grand jury investigation that concluded in declination without indictment after an 8-month engagement, a result the client's subsequent civil litigation counsel described as having materially strengthened their negotiation position in a related shareholder suit."
           },
           {
-            "source_pages": [
-              2
-            ],
             "heading": "PROFESSIONAL DEVELOPMENT & CONTINUING EDUCATION",
             "text": "Completed the White Collar Crime Institute program at Georgetown Law, 2021, and a separate certificate in Corporate Internal Investigations through the American Bar Association, 2023. Presents annually at the Illinois State Bar Association's White Collar practice section CLE Series. Since 2020, most recently on voluntary self-disclosure risk tradeoffs. Maintains a standing relationship with 3 forensic accounting firms for ongoing case-specific training on financial fraud detection methodology relevant to current casework."
           },
           {
-            "source_pages": [
-              3
-            ],
             "heading": "EDUCATION",
             "text": "J.D., Northwestern Pritzker School of Law\nB.S., Accounting, University of Illinois at Urbana-Champaign"
           },
           {
-            "source_pages": [
-              3
-            ],
             "heading": "BAR ADMISSIONS & CERTIFICATIONS",
             "text": "Licensed to practice, State of Illinois, admitted 2011 (prior to matters listed above); earlier private practice years omitted per current resume scope). Admitted to practice, U.S. District Court, Northern District of Illinois, and U.S. Court of Appeals, Seventh Circuit. Certificate, White Collar Crime Institute, Georgetown Law, completed 2021. Certificate, Corporate Internal Investigations, American Bar Association, completed 2023."
           },
           {
-            "source_pages": [
-              3
-            ],
             "heading": "PROFESSIONAL AFFILIATIONS",
             "text": "National Association of Criminal Defense Lawyers, member since 2016. Federal Bar Association, Chicago chapter. Occasional CLE presenter, Illinois State Bar Association white collar practice section, 2020 to present."
           },
           {
-            "source_pages": [
-              3
-            ],
             "heading": "AWARDS AND RECOGNITION",
             "text": "Named to a regional legal publication's list of leading white collar defense attorneys, 3 consecutive years, 2022-2024. Recognized by a Chicago business journal as one of the city's notable young defense attorneys, 2019, shortly after founding the current practice."
           },
           {
-            "source_pages": [
-              3
-            ],
             "heading": "SPEAKING ENGAGEMENTS & COMMUNITY INVOLVEMENT",
             "text": "Presented on voluntary self-disclosure risk tradeoffs at the Illinois State Bar Association's White collar practice CLE Series, most recently 2023. Guest panelist, a regional corporate compliance officers' association annual conference, invited 2023, speaking on parallel civil-criminal proceedings strategy. Provides pro bono consultation, informally and on an as-needed basis, to a nonprofit legal clinic serving small business owners facing regulatory inquiries."
           }

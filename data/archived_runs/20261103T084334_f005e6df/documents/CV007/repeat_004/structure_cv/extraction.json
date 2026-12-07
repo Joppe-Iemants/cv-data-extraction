@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "JAN KÜSTER",
     "headline": "I create awesome resume templates in LaTeX for everyone. Besides that I am working at the University of Bremen and engineer fullstack JS applications with Meteor.",
     "emails": [
@@ -29,9 +26,6 @@
   "summary": null,
   "work_experience": [
     {
-      "source_pages": [
-        2
-      ],
       "employer": "University of Bremen",
       "role": "Fullstack Javascript Engineer",
       "client": null,
@@ -48,9 +42,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "University of Bremen",
       "role": "Scientiﬁc Employee / Software Development",
       "client": null,
@@ -68,9 +59,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "Getoq Consulting",
       "role": "Project Management Simulation Training",
       "client": null,
@@ -87,9 +75,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "otulea.uni-bremen.de",
       "role": "Student Assistant / Programmer",
       "client": null,
@@ -109,9 +94,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        3
-      ],
       "institution": "University of Bremen",
       "qualification": "Graduated as M.Sc. Digital Media",
       "dates": {
@@ -125,9 +107,6 @@
       ]
     },
     {
-      "source_pages": [
-        3
-      ],
       "institution": "University of Bremen",
       "qualification": "Master Project - PrIMA",
       "dates": {
@@ -141,9 +120,6 @@
       ]
     },
     {
-      "source_pages": [
-        3
-      ],
       "institution": "University of Bremen",
       "qualification": "Master Studies Digital Media",
       "dates": {
@@ -157,9 +133,6 @@
       ]
     },
     {
-      "source_pages": [
-        3
-      ],
       "institution": "University of Melbourne",
       "qualification": "Semester Abroad",
       "dates": {
@@ -175,7 +148,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Software Development",
       "proficiency": {
         "text": "⋆⋆⋆⋆⋆⋆⋆⋆⋆⋆",
@@ -186,7 +158,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Consulting",
       "proficiency": {
         "text": "⋆⋆⋆⋆⋆⋆⋆⋆⋆⋆",
@@ -197,7 +168,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Project Management",
       "proficiency": {
         "text": "⋆⋆⋆⋆⋆⋆⋆⋆⋆⋆",
@@ -213,27 +183,22 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "FIELDS\n\n/ Software Development\n⋆⋆⋆⋆⋆⋆⋆⋆⋆⋆\n\n: Consulting\n⋆⋆⋆⋆⋆⋆⋆⋆⋆⋆\n\n0  Project Management\n⋆⋆⋆⋆⋆⋆⋆⋆⋆⋆"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "TECHNOLOGIES\n\n/ JavaScript\n\n/ Meteor\n\n         t Blaze\n\n         MongoDB\n\n             0  Git"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "TOOLS\n\n/ Webstorm  0 SourceTree\n\n& Terminal ` Inkscape \" Blender"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "ACTIVITIES\n\n    e"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "OPERATING SYSTEMS\n\nCoypright 2018 jkuester@uni-bremen.de · licensed under MIT license"
     }

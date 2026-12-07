@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "Rakesh Sinha",
     "headline": "Program Manager",
     "emails": [
@@ -23,9 +20,6 @@
   "summary": "PRINCE2 with Six Sigma Black Belt; Project and Energy Lead; PGDPM; B.Tech Electrical; 18+ years across projects, maintenance, OpEx, plant upkeep, and energy saving. Experience spans steel, cement, and food manufacturing. Directed and supported multi-crore capex initiatives. Core principles: Integrity, Commitment, Passion, Teamwork, Speed.",
   "work_experience": [
     {
-      "source_pages": [
-        2
-      ],
       "employer": "Subarnarekha Agro Foods Pvt. Ltd.",
       "role": "AGM – Projects (Site Delivery)",
       "client": null,
@@ -47,9 +41,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "Subarnarekha Agro Foods",
       "role": "Manager – Maintenance (E&I)",
       "client": null,
@@ -68,9 +59,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "JK Lakshmi Cement Ltd",
       "role": "Plant Engr – E&I",
       "client": null,
@@ -89,9 +77,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "Lafarge India Pvt. Ltd. – Sonadih Cement Plant",
       "role": "Deputy Manager (E&I)",
       "client": null,
@@ -110,9 +95,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "UltraTech Cement Ltd. (Aditya Birla Group)",
       "role": "Sr Engineer – Electrical",
       "client": null,
@@ -132,9 +114,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "Kolhan Cables & Conductors Pvt. Ltd.",
       "role": "Electrical Engr",
       "client": null,
@@ -151,9 +130,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "Tata Steel Limited",
       "role": "Graduate Trainee (Electrical)",
       "client": null,
@@ -174,9 +150,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        3
-      ],
       "institution": "NICMAR, Pune (Distance Learning)",
       "qualification": "Post-Graduation Diploma in Project Management",
       "dates": {
@@ -187,9 +160,6 @@
       "details": []
     },
     {
-      "source_pages": [
-        3
-      ],
       "institution": "National Institute of Technology, Jamshedpur",
       "qualification": "B.Tech in Electrical Engineering – CGPA 7.86/10",
       "dates": {
@@ -202,361 +172,301 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Lean manufacturing",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Delivery frameworks ( Waterfall, Spiral, Evolutionary, Agile, Hybrid)",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "End-to-end project lifecycle from concept, design, contracts, build, start-up and handover",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Agreement drafting",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Contract oversight, familiar with FIDIC contracts",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Tool proficiency ( Office 365 etc. )",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Knowledge and understanding of use of AutoCAD and Revit software, BIM",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Mentor leadership",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Liaising",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Org savvy",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Flexibility",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Dispute resolution",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Matrix management",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Analytics, Spend control",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Prioritising",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Issue solving",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Knowledge and understanding of Civil basic Building design and Structural analysis, Cost estimation, HVAC design",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Engineering knowledge of mechanics, power, controls, automation, process automation",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Regulatory liaison",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Vendor negotiations",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "HSE management",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Reliability management",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Team leading",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "System rollout",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Energy strategy & EHS",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Analytics",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Process mapping",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Lean improvement",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Project plan",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Solution build",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Benchmarking",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Debugging",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Teamwork",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Forecasts",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Diagnosis",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Review",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Openness",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Logic",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "EQ",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Creative thinking",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Deep listening",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Providing useful feedback",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Presenting",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Body language",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Project docs",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Project outcomes",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Strategic mindset",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Trust building",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Long-range view",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Healthy debate",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Power grid",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Scope planning",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Dispute resolution",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Change control",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Team staffing",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Sourcing plan",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Construction mgmt",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Startup plans",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Risk control",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "PFD",
       "proficiency": null,
       "details": []
@@ -564,25 +474,21 @@
   ],
   "languages": [
     {
-      "source_pages": [],
       "name": "English",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Hindi",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Bhojpuri",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Bengali",
       "proficiency": null,
       "details": []
@@ -590,77 +496,66 @@
   ],
   "certifications": [
     {
-      "source_pages": [],
       "name": "Siemens S7 PLC",
       "issuer": null,
       "date": "Year: 2007",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "NEBOSH IGC",
       "issuer": null,
       "date": "Year: 2009",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Electrical Supervisor Licence",
       "issuer": null,
       "date": "Year: 2012",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "BEE Certified Energy Manager",
       "issuer": null,
       "date": "Year: 2013",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Google Project Management Certificate",
       "issuer": null,
       "date": "Year: 2021",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "PRINCE2 ID: 2918411",
       "issuer": null,
       "date": "Year: 2022",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Six Sigma Black Belt",
       "issuer": null,
       "date": "Year: 2023",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "AI Essentials",
       "issuer": null,
       "date": "Year: 2024",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Business Communication",
       "issuer": null,
       "date": "Year: 2024",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "EQ at Work",
       "issuer": null,
       "date": "Year: 2024",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Intro to Generative AI",
       "issuer": null,
       "date": "Year: 2024",

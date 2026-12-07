@@ -15,7 +15,7 @@
   "extraction_status": "error",
   "prediction_source": "repair",
   "prediction_path": "data/archived_runs/20261102T162158_c9b0de83/documents/CV012/repeat_001/repair/extraction.json",
-  "prediction_sha256": "cf3b7074e92b27f873464232f82c99abd242cbb60e51b64da18e84a7424cf8cd",
+  "prediction_sha256": "fdd6074f2e3734a1ee122fe9ac677ac9a00330b410ef47cb04b6172d42dc08c7",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -521,62 +521,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 7,
-    "expected_facts": 0,
-    "predicted_facts": 7,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[3->3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -642,22 +586,18 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "COURSEWORK",
             "text": "GRADUATE\nAdvanced Machine Learning\nOpen Source Software Engineering\nAdvanced Interactive Graphics\nCompilers + Practicum\nCloud Computing\nEvolutionary Computation\nDefending Computer Networks\nMachine Learning\nUNDERGRADUATE\nInformation Retrieval\nOperating Systems\nArtificial Intelligence + Practicum\nFunctional Programming\nComputer Graphics + Practicum\n(Research Asst. & Teaching Asst 2x)\nUnix Tools and Scripting"
           },
           {
-            "source_pages": [],
             "heading": "AWARDS",
             "text": "2014\ntop 52/2500\nKPCB Engineering Fellow\n2014\n1st/50\nMicrosoft Coding Competition, Cornell\n2013\nNational\nJump Trading Challenge Finalist\n2013\n7th/120\nCS 3410 Cache Race Bot Tournament\n2012\n2nd/150\nCS 3110 Biannual Intra-Class Bot Tournament\n2011\nNational\nIndian National Mathematics Olympiad (INMO) Finalist"
           },
           {
-            "source_pages": [],
             "heading": "PUBLICATIONS",
             "text": "[1] A. Jain, D. Das, and A. Saxena. Planit: A crowdsourcing approach for learning to\nplan paths from large scale preference feedback. Tech Report, ICRA, in press.\n[2] S. Tilsen, D. Das, and B. McKee. Real-time articulatory biofeedback with\nelectromagnetic articulography. Linguistics Vanguard, in press."
           },
           {
-            "source_pages": [],
             "heading": "Document metadata",
             "text": "Last Updated on 21st January 2015"
           }
@@ -720,37 +660,30 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "EDUCATION",
             "text": "CORNELL UNIVERSITY\nMEng in Computer Science\nDec 2014 | Ithaca, NY\n\nCORNELL UNIVERSITY\nBS in Computer Science\nMay 2014 | Ithaca, NY\nCollege of Engineering\nMagna Cum Laude\nCum. GPA: 3.83 / 4.0\nMajor GPA: 3.9 / 4.0\n\nLA MARTINIERE FOR BOYS\nGrad. May 2011 Kolkata, India"
           },
           {
-            "source_pages": [],
             "heading": "EXPERIENCE",
             "text": "FACEBOOK | SOFTWARE ENGINEER\nJan 2015 - Present | New York, NY\n\nCOURSERA | KPCB FELLOW + SOFTWARE ENGINEERING INTERN\nJune 2014 - Sep 2014 | Mountain View, CA\n• 52 out of 2500 applicants chosen to be a KPCB Fellow 2014.\n• Led and shipped Yoda - the admin interface for the new Phoenix platform.\n• Full-stack developer - Wrote and reviewed code for JS using Backbone, Jade, Stylus and Require and Scala using Play\n\nGOOGLE | SOFTWARE ENGINEERING INTERN\nMay 2013 - Aug 2013 | Mountain View, CA\n• Worked on the YouTube Captions team, in Javascript and Python to plan, to design and develop the full stack to add and edit Automatic Speech Recognition captions.\n• Created a backbone.js-like framework for the Captions editor.\n\nPHABRICATOR | OPEN SOURCE CONTRIBUTOR & TEAM LEADER\nJan 2013 - May 2013 | Palo Alto, CA & Ithaca, NY\n• Phabricator is used daily by Facebook, Dropbox, Quora, Asana and more.\n• I created the Meme generator and more in PHP and Shell.\n• Led a team from MIT, Cornell, IC London and UHelsinki for the project."
           },
           {
-            "source_pages": [],
             "heading": "LINKS",
             "text": "Facebook://dd\nGithub://deedydas\nLinkedIn://debarghyadas\nYouTube://DeedyDash007\nTwitter://@Deebarghya-Das\nQuora://Debarghya-Das"
           },
           {
-            "source_pages": [],
             "heading": "COURSEWORK",
             "text": "GRADUATE\nAdvanced Machine Learning\nOpen Source Software Engineering\nAdvanced Interactive Graphics\nCompilers & Practicum\nCloud Computing\nEvolving Computation\nDefending Computer Networks\nMachine Learning\n\nUNDERGRADUATE\nInformation Retrieval\nOperating Systems\nArtificial Intelligence + Practicum\nFunctional Programming\nComputer Graphics + Practicum (Research Asst. & Teaching Asst 2x)\nUnix Tools and Scripting"
           },
           {
-            "source_pages": [],
             "heading": "RESEARCH",
             "text": "CORNELL ROBOT LEARNING LAB | RESEARCHER\nJan 2014 - Jan 2015 | Ithaca, NY\nWorked with Ashesh Jain and Prof Ashutosh Saxena to create PlanIt, a tool which learns from large scale user preference feedback to plan robot trajectories in human environments.\n\nCORNELL PHONETICS LAB | HEAD UNDERGRADUATE RESEARCHER\nMar 2012 - May 2013 | Ithaca, NY\nLed the development of QuickTongue, the first ever breakthrough tongue-controlled game with Prof Sam Tilsen to aid in Linguistics research."
           },
           {
-            "source_pages": [],
             "heading": "AWARDS",
             "text": "2014 top 52/2500 KPCB Engineering Fellow\n2014 1st/50 Microsoft Coding Competition, Cornell\n2013 National Jump Trading Challenge Finalist\n2013 7th/120 CS 3410 Cache Race Bot Tournament\n2012 2nd/150 CS 3110 Biannual Intra-Class Bot Tournament\n2011 National Indian National Mathematics Olympiad (INMO) Finalist"
           },
           {
-            "source_pages": [],
             "heading": "PUBLICATIONS",
             "text": "[1] A. Jain, D. Das, and A. Saxena. PlanIt: A crowdsourcing approach for learning to plan paths from large scale preference feedback. Tech Report, ICRA, in press.\n[2] S. Tilsen, D. Das, and B. McKee. Real-time articulatory biofeedback with electromagnetic articulography. Linguistics Vanguard, in press."
           }

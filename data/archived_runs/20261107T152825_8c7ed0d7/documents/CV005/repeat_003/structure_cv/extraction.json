@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "JAN KUSTER",
     "headline": null,
     "emails": [
@@ -27,9 +24,6 @@
   "summary": "create awesome resume templates in LaTeX for everyone.",
   "work_experience": [
     {
-      "source_pages": [
-        1
-      ],
       "employer": "University of Bremen",
       "role": "Fullstack Javascript Engineer",
       "client": null,
@@ -46,9 +40,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "e4!T GmbH Bremen",
       "role": "IT Consultant for IBM XPages and Notes Domino",
       "client": null,
@@ -65,9 +56,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "University of Bremen",
       "role": "Scientific Employee / Software Development",
       "client": null,
@@ -84,9 +72,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Getog Consulting",
       "role": "Project Management Simulation Training",
       "client": null,
@@ -103,9 +88,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "otulea.uni-bremen.de",
       "role": "Student Assistant 7 Programmer",
       "client": null,
@@ -124,9 +106,6 @@
   ],
   "projects": [
     {
-      "source_pages": [
-        1
-      ],
       "name": "Master Project - PriMA",
       "organization": "University of Bremen",
       "client": null,
@@ -143,9 +122,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "Master Thesis",
       "organization": "University of Bremen",
       "client": null,
@@ -164,9 +140,6 @@
   ],
   "education": [
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Bremen",
       "qualification": "M.Sc. Digital Media",
       "dates": {
@@ -180,9 +153,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Bremen",
       "qualification": "Master Studies Digital Media",
       "dates": {
@@ -196,9 +166,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Melbourne",
       "qualification": "Semester Abroad",
       "dates": {
@@ -214,67 +181,56 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Meteor",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Mongo",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "React",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Bootstrap",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Fontawesome",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Mocha",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Git",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Sourcetree",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Travis",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Webstorm",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Terminal",
       "proficiency": null,
       "details": []
@@ -285,12 +241,10 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "AONAldsdxKS>» Performed a two-day project simulation from management perspective» Topics included customer contracts, change management, controlling, operational tasks"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "NolLvondaSemester Abroad (University of Melbourne) 2009 - 2010» Mastered six months of study and trans-cultural experience in Melbourne, Australia» Finished machine programming, information visualization, professional essay writing"
     }

@@ -15,7 +15,7 @@
   "extraction_status": "error",
   "prediction_source": "repair",
   "prediction_path": "data/archived_runs/20261101T205301_7aaa95ea/documents/CV032/repeat_002/repair/extraction.json",
-  "prediction_sha256": "fcaafbd653f1339e76912f2c55e9731dda1999fb02b7b8d8e4ca9d9c61466a9e",
+  "prediction_sha256": "cac9b7d56d2199791b093efd9700f215dc38a55a5e57d33d4bafe9d34dd76026",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -1349,176 +1349,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 26,
-    "expected_facts": 0,
-    "predicted_facts": 26,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[3->3].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "education[1->1].source_pages",
-        "result": "unexpected",
-        "page": 4,
-        "count": 1
-      },
-      {
-        "path": "education[2->2].source_pages",
-        "result": "unexpected",
-        "page": 4,
-        "count": 1
-      },
-      {
-        "path": "skills[0->0].source_pages",
-        "result": "unexpected",
-        "page": 6,
-        "count": 1
-      },
-      {
-        "path": "skills[6->1].source_pages",
-        "result": "unexpected",
-        "page": 6,
-        "count": 1
-      },
-      {
-        "path": "skills[prediction:2].source_pages",
-        "result": "unexpected",
-        "page": 6,
-        "count": 1
-      },
-      {
-        "path": "skills[prediction:3].source_pages",
-        "result": "unexpected",
-        "page": 6,
-        "count": 1
-      },
-      {
-        "path": "skills[prediction:4].source_pages",
-        "result": "unexpected",
-        "page": 6,
-        "count": 1
-      },
-      {
-        "path": "skills[prediction:5].source_pages",
-        "result": "unexpected",
-        "page": 6,
-        "count": 1
-      },
-      {
-        "path": "skills[prediction:6].source_pages",
-        "result": "unexpected",
-        "page": 6,
-        "count": 1
-      },
-      {
-        "path": "skills[prediction:7].source_pages",
-        "result": "unexpected",
-        "page": 6,
-        "count": 1
-      },
-      {
-        "path": "skills[prediction:8].source_pages",
-        "result": "unexpected",
-        "page": 6,
-        "count": 1
-      },
-      {
-        "path": "certifications[0->0].source_pages",
-        "result": "unexpected",
-        "page": 4,
-        "count": 1
-      },
-      {
-        "path": "certifications[1->1].source_pages",
-        "result": "unexpected",
-        "page": 4,
-        "count": 1
-      },
-      {
-        "path": "certifications[2->2].source_pages",
-        "result": "unexpected",
-        "page": 4,
-        "count": 1
-      },
-      {
-        "path": "certifications[3->3].source_pages",
-        "result": "unexpected",
-        "page": 4,
-        "count": 1
-      },
-      {
-        "path": "certifications[4->4].source_pages",
-        "result": "unexpected",
-        "page": 4,
-        "count": 1
-      },
-      {
-        "path": "certifications[5->5].source_pages",
-        "result": "unexpected",
-        "page": 4,
-        "count": 1
-      },
-      {
-        "path": "certifications[6->6].source_pages",
-        "result": "unexpected",
-        "page": 4,
-        "count": 1
-      },
-      {
-        "path": "certifications[7->7].source_pages",
-        "result": "unexpected",
-        "page": 4,
-        "count": 1
-      },
-      {
-        "path": "certifications[8->8].source_pages",
-        "result": "unexpected",
-        "page": 4,
-        "count": 1
-      },
-      {
-        "path": "certifications[9->9].source_pages",
-        "result": "unexpected",
-        "page": 4,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[0].source_pages",
-        "result": "unexpected",
-        "page": 4,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -1637,17 +1467,14 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "AWARDS AND RECOGNITION",
             "text": "DHS Secretary’s Award for Excellence in Cybersecurity\nPresidential Rank Award – Meritorious Service (Nominated)\nNSA Director’s Distinguished Service Medal\nDHS Under Secretary’s Special Act Award ($5,000)\nFederal Employee of the Year – Data Science Category\nCensus Bureau Bronze Medal"
           },
           {
-            "source_pages": [],
             "heading": "PUBLICATIONS",
             "text": "Graph Neural Networks for Lateral Movement Detection in Enterprise Networks.\nDeep Learning Approaches to Encrypted Traffic Classification for Cyber Threat Detection.\nBayesian Hierarchical Models for Small Area Estimation in the American Community Survey.\nScalable Entity Resolution Using Locality-Sensitive Hashing with Applications to Administrative Records.\nStatistical Methods for Detecting Anomalous Patterns in Suspicious Activity Reporting.\nBayesian Nonparametric Methods for Large-Scale Record Linkage with Applications to National Security Databases."
           },
           {
-            "source_pages": [],
             "heading": "PROFESSIONAL AFFILIATIONS",
             "text": "American Statistical Association (ASA) – Member, Section on National Defense and Homeland Security (2012–Present); Program Committee, JSM Government Statistics Section (2019–2021)\nInstitute for Operations Research and Management Sciences (INFORMS) – Member, Analytics Society (2014–Present)\nAssociation for Computing Machinery (ACM) – Member, Special Interest Group on Security, Audit and Control (SIGSAC) (2017–Present)\nIntelligence and National Security Alliance (INSA) – Member, Cyber Council (2021–Present)\nNational Society of Black Engineers (NSBE) – Member; Mentor, NSBE Jr. Data Science Pipeline Program (2015–Present)\nFederal Data Science Community of Practice – Co-Chair (2022–Present); Founding member (2019)"
           }
@@ -1757,26 +1584,20 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [
-              4
-            ],
             "heading": "Publications",
             "text": "1. Williams, M.T., Richardson, A.L., & Park, S. (2023). \"Graph Neural Networks for Lateral Movement Detection in Enterprise Networks.\" Proceedings of the ACM Conference on Computer and Communications Security (CCS), pp. 1847–1862.\n2. Williams, M.T. & Okonkwo, J.K. (2020). \"Deep Learning Approaches to Encrypted Traffic Classification for Cyber Threat Detection.\" IEEE Transactions on Information Forensics and Security, 15(4), pp. 2891–2904.\n3. Williams, M.T., Huang, P., & Torres, R. (2017). \"Bayesian Hierarchical Models for Small Area Estimation in the American Community Survey.\" Journal of the American Statistical Association, 112(518), pp. 564–578.\n4. Williams, M.T. & Rothwell, S.T. (2016). \"Scalable Entity Resolution Using Locality-Sensitive Hashing with Applications to Administrative Records.\" Survey Methodology, 42(1), pp. 89–107.\n5. Williams, M.T., Chen, R.M., & Foster, K. (2015). \"Statistical Methods for Detecting Anomalous Patterns in Suspicious Activity Reporting.\" Journal of Homeland Security and Emergency Management, 12(3), pp. 445–468.\n6. Williams, M.T. (2012). \"Bayesian Nonparametric Methods for Large-Scale Record Linkage with Applications to National Security Databases.\" Doctoral Dissertation, University of Michigan."
           },
           {
-            "source_pages": [],
             "heading": "awards and recognition",
-            "text": "[{\"source_pages\": [5], \"name\": \"DHS Secretary's Award for Excellence in Cybersecurity\", \"date\": \"2023\", \"details\": [\"Recognized for leadership in developing the CISA Automated Threat Detection platform, credited with preventing 3 major cyber intrusions against federal civilian networks.\"]}, {\"source_pages\": [5], \"name\": \"Presidential Rank Award – Meritorious Service (Nominated)\", \"date\": \"2023\", \"details\": [\"Nominated by CISA Director for sustained exceptional performance in advancing national cybersecurity analytics capabilities.\"]}, {\"source_pages\": [5], \"name\": \"NSA Director's Distinguished Service Medal\", \"date\": \"2020\", \"details\": [\"Awarded for exceptional contributions to signals intelligence analytics and development of novel machine learning approaches for cyber operations support.\"]}, {\"source_pages\": [5], \"name\": \"DHS Under Secretary's Special Act Award ($5,000)\", \"date\": \"2022\", \"details\": [\"For developing the cross-agency insider threat detection framework adopted by DHS, DOD, and DOE.\"]}, {\"source_pages\": [5], \"name\": \"Federal Employee of the Year – Data Science Category\", \"date\": \"2019\", \"details\": [\"Awarded by the Partnership for Public Service in recognition of innovative applications of AI/ML to national security challenges.\"]}, {\"source_pages\": [5], \"name\": \"Census Bureau Bronze Medal\", \"date\": \"2016\", \"details\": [\"For contributions to the development of differential privacy methods for the 2020 Census Disclosure Avoidance System.\"]}]"
+            "text": "[\n  {\n    \"name\": \"DHS Secretary's Award for Excellence in Cybersecurity\",\n    \"date\": \"2023\",\n    \"details\": [\n      \"Recognized for leadership in developing the CISA Automated Threat Detection platform, credited with preventing 3 major cyber intrusions against federal civilian networks.\"\n    ]\n  },\n  {\n    \"name\": \"Presidential Rank Award – Meritorious Service (Nominated)\",\n    \"date\": \"2023\",\n    \"details\": [\n      \"Nominated by CISA Director for sustained exceptional performance in advancing national cybersecurity analytics capabilities.\"\n    ]\n  },\n  {\n    \"name\": \"NSA Director's Distinguished Service Medal\",\n    \"date\": \"2020\",\n    \"details\": [\n      \"Awarded for exceptional contributions to signals intelligence analytics and development of novel machine learning approaches for cyber operations support.\"\n    ]\n  },\n  {\n    \"name\": \"DHS Under Secretary's Special Act Award ($5,000)\",\n    \"date\": \"2022\",\n    \"details\": [\n      \"For developing the cross-agency insider threat detection framework adopted by DHS, DOD, and DOE.\"\n    ]\n  },\n  {\n    \"name\": \"Federal Employee of the Year – Data Science Category\",\n    \"date\": \"2019\",\n    \"details\": [\n      \"Awarded by the Partnership for Public Service in recognition of innovative applications of AI/ML to national security challenges.\"\n    ]\n  },\n  {\n    \"name\": \"Census Bureau Bronze Medal\",\n    \"date\": \"2016\",\n    \"details\": [\n      \"For contributions to the development of differential privacy methods for the 2020 Census Disclosure Avoidance System.\"\n    ]\n  }\n]"
           },
           {
-            "source_pages": [],
             "heading": "professional affiliations",
-            "text": "[{\"source_pages\": [6], \"name\": \"American Statistical Association (ASA)\", \"details\": [\"Member, Section on National Defense and Homeland Security (2012–Present); Program Committee, JSM Government Statistics Section (2019–2021)\"]}, {\"source_pages\": [6], \"name\": \"Institute for Operations Research and Management Sciences (INFORMS)\", \"details\": [\"Member, Analytics Society (2014–Present)\"]}, {\"source_pages\": [6], \"name\": \"Association for Computing Machinery (ACM)\", \"details\": [\"Member, Special Interest Group on Security, Audit and Control (SIGSAC) (2017–Present)\"]}, {\"source_pages\": [6], \"name\": \"Intelligence and National Security Alliance (INSA)\", \"details\": [\"Member, Cyber Council (2021–Present)\"]}, {\"source_pages\": [6], \"name\": \"National Society of Black Engineers (NSBE)\", \"details\": [\"Member; Mentor, NSBE Jr. Data Science Pipeline Program (2015–Present)\"]}, {\"source_pages\": [6], \"name\": \"Federal Data Science Community of Practice\", \"details\": [\"Co-Chair (2022–Present); Founding member (2019)\"]}]"
+            "text": "[\n  {\n    \"name\": \"American Statistical Association (ASA)\",\n    \"details\": [\n      \"Member, Section on National Defense and Homeland Security (2012–Present); Program Committee, JSM Government Statistics Section (2019–2021)\"\n    ]\n  },\n  {\n    \"name\": \"Institute for Operations Research and Management Sciences (INFORMS)\",\n    \"details\": [\n      \"Member, Analytics Society (2014–Present)\"\n    ]\n  },\n  {\n    \"name\": \"Association for Computing Machinery (ACM)\",\n    \"details\": [\n      \"Member, Special Interest Group on Security, Audit and Control (SIGSAC) (2017–Present)\"\n    ]\n  },\n  {\n    \"name\": \"Intelligence and National Security Alliance (INSA)\",\n    \"details\": [\n      \"Member, Cyber Council (2021–Present)\"\n    ]\n  },\n  {\n    \"name\": \"National Society of Black Engineers (NSBE)\",\n    \"details\": [\n      \"Member; Mentor, NSBE Jr. Data Science Pipeline Program (2015–Present)\"\n    ]\n  },\n  {\n    \"name\": \"Federal Data Science Community of Practice\",\n    \"details\": [\n      \"Co-Chair (2022–Present); Founding member (2019)\"\n    ]\n  }\n]"
           },
           {
-            "source_pages": [],
             "heading": "references",
-            "text": "{\"source_pages\": [6], \"text\": \"Available upon request. Federal supervisor references can be verified through the DHS Office of Human Capital, (202) 555-0100.\"}"
+            "text": "{\n  \"text\": \"Available upon request. Federal supervisor references can be verified through the DHS Office of Human Capital, (202) 555-0100.\"\n}"
           }
         ]
       }

@@ -3,7 +3,6 @@ from typing import Annotated, Literal, Self
 from pydantic import BaseModel, BeforeValidator, ConfigDict, Field, model_validator
 
 NonEmptyText = Annotated[str, Field(min_length=1, pattern=r"\S")]
-PageNumber = Annotated[int, Field(ge=1, strict=True)]
 
 def blank_to_none(value):
     if isinstance(value, str) and not value.strip():
@@ -20,10 +19,6 @@ class CVModel(BaseModel):
     model_config = ConfigDict(extra="forbid", allow_inf_nan=False)
 
 
-class CVEntry(CVModel):
-    source_pages: list[PageNumber] = Field(default_factory=list)
-
-
 class DateRange(CVModel):
     start: OptionalText = None
     end: OptionalText = None
@@ -35,7 +30,7 @@ class Weblink(CVModel):
     platform: OptionalText = None
 
 
-class PersonalInformation(CVEntry):
+class PersonalInformation(CVModel):
     full_name: OptionalText = None
     headline: OptionalText = None
     emails: list[NonEmptyText] = Field(default_factory=list)
@@ -65,19 +60,19 @@ class Proficiency(CVModel):
         return self
 
 
-class Skill(CVEntry):
+class Skill(CVModel):
     name: NonEmptyText
     proficiency: Proficiency | None = None
     details: list[NonEmptyText] = Field(default_factory=list)
 
 
-class Language(CVEntry):
+class Language(CVModel):
     name: NonEmptyText
     proficiency: Proficiency | None = None
     details: list[NonEmptyText] = Field(default_factory=list)
 
 
-class WorkExperience(CVEntry):
+class WorkExperience(CVModel):
     employer: OptionalText = None
     role: OptionalText = None
     client: OptionalText = None
@@ -87,7 +82,7 @@ class WorkExperience(CVEntry):
     skills: list[NonEmptyText] = Field(default_factory=list, description="Skills explicitly tied to this position only.")
 
 
-class Project(CVEntry):
+class Project(CVModel):
     name: OptionalText = None
     organization: OptionalText = None
     client: OptionalText = None
@@ -97,28 +92,28 @@ class Project(CVEntry):
     skills: list[NonEmptyText] = Field(default_factory=list, description="Skills explicitly tied to this project only.")
 
 
-class Education(CVEntry):
+class Education(CVModel):
     institution: OptionalText = None
     qualification: OptionalText = Field(default=None, description="Full qualification as written, including field of study.")
     dates: DateRange | None = None
     details: list[NonEmptyText] = Field(default_factory=list)
 
 
-class Certification(CVEntry):
+class Certification(CVModel):
     name: NonEmptyText
     issuer: OptionalText = None
     date: OptionalText = None
     details: list[NonEmptyText] = Field(default_factory=list)
 
 
-class Training(CVEntry):
+class Training(CVModel):
     name: NonEmptyText
     provider: OptionalText = None
     dates: DateRange | None = None
     details: list[NonEmptyText] = Field(default_factory=list)
 
 
-class AdditionalSection(CVEntry):
+class AdditionalSection(CVModel):
     heading: OptionalText = None
     text: NonEmptyText = Field(description="Preserve remaining content in source wording, including bullets and line breaks." )
 

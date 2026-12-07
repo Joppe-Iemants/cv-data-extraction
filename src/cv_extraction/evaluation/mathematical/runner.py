@@ -8,13 +8,13 @@ from pathlib import Path
 
 from pydantic import ValidationError
 
-from ..schemas import RawCV
-from ..storage import save_json
+from ...schemas import RawCV
+from ...storage import save_json
 from .scoring import CATEGORIES, COUNTS, evaluate, metrics
-from ..extraction.registry import STAGE_METHODS
+from ...extraction.registry import STAGE_METHODS
 
-VERSION = "1.3"
-ROOT = Path(__file__).resolve().parents[3]
+VERSION = "1.4"
+ROOT = Path(__file__).resolve().parents[4]
 
 def read_json(path):
     return json.loads(path.read_text(encoding="utf-8-sig"))
@@ -56,7 +56,7 @@ def repaired_prediction(attempt, attempt_report, stage_name):
     return None
 
 
-def evaluate_run(root, run_id, overwrite=False, provenance_policy="empty"):
+def evaluate_run(root, run_id, overwrite=False):
     manifest = read_json(root / "data/manifest.json")
     run_dir = resolve_run(root, manifest, run_id)
     config_path = run_dir / "config.json"
@@ -79,7 +79,7 @@ def evaluate_run(root, run_id, overwrite=False, provenance_policy="empty"):
             reference_error = "reference_source_mismatch"
         else:
             try:
-                reference = RawCV.model_validate_json(ref_path.read_text(encoding="utf-8-sig"))
+                reference = RawCV.model_validate(read_json(ref_path))
             except (ValidationError, ValueError) as error:
                 reference_error = "invalid_reference"
                 references[cv_id] = {"error": str(error)}
@@ -111,7 +111,7 @@ def evaluate_run(root, run_id, overwrite=False, provenance_policy="empty"):
                     if reference_error:
                         report["status"] = reference_error
                     else:
-                        report.update(evaluate(reference, prediction, provenance_policy))
+                        report.update(evaluate(reference, prediction))
                         report["status"] = "evaluated"
                 except json.JSONDecodeError as error:
                     report.update(status="invalid_json", json_valid=False, error=str(error))
@@ -131,9 +131,8 @@ def evaluate_run(root, run_id, overwrite=False, provenance_policy="empty"):
                     name: sha256(Path(__file__).with_name(name))
                     for name in ("runner.py", "scoring.py", "matching.py", "normalization.py")
                 },
-                "schema_sha256": sha256(Path(__file__).parents[1] / "schemas.py"),
+                "schema_sha256": sha256(Path(__file__).parents[2] / "schemas.py"),
                 "evaluated_at_utc": datetime.now(timezone.utc).isoformat(),
-                "provenance_policy": provenance_policy,
                 "references": references, "run_description": manifest.get("archived_runs", {}).get(run_id)}
     summary = {"run_id": run_id, "attempt_count": len(reports),
                "status_counts": dict(Counter(report["status"] for report in reports)),

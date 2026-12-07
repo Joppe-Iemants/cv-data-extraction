@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261029T215235_8e602a1a/documents/CV038/repeat_001/structure_cv/extraction.json",
-  "prediction_sha256": "4da5e72ba866d3036ef316f7b2577ea8dd24543d5b31806c092770a3e16dfa51",
+  "prediction_sha256": "72627bdb39822ac00d1367fbd602cc301855a6f2945814c93a81acbc435ae285",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -1151,128 +1151,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 18,
-    "expected_facts": 0,
-    "predicted_facts": 18,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[3->3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[4->4].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[5->5].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[6->6].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[7->7].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[8->8].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[9->9].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:4].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:5].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:6].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -1333,17 +1211,14 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "Professional Societies",
             "text": "The American College of Radiology\nThe Radiological Society of North America\nThe Society of Nuclear Medicine\nAmerican Medical Association (Military)\nAmerican Society of Therapeutic Radiologists\nCalifornia Radiation Therapy Association\nSan Diego Radiological Society\nAssociation of Military Surgeons of the United States"
           },
           {
-            "source_pages": [],
             "heading": "Bibliography",
             "text": "1. Crews, Q.E.: Observations on the Combined Use of 5-Fluorouracil and 2 MEV\nRadiation in Advanced Solid Tumors in Man. Cancer Chemotherapy Reports, No.\n14, October 1961.\n2. Hare, H.F., and Crews, Q.E.: Nasopharyngeal Tumors: Three to Five Year\nSurvivals. The American Journal of Roentgenology, Radium Therapy and Nuclear\nMedicine. Vol. 89, No. 1, January 1963.\n3. Rosenzweig, A. L., Crews, Q. E., and Hopwood, H. G.: Vinblastine Sulfate\nin Hodgkins' Disease in Pregnancy. Annals of Internal Medicine, Vol. 61, No. 1\n1964.\n4. Crews, Q. E., and Fletcher, G. H.: Comparative Evaluation of the Sequential\nUse of Radiation and Surgery in Primary Tumors of the Oral Cavity, Oropharynx,\nLarynx and HyPopharynx. The American Journal of Roentgenology, Radium Therapy\nand Nuclear Medicine. Vol. III:73, No. 1, January 1971.\n5. Schroeder, A.F., Crews, Q.E., and Rotner, M.B.: Combined Treatment of Non-\nSeminoma Testicular Cancer. Frontiers of Radiation Therapy and Oncology. Vol. 5,\npp 240-250, 1970.\n6. Asher, W. M .• and Crews, Q. E.: Radiation Therapy Applications of Diagnostic\nUltrasound. Abstract published in the proceedings of the Third international Con-\nference on Medical Physics, Goteborg, Sweden, 1972.\n7. Hill, D.R., Crews, Q. E., and Walsh, P.D.: Prostate Carcinoma: Radiation\nTherapy of Primary and Regional Lymphatics. Cancer, 34-156-60, July 1974.\n8. Safer, M.L., Green, J.P., Crews, Q.E., and Hill, D.R.: Lymphangiogram\nAccuracy in the Staging of Testicular Tumors. Cancer Journal, Vol. 35, pp _160-163,\nJune 1975.\n9. Williams, D. M., Wilcox, J. R., Asher, W. M., Crews, Q. E.: A Non-Invasive\nTechnique for Estimating Renal Volume in Vivo. \"Work in Progress,\" RSNA, Dec 1975.\nBibliography (Continued):\n10. Green, N., Kurohara, S.S., George, F. W., Crews, Q. E.: Postresection\nIrradiation for Primary Lung Cancer. Radiology. Vol. 116, No. 2, pp 405-407,\nAugust 1975.\n11. Green, J.P., Marriott, J.D., Halpern, S.E., Crews, Q.E.: Thyroid Uptake\nof 131 - I: Further Comparisons of Capsules and Liquid Preparation. Journal of\nNuclear Medicine. Vol, 17, No. 4, pp 310-312, April 1976.\n12. Stolz, Jonathan L., Rominger, C. Jules, Crews, Q. E.: Radiologic Technology\nand Education: The Role of the Radiologist. Radiology. Vol. 134, No. 3, pp 787-\n788, March, 1980.\n"
           },
           {
-            "source_pages": [],
             "heading": "Lectures",
             "text": "1. \"Radium and Interstial Therapy Techniques. \" Radiation Oncology Lecture\n\\ Series - Naval Re.gional Medical Center, San Diego, California, 1973-1976.\n2. \"Early Detection of Breast Cancer.\" Ambulatory Heal.th Care Symposium,\n1975, Hilton Hotel, San Diego, California.\n3. \"History of Radioactivity - How, When and Why It All Began.\" Nuclear\nAccident Symposium, 7 April 1979, Naval Support Activity, Long Beach,\nCalifornia.\n4. \"Overview Radiation Oncology.\" 28 April 1980, Lorna Linda University\nSchool of Medicine, Lorna Linda, California.."
           }
@@ -1355,32 +1230,26 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "Professional Licenses:  Texas #C-5017 (20 Aug S5)\n                                        California #18479 (8 Apr 57)\n                                Guam, Marianas Islands #oOOOlll (7 May 67)"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Professional Societies:  The American College of Radiology\n                                  The Radiological Society of North America\n                                  The Society of C-ilclear Medicine\n                                 American Medical Association (Military)\n                                 American Society of Therapeutic Radiologists\n                                       California Radiation Therapy Association\n                                   San Diego Radiological Society\n                                      Association of Military Surgeons of the United States"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Positions Held:\n         1956-1958           Medical Officer, Naval Dispensary, Long Beach,\n                                    California\n         1958-1960           Medical Officer, Duty Instruction, Naval Hospital,\n                                  Oakland, California\n         1960-1961           Duty Instruction, Los Angeles Tumor Institute,\n                              Los Angeles, California\n         1961-1964            Assistant Chief, Radiology, Naval Hospital,\n                                Great Lakes,  Illinois\n         1964-1968             Chief, Radiology, Naval Hospital, Guam,\n                               Marianas Islands\n         1968-1969            SeniOr Fellow Radiotherapy, Duty Instruct,ion,\n                              M. D. Anderson Hospital, Houston, Texas\n         1969-1970            Assistant Chief, Radiology, Naval Hospital,\n                                San Diego, California\n         1970-1976             Chief, Radiology, Naval Regional Medical Center,\n                               San Diego, California\n         1976-1978            Director of Clinical Services, National Naval\n                                Medical Center, Bethesda, Maryland\n         1978-Present       Commanding Officer, Naval Regional Medical Center,\n                             Long Beach, California"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Appointments:\n         1964-1968            Consultant Radiologist, Guam Memorial Hospital,\n                             Guam, Marianas Islands\n         1964-1968            Consultant Radiologist, U.  S. Trust Territories of\n                                       Pacific, HQ Saipan, Marianas Islands\n         1964-1968            Consultant Radiologist, Andersen Air Force Base,\n                             Guam, Marianas Islands\n         1969-1976            Professional Director of X-Ray Technique School,  ·\n                                    Hospital Corps School, San Diego, California\n         1970-1976            Associate Clinical Professor, Department of Radiology\n                                  University of California, San Diego, California\n          1970-.1976            Assistant Clinical Professor of Radiology, University of\n                                 Southern California School of Medicine, Los Angeles,\n                                    California\n         1971-1973          Navy Alternate Counselor, American College of\n                                 Radiology\n         1973-1976           Surveyor on Joint Review Committee on Education in\n                                   Radiologic Technology\n         1973-1976             Clinical Professor of Radiology, George Washington\n                                   University, Washington, D. C.\n         1973-1978             Radiological Advisor to the Surgeon General, Bureau\n                                    of Medicine and Surgery, Department of the Navy\n         1974-Present        Navy Counselor, American College of Radiology\n         1974-Present         Fellow, American College of Radiology\n         1975-1980          Member, Joint Review Committee on Education in\n                                   Radiologic Technology"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "                                             2\n\nQUINTOUS EARL CREWS, Jr., M.D. (Continued)\n\nAppointments (Continued):\n    1977-1978           Associate Dean for Academic Affairs, Uniformed\n                             Services University of the Health Sciences\n     1977-Present        Navy Counselor, Radiological Society of North\n                         America\n    1979-Present        Associate Clinical Professor of Radiology? University of\n                             Southern California School of Medicine, Los Angeles,\n                              California\n     1979-Present         Attending Physician, Department of Health Services, Mem -\n                            orial Hospital Medical Center/UC, Irvine"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Bibliograp.!!Y_:\n\n1.  Crews, Q.E.: Observations on the Combined Use of 5-Fluorouracil and 2 MEV\nRadiation in Advanced Solid Tumors in Man.  Cancer Chemotherapy Reports, No.\n14, October 1961.\n\n2.  Hare, H.F., and Crews, Q.E.: Nasopharyngeal Tumors: Three to Five Year\nSurvivals.  The American Journal of Roentgenology, Radium Therapy and Nuclear\nMedicine.  Vol. 89, No.  1, January 1963.\n\n3.   Rosenzweig, A. L., Crews, Q. E., and Hopwood, H. G.:  Vinbalstine Sulfate\nin Hodgkins' Disease in Pregnancy.  Annals of Internal Medicine, Vol. 61, No. 1\n1964.\n\n4.  Crews, Q. E., and Fletcher, G. H.: Comparative Evaluation of the Sequential\nUse of Radiation and Surgery in Primary Tumors of the Oral Cavity, Oropharynx,\nLarynx and HyPopharynx.  The American Journal of Roentgenology, Radium Therapy\nand Nuclear Medicine.  Vol.  III:73, No.  1, January 1971.\n\n5.   Schroeder, A.F., Crews, Q.E., and Rotner, M.B.: CornbinedTreatmentofNon-\nSeminoma Testicular Cancer.  Frontiers of Radiation Therapy and Oncology. Vol.  5,\npp 240-250, 1970.\n\n6.  Asher, W. M .• and Crews, Q. E.:  Radiation Therapy Applications of Diagnostic\nUltrasound.  Abstract published in the proceedings of the Third international Con-\nference on Medical Physics, Goteborg, Sweden, 1972.\n\n7.   Hill, D.R., Crews, Q. E., and Walsh, P.D.:  Prostate Carcinoma:  Radiation\nTherapy of Primary and Regional Lymphatics.  Cancer, 34-156-60, July 1974.\n\n8.   Safer, M.L., Green, J.P., Crews, Q.E., and Hill, D.R.: Lymphangiogram\nAccuracy in the Staging of Testicular Tumors.  Cancer Journal, Vol. 35, pp _160-163,\nJune 1975.\n\n9.   Williams, D. M., Wilcox,  J. R., Asher, W. M., Crews, Q. E.: A Non-Invasive\n Tec.:hnlque for Estimating Renal Volume in Vivo.  "
           }

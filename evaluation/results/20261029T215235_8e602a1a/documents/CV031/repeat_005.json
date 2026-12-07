@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261029T215235_8e602a1a/documents/CV031/repeat_005/structure_cv/extraction.json",
-  "prediction_sha256": "2adab108cc70f733c791178cd4ef6a45d8a6f931957a8da39ae135151d8913c6",
+  "prediction_sha256": "e471e13cb814fb2f8ac7db02134e0059568cd123c5363f6877fc87a592f49f3b",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -599,80 +599,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 10,
-    "expected_facts": 0,
-    "predicted_facts": 10,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[0->0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[1->1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[2->2].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[3->3].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -750,27 +676,22 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "Publications",
             "text": "Event-Driven Architectures in Practice\nReal-Time Collaborative Editing with CRDTs\nReducing Cloud Costs Without Reducing Velocity"
           },
           {
-            "source_pages": [],
             "heading": "Hobbies",
             "text": "Street photography\nContributing to open-source projects"
           },
           {
-            "source_pages": [],
             "heading": "Open Source",
             "text": "crdt-collab (2.1K stars)\ncost-lens (890 stars)\nn26-react-ui contributor"
           },
           {
-            "source_pages": [],
             "heading": "Technical Leadership",
             "text": "Platform Architecture Initiative — Zalando SE — 2023–Present\nLeading cross-team working group (12 engineers) defining platform standards for 250+ microservices\nDesigned service mesh strategy using Istio, reducing inter-service latency by 30%\nAuthored ADRs (Architecture Decision Records) adopted as standard across 6 engineering domains\nEngineering Excellence Program — Zalando SE — 2022\nEstablished inner-source program enabling engineers to contribute to shared platform libraries\nIntroduced weekly architecture guild (40+ members) raising the bar on system design\nReduced new-engineer onboarding time from 3 weeks to 5 days via coding standards docs"
           },
           {
-            "source_pages": [],
             "heading": "Speaking",
             "text": "ReactDay Berlin 2023\nKubeCon EU 2022\nJSConf Berlin 2021"
           }
@@ -851,12 +772,10 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "Technical Leadership\n\nPlatform Architecture Initiative\n\nZalando SE    2023–Present\n\nSpeaking\n\n• Leading cross-team working group (12 engineers) defining platform standards for 250+ microservices\n\n• Designed service mesh strategy using Istio, reducing inter-service latency by 30%\n\n• Authored ADRs (Architecture Decision Records) adopted as standard across 6 engineering domains\n\nEngineering Excellence Program\n\nOpen Source                                Zalando SE   2022\n\n• Established inner-source program enabling engineers to contribute to shared platform libraries\n\n• Introduced weekly architecture guild (40+ members) raising the bar on system design\n\n• Reduced new-engineer onboarding time from 3 weeks to 5 days via coding standards docs\n\nPublications\n\nEvent-Driven Architectures in Practice\n\nZalando Engineering Blog   2023\n\nDeep dive on migrating checkout to event-driven microservices.\n\n45K+ reads.\n\nReal-Time Collaborative Editing with CRDTs\n\nThe Pragmatic Engineer   2023\n\nTutorial on operational transforms vs CRDTs for collaborative apps.\n\n28K+ reads.\n\nReducing Cloud Costs Without Reducing Velocity\n\nInfoQ   2022\n\nCase study on EUR 180K/year savings through automated resource governance. 19K+ reads."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Languages: TypeScript, Go, Python, Rust                                                 Page 3of 3"
           }

@@ -1,6 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [],
     "full_name": "JAN KÜSTER",
     "headline": "JavaScript fullstack engineer, M.Sc. Digital Media, focuses on education and healthcare",
     "emails": [
@@ -31,7 +30,6 @@
   "summary": "I create awesome resume templates in LaTeX for everyone. Besides that I am working at the University of Bremen and engineer fullstack JS applications with Meteor.",
   "work_experience": [
     {
-      "source_pages": [],
       "employer": "University of Bremen",
       "role": "Fullstack Javascript Engineer",
       "client": null,
@@ -51,7 +49,6 @@
       ]
     },
     {
-      "source_pages": [],
       "employer": "University of Bremen",
       "role": "Scientific Employee / Software Development",
       "client": null,
@@ -69,7 +66,6 @@
       "skills": []
     },
     {
-      "source_pages": [],
       "employer": "Getoq Consulting",
       "role": "Project Management Simulation Training",
       "client": null,
@@ -86,7 +82,6 @@
       "skills": []
     },
     {
-      "source_pages": [],
       "employer": "otule.uni-bremen.de",
       "role": "Student Assistant / Programmer",
       "client": null,
@@ -106,7 +101,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [],
       "institution": "University of Bremen",
       "qualification": "Graduated as M.Sc. Digital Media",
       "dates": {
@@ -120,7 +114,6 @@
       ]
     },
     {
-      "source_pages": [],
       "institution": "University of Bremen",
       "qualification": "Master Project - PrIMA",
       "dates": {
@@ -134,7 +127,6 @@
       ]
     },
     {
-      "source_pages": [],
       "institution": "University of Bremen",
       "qualification": "Master Studies Digital Media",
       "dates": {
@@ -148,7 +140,6 @@
       ]
     },
     {
-      "source_pages": [],
       "institution": "University of Melbourne",
       "qualification": "Semester Abroad",
       "dates": {
@@ -164,7 +155,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "JavaScript",
       "proficiency": {
         "text": null,
@@ -175,7 +165,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Meteor",
       "proficiency": {
         "text": null,
@@ -186,7 +175,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Blaze",
       "proficiency": {
         "text": null,
@@ -197,7 +185,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "MongoDB",
       "proficiency": {
         "text": null,
@@ -208,7 +195,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Git",
       "proficiency": {
         "text": null,
@@ -219,7 +205,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Webstorm",
       "proficiency": {
         "text": null,
@@ -230,7 +215,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "SourceTree",
       "proficiency": {
         "text": null,
@@ -241,7 +225,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Terminal",
       "proficiency": {
         "text": null,
@@ -252,7 +235,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Inkscape",
       "proficiency": {
         "text": null,
@@ -263,7 +245,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Blender",
       "proficiency": {
         "text": null,
@@ -279,32 +260,26 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": "CONTACT",
       "text": "Bremen, Germany\n+49 176 313 ****\ninfo@jankuester.com\nhttp://jankuester.com/\nhttps://github.com/jankapunkt\n@Kuester_Jan"
     },
     {
-      "source_pages": [],
       "heading": "FIELDS",
       "text": "Software Development\nConsulting\nProject Management"
     },
     {
-      "source_pages": [],
       "heading": "TECHNOLOGIES",
       "text": "JavaScript\nMeteor\nBlaze\nMongoDB\nGit"
     },
     {
-      "source_pages": [],
       "heading": "TOOLS",
       "text": "Webstorm\nSourceTree\nTerminal\nInkscape\nBlender"
     },
     {
-      "source_pages": [],
       "heading": "ACTIVITIES",
       "text": "Gaming\nMusic\nCycling"
     },
     {
-      "source_pages": [],
       "heading": "OPERATING SYSTEMS",
       "text": "Linux\nmacOS\nWindows"
     }

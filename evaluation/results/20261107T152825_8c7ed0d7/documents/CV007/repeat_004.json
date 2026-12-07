@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261107T152825_8c7ed0d7/documents/CV007/repeat_004/structure_cv/extraction.json",
-  "prediction_sha256": "6841981121a02757472bff4b68eaac9e00a5ba7f7fad5060f66cac3f34c4a3a5",
+  "prediction_sha256": "cdd3b32d17c8bd1d5e970066638da378e589b2dfa28d324ea4bcd694fbfc3032",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -803,74 +803,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 9,
-    "expected_facts": 0,
-    "predicted_facts": 9,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[prediction:2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[prediction:3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -944,7 +876,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "ACTIVITIES",
             "text": "Gaming, music, cycling (icons)"
           }
@@ -1021,17 +952,14 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "FIELDS\n\n</> Software Development\n\nKKKKKKKKKK\n\nConsulting\nKKkKkKKkKKKkKKkKKik\n\nPB Project Management\n\nwk kee KKK"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "TECHNOLOGIES\n\n</> JavaScript\n\n</> Meteor\n\n@ Blaze\n\nS MongoDB\n\nP Git\n\nTOOLS\n\n</> Webstorm P SourceTree\n\n> Terminal 4@ Inkscape @ Blender"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "ACTIVITIES\n\n@® QO\n\nOPERATING SYSTEMS\n\nOQ @ i"
           }

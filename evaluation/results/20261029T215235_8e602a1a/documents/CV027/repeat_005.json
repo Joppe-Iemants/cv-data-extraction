@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261029T215235_8e602a1a/documents/CV027/repeat_005/structure_cv/extraction.json",
-  "prediction_sha256": "b6d0f8f7c1134cbb22a60fbadaab86ea3d2e27b7a35f56cbcb8ea423301fd801",
+  "prediction_sha256": "cc4e2ad9c12becbdb93084470b49fcb1949088a1d441e27c86bbc8692e14b162",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -275,50 +275,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 5,
-    "expected_facts": 0,
-    "predicted_facts": 5,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -368,7 +324,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "AWARDS & RECOGNITION",
             "text": "Rising Star Recognition\nKey Contributor"
           }
@@ -416,12 +371,10 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "   Certified Pega Business Architect\n  TOGAF 9 Certified\n  SAFe Scrum Master"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "   Rising Star Recognition – Infosys\n  Key Contributor – Cognizant"
           }

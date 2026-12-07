@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "Jan Küster",
     "headline": "Consultant and Software Engineer",
     "emails": [],
@@ -26,9 +23,6 @@
   "summary": "JAN küSTER RESUME",
   "work_experience": [
     {
-      "source_pages": [
-        1
-      ],
       "employer": "University of Bremen",
       "role": "Fullstack Javascript Engineer",
       "client": null,
@@ -45,9 +39,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "We4IT GmbH Bremen",
       "role": "IT Consultant for IBM XPages and Notes Domino",
       "client": null,
@@ -64,9 +55,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "University of Bremen",
       "role": "Scientiﬁc Employee / Software Development",
       "client": null,
@@ -83,9 +71,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Getoq Consulting",
       "role": "Project Management Simulation Training",
       "client": null,
@@ -102,9 +87,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "otulea.uni-bremen.de",
       "role": "Student Assistant / Programmer",
       "client": null,
@@ -124,9 +106,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Bremen",
       "qualification": "Graduated as M.Sc. Digital Media",
       "dates": {
@@ -140,9 +119,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Bremen",
       "qualification": "Master Project - PrIMA",
       "dates": {
@@ -156,9 +132,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Bremen",
       "qualification": "Master Studies Digital Media",
       "dates": {
@@ -172,9 +145,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Melbourne",
       "qualification": "Semester Abroad",
       "dates": {
@@ -190,61 +160,51 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Project Management",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Software Development",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Consulting",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Meteor",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Javascript",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Bootstrap",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Mongodb",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Git",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Webstorm",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Sourcetree",
       "proficiency": null,
       "details": []
@@ -255,7 +215,6 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "Status:        M.Sc. Digital Media, Fullstack JS Engineer\n\nFields:         Project Management, Software Development, Consulting\n\nTech:         Meteor, Javascript, Bootstrap, Mongodb, Git, Webstorm, Sourcetree\n\nLoves:        Global Game Jam, Sci-Fi series, Stackoverﬂow, Fitness and Martial\n                 Arts"
     }

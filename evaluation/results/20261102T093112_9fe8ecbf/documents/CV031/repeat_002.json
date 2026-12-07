@@ -15,7 +15,7 @@
   "extraction_status": "error",
   "prediction_source": "repair",
   "prediction_path": "data/archived_runs/20261102T093112_9fe8ecbf/documents/CV031/repeat_002/repair/extraction.json",
-  "prediction_sha256": "b37af3eede9c0705f6af314acd87ebd36a8378b054263f1292f3dd8e1dc57bf6",
+  "prediction_sha256": "ef6996224cf7609d434c2a97d1dc8067cd7ffde4f2e4a0d6aec9067574dfee44",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -413,146 +413,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 21,
-    "expected_facts": 0,
-    "predicted_facts": 21,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[3->3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "languages[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "languages[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "languages[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "certifications[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "certifications[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "certifications[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "certifications[3->3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "certifications[4->4].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[2].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[3].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[4].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[5].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -630,27 +490,22 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "Publications",
             "text": "Event-Driven Architectures in Practice\nReal-Time Collaborative Editing with CRDTs\nReducing Cloud Costs Without Reducing Velocity"
           },
           {
-            "source_pages": [],
             "heading": "Hobbies",
             "text": "Street photography\nContributing to open-source projects"
           },
           {
-            "source_pages": [],
             "heading": "Open Source",
             "text": "crdt-collab (2.1K stars)\ncost-lens (890 stars)\nn26-react-ui contributor"
           },
           {
-            "source_pages": [],
             "heading": "Technical Leadership",
             "text": "Platform Architecture Initiative — Zalando SE — 2023–Present\nLeading cross-team working group (12 engineers) defining platform standards for 250+ microservices\nDesigned service mesh strategy using Istio, reducing inter-service latency by 30%\nAuthored ADRs (Architecture Decision Records) adopted as standard across 6 engineering domains\nEngineering Excellence Program — Zalando SE — 2022\nEstablished inner-source program enabling engineers to contribute to shared platform libraries\nIntroduced weekly architecture guild (40+ members) raising the bar on system design\nReduced new-engineer onboarding time from 3 weeks to 5 days via coding standards docs"
           },
           {
-            "source_pages": [],
             "heading": "Speaking",
             "text": "ReactDay Berlin 2023\nKubeCon EU 2022\nJSConf Berlin 2021"
           }
@@ -731,44 +586,26 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [
-              2
-            ],
             "heading": "Technical Leadership",
             "text": "Platform Architecture Initiative\nZALANDO SE 2023–PRESENT\n• Leading cross-team working group (12 engineers) defining platform standards for 250+ microservices\n• Designed service mesh strategy using Istio, reducing inter-service latency by 30%\n• Authored ADRs (Architecture Decision Records) adopted as standard across 6 engineering domains\n\nEngineering Excellence Program\nZALANDO SE 2022\n• Established inner-source program enabling engineers to contribute to shared platform libraries\n• Introduced weekly architecture guild (40+ members) raising the bar on system design\n• Reduced new-engineer onboarding time from 3 weeks to 5 days via coding standards docs"
           },
           {
-            "source_pages": [
-              2
-            ],
             "heading": "Publications",
             "text": "Event-Driven Architectures in Practice\nZALANDO ENGINEERING BLOG 2023\nDeep dive on migrating checkout to event-driven microservices. 45K+ reads.\n\nReal-Time Collaborative Editing with CRDTs\nTHE PRAGMATIC ENGINEER 2023\nTutorial on operational transforms vs CRDTs for collaborative apps. 28K+ reads.\n\nReducing Cloud Costs Without Reducing Velocity\nINFOQ 2022\nCase study on EUR 180K/year savings through automated resource governance. 19K+ reads."
           },
           {
-            "source_pages": [
-              2
-            ],
             "heading": "Speaking",
             "text": "ReactDay Berlin 2023\nKubeCon EU 2022\nJSConf Berlin 2021"
           },
           {
-            "source_pages": [
-              2
-            ],
             "heading": "Open Source",
             "text": "crdt-collab (2.1K stars)\ncost-lens (890 stars)\nn26-react-ui contributor"
           },
           {
-            "source_pages": [
-              1
-            ],
             "heading": "Hobbies",
             "text": "Street photography\nContributing to open-source projects"
           },
           {
-            "source_pages": [
-              1
-            ],
             "heading": "Certificates and Prizes",
             "text": "2023 AWS Solutions Architect Professional\n2022 Certified Kubernetes Administrator\n2021 Google Cloud Professional Cloud Architect\n2020 HashiCorp Terraform Associate\n2019 MongoDB Certified Developer"
           }

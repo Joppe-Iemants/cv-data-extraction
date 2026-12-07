@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "ILYA RUMYANTSEV",
     "headline": "Freelance Automation Consultant and Developer",
     "emails": [
@@ -18,9 +15,6 @@
   "summary": null,
   "work_experience": [
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Research and Development",
       "role": "DevOps/FullStack developer",
       "client": null,
@@ -52,9 +46,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Research and Development",
       "role": "Systems Analyst",
       "client": null,
@@ -87,9 +78,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Research and Development",
       "role": "Systems Analyst",
       "client": null,
@@ -117,9 +105,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Research and Development",
       "role": "Systems Analyst",
       "client": null,
@@ -152,9 +137,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Accenture Tech. Solutions",
       "role": "IT Consultant",
       "client": null,
@@ -190,9 +172,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        1
-      ],
       "institution": "Universität Bonn",
       "qualification": "M. Sc. Physics",
       "dates": {
@@ -212,9 +191,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "Universität Bonn",
       "qualification": "B. Sc. Physics",
       "dates": {
@@ -231,55 +207,46 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "DevOps Engineer",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Python",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Ansible",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Linux",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Open Source Tools",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Django",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Html/CSS",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Javascript",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "GIT",
       "proficiency": null,
       "details": []
@@ -288,28 +255,24 @@
   "languages": [],
   "certifications": [
     {
-      "source_pages": [],
       "name": "LPIC 1 - Linux administrator",
       "issuer": "Certiﬁcate issued by the Linux Professional Institute",
       "date": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "IBM InfoSphere Advanced DataStage Essentials",
       "issuer": "IBM",
       "date": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "NOVELL eDirectory",
       "issuer": null,
       "date": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Shibboleth",
       "issuer": null,
       "date": null,
@@ -318,7 +281,6 @@
   ],
   "training": [
     {
-      "source_pages": [],
       "name": "Jump Start Program",
       "provider": "Online Classes",
       "dates": {
@@ -333,7 +295,6 @@
   ],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "It is important for me to stay up to date with the newest topics in the field of IT. In DevOps it is also important to have a general overview and a hands-on experience on them. Therefore, besides intense article studies, I also keep myself up to date with online classes.\n\nTechnologies include: Python, Git, Linux (Debian)\n\nAchievements include: Implementing code coverage and dynamic code checker for c++ legacy source code based on gcov, Introduction of Python + Environment in project"
     }

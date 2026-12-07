@@ -41,10 +41,6 @@ def repair_cv(data):
         if isinstance(data.get(field), list):
             entries.extend(item for item in data[field] if isinstance(item, dict))
     for entry in entries:
-        pages = entry.get("source_pages")
-        if isinstance(pages, list) and 0 in pages:
-            entry["source_pages"] = [page for page in pages if page != 0]
-            changes["removed_zero_page_reference"] += pages.count(0)
         if "details" in entry and entry["details"] is None:
             entry["details"] = []
             changes["normalized_null_details"] += 1

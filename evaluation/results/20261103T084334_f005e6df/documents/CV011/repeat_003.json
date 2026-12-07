@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261103T084334_f005e6df/documents/CV011/repeat_003/structure_cv/extraction.json",
-  "prediction_sha256": "c48f12bc6b85a89fdabbc4872e017bb7ecea4764c536cefaeedf1ce8ae212270",
+  "prediction_sha256": "f4017b3f1a792d84c7c176e48a894af13164f6dfa217aa025c74051cfc750647",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -563,68 +563,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 8,
-    "expected_facts": 0,
-    "predicted_facts": 8,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:2].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:3].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:4].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:5].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -685,7 +623,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "ACTIVITES",
             "text": "Tutoriels\nActualités Tech\nJeux Cérébrale\nSport\n8 repos publique dans mon Compte GitHub"
           }
@@ -748,37 +685,30 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "La plus grande partie de ma contribution à mon travail se situe dans le domaine du développement et maintenance informatique."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "J’utilise régulièrement pour mes projets de développement PyCharm et CLion comme IDE, et j’utilise pour la capture schématique et la simulation Proteus CAD."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Actuellement, je développe des applications en temps réel avec Python, et crée une interface graphique avec tkinter, et extrait du script ‘file.py‘ un fichier exécutable par pyinstaller en utilisant auto py to exe."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Parmis les dominantes activités que je pratique est de naviguer sur internet à la recherche de nouvelles sur le monde d’informatique et entraîné sur tous les tutoriels qui m’intéresse."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "§ Jeux Cérébrale"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "dans mon Compte GitHub"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Î Sport"
           }

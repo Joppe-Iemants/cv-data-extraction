@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261101T205301_7aaa95ea/documents/CV001/repeat_001/structure_cv/extraction.json",
-  "prediction_sha256": "385b59982f9464a4696b25067b0ab70b3b011777957ea5651ca158d36fa343b3",
+  "prediction_sha256": "044a2f04b7e042446ce1a48f068baa0b030a9977288158cf23191c2c81c5aa25",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -227,158 +227,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 23,
-    "expected_facts": 0,
-    "predicted_facts": 23,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[3->3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[4->4].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[5->5].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "languages[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "languages[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "languages[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[4].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[5].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -424,27 +272,22 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "A DAY OF MY LIFE",
             "text": "Doughnut chart with five labeled segments. No numeric values or units are printed.\nSleep, beautiful sleep\nHopeful novelist by night\nDaytime job\nSports and relaxation\nSpending time with family"
           },
           {
-            "source_pages": [],
             "heading": "MOST PROUD OF",
             "text": "Fantastic Achievement\nand some details about it\nAnother achievement\nmore details about it of course\nAnother achievement\nmore details about it of course"
           },
           {
-            "source_pages": [],
             "heading": "MY LIFE PHILOSOPHY",
             "text": "“Something smart or heartfelt, preferably in one sentence.”"
           },
           {
-            "source_pages": [],
             "heading": "PUBLICATIONS",
             "text": "E. Someone and T. Lim, A Fictional Research. Somewhere, Some Place, 2010.\nL. T. Wong and E. Someone, “A non-existant paper,” Journal of Carrying On, vol. 12, 2011.\nL. T. Lim, E. Someone, and A. Other, “A study into fireside storytelling,” Journal of Carrying On, vol. 7, 2008.\nE. Someone and L. T. Lim, “Another paper something something,” in Proceedings of the 72nd AmaZing Conference, Far Far Away, 2013."
           },
           {
-            "source_pages": [],
             "heading": "REFEREES",
             "text": "Prof. Alpha Beta\nInstitute\na.beta@university.edu\nAddress Line 1\nAddress Line 2\n\nProf. Gamma Delta\nInstitute\ng.delta@university.edu\nAddress Line 1\nAddress Line 2"
           }
@@ -495,44 +338,26 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [
-              1
-            ],
             "heading": "MY LIFE PHILOSOPHY",
             "text": "\"Something smart or heartfelt, preferably in one sentence.\""
           },
           {
-            "source_pages": [
-              1
-            ],
             "heading": "MOST PROUD OF",
             "text": "Fantastic Achievement and some details about it\nAnother achievement more details about it of course\nAnother achievement more details about it of course"
           },
           {
-            "source_pages": [
-              1
-            ],
             "heading": "STRENGTHS",
             "text": "Hard-working Eye for detail Motivator & Leader C++ Embedded Systems Statistical Analysis"
           },
           {
-            "source_pages": [
-              1
-            ],
             "heading": "A DAY OF MY LIFE",
             "text": "Daytime job\nSports and relaxation\nSpending time with family\nSleep, beautiful sleep\nHopeful novelist by night"
           },
           {
-            "source_pages": [
-              2
-            ],
             "heading": "PUBLICATIONS",
             "text": "Books\n• E. Someone and T. Lim, A Fictional Research. Somewhere, Some Place, 2010.\n\nJournal Articles\n• L. T. Wong and E. Someone, \"A non-existant paper,\" Journal of Carrying On, vol. 12, 2011.\n• L. T. Lim, E. Someone, and A. Other, \"A study into fireside storytelling,\" Journal of Carrying On, vol. 7, 2008.\n\nConference Proceedings\n• E. Someone and L. T. Lim, \"Another paper something something,\" in Proceedings of the 72nd AmaZing Conference, Far Far Away, 2013."
           },
           {
-            "source_pages": [
-              2
-            ],
             "heading": "REFEREES",
             "text": "Prof. Alpha Beta\n@ Institute\na.beta@university.edu\nAddress Line 1\nAddress Line 2\n\nProf. Gamma Delta\n@ Institute\ng.delta@university.edu\nAddress Line 1\nAddress Line 2"
           }

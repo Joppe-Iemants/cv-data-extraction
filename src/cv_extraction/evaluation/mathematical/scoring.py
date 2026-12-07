@@ -1,4 +1,4 @@
-"""Category scores, field differences, provenance and content-review checklists."""
+"""Category scores, field differences, and content-review checklists."""
 
 from collections import Counter
 
@@ -27,10 +27,9 @@ def metrics(counts):
     }
 
 
-def evaluate(reference, prediction, provenance_policy="empty"):
+def evaluate(reference, prediction):
     expected, actual = reference.model_dump(), prediction.model_dump()
     differences, warnings = [], []
-    provenance, provenance_differences = Counter(), []
 
     def record(left, right, path, counts, destination, equivalent=None):
         if left is None and right is None:
@@ -51,11 +50,7 @@ def evaluate(reference, prediction, provenance_policy="empty"):
                     record(left.get(key), right.get(key), f"{path}.{key}", counts,
                            differences, link_identity(left) == link_identity(right))
                     continue
-                if key == "source_pages":
-                    a = [] if provenance_policy == "empty" else left.get(key, [])
-                    compare_pages(a, right.get(key, []), f"{path}.{key}")
-                else:
-                    compare(left.get(key), right.get(key), f"{path}.{key}", counts)
+                compare(left.get(key), right.get(key), f"{path}.{key}", counts)
         elif isinstance(left, list) or isinstance(right, list):
             left, right = left or [], right or []
             if any(isinstance(item, dict) for item in left + right):
@@ -82,23 +77,12 @@ def evaluate(reference, prediction, provenance_policy="empty"):
         else:
             record(left, right, path, counts, differences)
 
-    def compare_pages(left, right, path):
-        a, b = Counter(left), Counter(right)
-        provenance["correct"] += sum((a & b).values())
-        for kind, values in (("missing", a - b), ("unexpected", b - a)):
-            provenance[kind] += sum(values.values())
-            for value, count in values.items():
-                provenance_differences.append({"path": path, "result": kind, "page": value, "count": count})
-
     categories, total = {}, Counter()
     for category in CATEGORIES:
         counts = Counter()
         compare(expected[category], actual[category], category, counts)
         categories[category] = metrics(counts)
         total.update(counts)
-    for i, section in enumerate(actual["additional_sections"]):
-        if provenance_policy == "empty":
-            compare_pages([], section["source_pages"], f"additional_sections[{i}].source_pages")
 
     def content(data, path=""):
         items = []
@@ -119,8 +103,6 @@ def evaluate(reference, prediction, provenance_policy="empty"):
         "overall": metrics(total), "categories": categories,
         "differences": differences, "matching_review_required": bool(warnings),
         "matching_warnings": warnings,
-        "provenance": {"policy": provenance_policy, **metrics(provenance),
-                       "differences": provenance_differences},
         "content_review": {
             "status": "pending", "reference": content(expected), "prediction": content(actual),
             "checklist": {key: {"passed": None, "notes": ""} for key in

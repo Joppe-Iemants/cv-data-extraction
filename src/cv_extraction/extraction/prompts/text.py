@@ -30,8 +30,6 @@ Dates, links and proficiency:
 - Only extract proficiency values and scale limits explicitly supported by the input.
 - Do not infer graphical ratings that are missing from the supplied text.
 
-Provenance:
-- Leave source_pages empty because this input has no reliable page labels.
 
 Return only the JSON object, without Markdown or explanations.
 """.strip()

@@ -64,8 +64,6 @@ Charts and diagrams:
 - Do not estimate values or percentages from segment sizes.
 - Do not confuse a chart with a skill or language proficiency scale.
 
-Provenance:
-- Leave every source_pages list empty for this experiment.
 
 Return only the JSON object, without Markdown or explanations.
 """.strip()

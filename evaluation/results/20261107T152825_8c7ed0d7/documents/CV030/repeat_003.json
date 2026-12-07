@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261107T152825_8c7ed0d7/documents/CV030/repeat_003/structure_cv/extraction.json",
-  "prediction_sha256": "6bb9c03bc1554ed0ef17284164a88f93a491d36de399787526969749861d75a5",
+  "prediction_sha256": "41012a3e66a07a3d0ff64d5cec3ab9c64aa70d4b19f30e315811405d0718999a",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -449,140 +449,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 20,
-    "expected_facts": 0,
-    "predicted_facts": 20,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[0->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[3->5].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[4->6].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[5->7].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[6->8].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[7->9].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[8->10].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[9->11].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[10->12].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[prediction:3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "skills[prediction:4].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "certifications[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "certifications[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "certifications[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -633,12 +499,10 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "Awards",
             "text": "Treasury Excellence Award"
           },
           {
-            "source_pages": [],
             "heading": "Speaking Engagements",
             "text": "Hedging INR exposure for mid-size importers, ICAI Ahmedabad Branch seminar, March 2022\nRolling 13-week cash forecasts, Gujarat Chamber of Commerce workshop, October 2023"
           }
@@ -650,23 +514,14 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [
-              1
-            ],
             "heading": "AWARDS",
             "text": "AWARDS\n\n+ Treasury Excellence Award - Nirma Limited (2023)"
           },
           {
-            "source_pages": [
-              1
-            ],
             "heading": "LANGUAGES",
             "text": "LANGUAGES\n\nHindi (Native) » Gujarati (Native) - English (Fluent) Marathi (Conversational) - Sanskrit (Basic)"
           },
           {
-            "source_pages": [
-              1
-            ],
             "heading": "CAREER HISTORY",
             "text": "CAREER HISTORY\n\nNirma Limited 04.2022 — Present\n\nSenior Treasury Analyst\n\nAhmedabad, Gujarat, India\n\n~ Forecast daily cash positions accross 14 bank accounts with a 3-day variance < 2.5%\n\n— Stood in for the Head of Treasury at monthly bank review meetings and recieved the lenders’ covenant queries\n\n— Moved surplus cash into overnight TREPS and liquid funds within the board-approved counterparty limits\n\n06.2019 — 03.2022\n\nAhmedabad, Gujarat, India\n\nNirma Limited\n\nTreasury Analyst\n\n— Executed foward contracts worth USD 48 million to hedge soda ash import exposure within + 15 paise of the budget rate\n\n— Cut bank charges by 11% after renegotiating cash managment fees with 3 banks\n\n08.2016 — 05.2019\n\nAhmedabad, Gujarat, India\n\nArvind Limited\n\nTreasury Executive\n\n— Managed export bill discounting and packing credit lines of INR 210 crore for denim mills at Santej and Khatraj\n\n— Prepared the monthly interest-cost MIS for the CFO and the audit comittee\n\n— Tracked LIBOR-to-SOFR transition clauses across 6 foreign-currency term loans\n\nSurat Weavers Exports 07.2015 — 07.2016\n\nTreasury Consultant Remote\n\n— Built a 13-week cash-flow model for two textile exporters in Ichalkaranji and Bhiwandi and acheived a weekly variance under 4%"
           }

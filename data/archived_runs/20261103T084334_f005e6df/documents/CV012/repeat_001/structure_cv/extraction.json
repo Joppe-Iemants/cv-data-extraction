@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "Debarghya Das",
     "headline": null,
     "emails": [
@@ -48,9 +45,6 @@
   "summary": null,
   "work_experience": [
     {
-      "source_pages": [
-        5
-      ],
       "employer": "FACEBOOK",
       "role": "SOFTWARE ENGINEER",
       "client": null,
@@ -64,9 +58,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        5
-      ],
       "employer": "COURSERA",
       "role": "KPCB FELLOW + SOFTWARE ENGINEERING INTERN",
       "client": null,
@@ -84,9 +75,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        5
-      ],
       "employer": "GOOGLE",
       "role": "SOFTWARE ENGINEERING INTERN",
       "client": null,
@@ -103,9 +91,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        5
-      ],
       "employer": "PHABRICATOR",
       "role": "OPEN SOURCE CONTRIBUTOR & TEAM LEADER",
       "client": null,
@@ -126,9 +111,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        2
-      ],
       "institution": "CORNELL UNIVERSITY",
       "qualification": "MENG IN COMPUTER SCIENCE",
       "dates": {
@@ -141,9 +123,6 @@
       ]
     },
     {
-      "source_pages": [
-        2
-      ],
       "institution": "CORNELL UNIVERSITY",
       "qualification": "BS IN COMPUTER SCIENCE",
       "dates": {
@@ -159,9 +138,6 @@
       ]
     },
     {
-      "source_pages": [
-        2
-      ],
       "institution": "LA MARTINIERE FOR BOYS",
       "qualification": "Grad.",
       "dates": {
@@ -176,7 +152,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "PROGRAMMING",
       "proficiency": null,
       "details": [
@@ -192,22 +167,18 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "Facebook:// dd\nGithub:// deedydas\nLinkedIn:// debarghyadas\nYouTube:// DeedyDash007\nTwitter:// @debarghya_das\nQuora:// Debarghya-Das"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "GRADUATE\nAdvanced Machine Learning\nOpen Source Software Engineering\nAdvanced Interactive Graphics\nCompilers + Practicum\nCloud Computing\nEvolutionary Computation\nDefending Computer Networks\nMachine Learning\n\nUNDERGRADUATE\nInformation Retrieval\nOperating Systems\nArtiﬁcial Intelligence + Practicum\nFunctional Programming\nComputer Graphics + Practicum\n(Research Asst. & Teaching Asst 2x)\nUnix Tools and Scripting"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "2014   top 52/2500  KPCB Engineering Fellow\n2014   1st/50         Microsoft Coding Competition, Cornell\n2013   National     Jump Trading Challenge Finalist\n2013   7th/120     CS 3410 Cache Race Bot Tournament\n2012  2nd/150     CS 3110 Biannual Intra-Class Bot Tournament\n2011   National       Indian National Mathematics Olympiad (INMO) Finalist"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "[1] A. Jain, D. Das, and A. Saxena. Planit: A crowdsourcing approach for learning to\n    plan paths from large scale preference feedback. Tech Report, ICRA, in press.\n\n[2] S. Tilsen, D. Das, and B. McKee. Real-time articulatory biofeedback with\n    electromagnetic articulography. Linguistics Vanguard, in press."
     }

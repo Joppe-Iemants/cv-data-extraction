@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261107T152825_8c7ed0d7/documents/CV005/repeat_004/structure_cv/extraction.json",
-  "prediction_sha256": "6097a18e309433a17648a11ea8daca8597da16a05ffdb597b8b263be8d47acca",
+  "prediction_sha256": "ad3a7722a0886706e9aa7094b4c795bafbdf46cc42add994896d75979e9a1a40",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -299,86 +299,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 11,
-    "expected_facts": 0,
-    "predicted_facts": 11,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[3->3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[4->4].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -459,7 +379,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "Activities",
             "text": "Global Game Jam, Sound Engineering, Blender, Martial Arts"
           }
@@ -545,12 +464,10 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "AONAldsdxKS>» Performed a two-day project simulation from management perspective» Topics included customer contracts, change management, controlling, operational tasks"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "NolLvondaSemester Abroad (University of Melbourne) 2009 - 2010» Mastered six months of study and trans-cultural experience in Melbourne, Australia» Finished machine programming, information visualization, professional essay writing"
           }

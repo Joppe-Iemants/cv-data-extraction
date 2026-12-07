@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "JAN KUSTER",
     "headline": "Consultant and Software Developer",
     "emails": [
@@ -27,9 +24,6 @@
   "summary": "Digital media graduate with project experience in the field of technology based assessment. Currently working as IT Consultant at We4IT, Bremen in the field of IBM Notes Domino and XPages applications. Master studies focused on teams from different disciplines and cultural backgrounds on solutions for complex problems.",
   "work_experience": [
     {
-      "source_pages": [
-        2
-      ],
       "employer": "University of Bremen",
       "role": "Scientific Employee / PhD Student",
       "client": null,
@@ -46,9 +40,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "\\X/e4!T GmbH Bremen",
       "role": "IT Consultant for IBM XPages and Notes Domino",
       "client": null,
@@ -65,9 +56,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "University of Bremen",
       "role": "Scientific Employee / Software Development",
       "client": null,
@@ -84,9 +72,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "Getog Consulting",
       "role": "Project Management Simulation Training",
       "client": null,
@@ -103,9 +88,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "otulea.uni-bremen.de",
       "role": "Student Assistant 7 Programmer",
       "client": null,
@@ -125,9 +107,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        3
-      ],
       "institution": "University of Bremen",
       "qualification": "M.Sc. Digital Media",
       "dates": {
@@ -141,9 +120,6 @@
       ]
     },
     {
-      "source_pages": [
-        3
-      ],
       "institution": "University of Bremen",
       "qualification": "Master Project - PriMA",
       "dates": {
@@ -157,9 +133,6 @@
       ]
     },
     {
-      "source_pages": [
-        3
-      ],
       "institution": "University of Bremen",
       "qualification": "Master Studies Digital Media",
       "dates": {
@@ -173,9 +146,6 @@
       ]
     },
     {
-      "source_pages": [
-        3
-      ],
       "institution": "University of Melbourne",
       "qualification": "Semester Abroad",
       "dates": {
@@ -191,43 +161,36 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Meteor",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Javascript",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Mongo",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Bootstrap",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Bash",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Git",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Webstorm",
       "proficiency": null,
       "details": []

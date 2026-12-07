@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "JAN KÜSTER",
     "headline": null,
     "emails": [
@@ -32,9 +29,6 @@
   "summary": null,
   "work_experience": [
     {
-      "source_pages": [
-        1
-      ],
       "employer": "University of Bremen",
       "role": "Software Engineer",
       "client": null,
@@ -50,9 +44,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "University of Bremen",
       "role": "Scientific Employee",
       "client": null,
@@ -68,9 +59,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "We4IT",
       "role": "IT Consultant",
       "client": null,
@@ -86,9 +74,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "University of Bremen",
       "role": "Student Assistant",
       "client": null,
@@ -104,9 +89,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "University of Bremen",
       "role": "Master Project - PrIMA",
       "client": null,
@@ -122,9 +104,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "University of Bremen",
       "role": "Startup Weekend",
       "client": null,
@@ -140,9 +119,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "University of Bremen",
       "role": "Software Engineer",
       "client": null,
@@ -158,9 +134,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "University of Bremen",
       "role": "Software Engineer",
       "client": null,
@@ -178,9 +151,6 @@
   ],
   "projects": [
     {
-      "source_pages": [
-        1
-      ],
       "name": "Meteor Impact Conference",
       "organization": null,
       "client": null,
@@ -196,9 +166,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "DELFI Conference",
       "organization": null,
       "client": null,
@@ -214,9 +181,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "Bachelor Studies",
       "organization": null,
       "client": null,
@@ -232,9 +196,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "Semester Abroad",
       "organization": null,
       "client": null,
@@ -252,9 +213,6 @@
   ],
   "education": [
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Bremen",
       "qualification": "M.Sc. Digital Media",
       "dates": {
@@ -267,9 +225,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Bremen",
       "qualification": "B.Sc. Digital Media",
       "dates": {
@@ -284,7 +239,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Software Engineering",
       "proficiency": null,
       "details": [
@@ -295,7 +249,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Research",
       "proficiency": null,
       "details": [
@@ -306,7 +259,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Consulting",
       "proficiency": null,
       "details": [
@@ -317,7 +269,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Design",
       "proficiency": null,
       "details": [
@@ -330,7 +281,6 @@
   ],
   "languages": [
     {
-      "source_pages": [],
       "name": "German",
       "proficiency": {
         "text": "native",
@@ -341,7 +291,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "English",
       "proficiency": {
         "text": "c1",
@@ -355,7 +304,6 @@
   "certifications": [],
   "training": [
     {
-      "source_pages": [],
       "name": "PM Training",
       "provider": null,
       "dates": {
@@ -368,17 +316,14 @@
   ],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "Currently, I develop re-\nrealtime apps with Me-\ntor and Blaze.\nFormerly I worked with\nJava and XPages."
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "I regularly use Me-\ntor,  Git and Web-\nstorm  for my dev\nprojects."
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "In my freetime  I read lots\nof news and help others on\nStackoverﬂow.  Via body-\nweight training  I keep my\nbody and mind in balance."
     }

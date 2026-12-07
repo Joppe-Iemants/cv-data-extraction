@@ -1,9 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1,
-      2
-    ],
     "full_name": "John Doe",
     "headline": null,
     "emails": [
@@ -25,9 +21,6 @@
   "summary": null,
   "work_experience": [
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Nexus AI",
       "role": "Co-Founder & CTO",
       "client": null,
@@ -42,9 +35,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "NVIDIA Research",
       "role": "Research Intern",
       "client": null,
@@ -57,9 +47,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Google DeepMind",
       "role": "Research Intern",
       "client": null,
@@ -75,9 +62,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Apple ML Research",
       "role": "Research Intern",
       "client": null,
@@ -90,9 +74,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Microsoft Research",
       "role": "Research Intern",
       "client": null,
@@ -107,9 +88,6 @@
   ],
   "projects": [
     {
-      "source_pages": [
-        1
-      ],
       "name": "FlashInfer",
       "organization": null,
       "client": null,
@@ -127,9 +105,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "NeuralPrune",
       "organization": null,
       "client": null,
@@ -149,9 +124,6 @@
   ],
   "education": [
     {
-      "source_pages": [
-        1
-      ],
       "institution": "Princeton University",
       "qualification": "PhD in Computer Science",
       "dates": {
@@ -166,9 +138,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "Bogazici University",
       "qualification": "BS in Computer Engineering",
       "dates": {
@@ -184,115 +153,96 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Python",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "C++",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "CUDA",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Rust",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Julia",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "PyTorch",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "JAX",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "TensorFlow",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Triton",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "ONNX",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Kubernetes",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Ray",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "distributed training",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "AWS",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "GCP",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Neural architecture search",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "model compression",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "efficient inference",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "multi-agent RL",
       "proficiency": null,
       "details": []
@@ -300,31 +250,26 @@
   ],
   "languages": [
     {
-      "source_pages": [],
       "name": "Python",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "C++",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "CUDA",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Rust",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Julia",
       "proficiency": null,
       "details": []
@@ -334,17 +279,14 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "Publications\n\nSparse Mixture-of-Experts at Scale: Efficient Routing for Trillion-Parameter Models\nJohn Doe, Sarah Williams, David Park\n10.1234/neurips.2023.1234 (NeurIPS 2023)\n\nNeural Architecture Search via Differentiable Pruning\nJames Liu, John Doe\n10.1234/neurips.2022.5678 (NeurIPS 2022, Spotlight)\n\nMulti-Agent Reinforcement Learning with Emergent Communication\nMaria Garcia, John Doe, Tom Anderson\n10.1234/icml.2022.9012 (ICML 2022)\n\nOn-Device Model Compression via Learned Quantization\nJohn Doe, Kevin Wu\n10.1234/iclr.2021.3456 (ICLR 2021, Best Paper Award)\n\nJuly 2023\n\nDec 2022\n\nJuly 2022\n\nMay 2021\n\nSelected Honors\n¢ MIT Technology Review 35 Under 35 Innovators (2024)\n\n¢ Forbes 30 Under 30 in Enterprise Technology (2024)\n\n¢ ACM Doctoral Dissertation Award Honorable Mention (2023)\nGoogle PhD Fellowship in Machine Learning (2020 — 2023)\nFulbright Scholarship for Graduate Studies (2018)"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "Patents\n\n1. Adaptive Quantization for Neural Network Inference on Edge Devices (US Patent 11,234,567)\n\n2. Dynamic Sparsity Patterns for Efficient Transformer Attention (US Patent 11,345,678)\nHardware-Aware Neural Architecture Search Method (US Patent 11,456,789)"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "Invited Talks\n\nwe\n\nScaling Laws for Efficient Inference — Stanford HAI Symposium (2024)\nBuilding AI Infrastructure for the Next Decade — TechCrunch Disrupt (2024)\nFrom Research to Production: Lessons in ML Systems — NeurIPS Workshop (2023)\n\nrNwWSs\n\nEfficient Deep Learning: A Practitioner’s Perspective — Google Tech Talk (2022)"
     }

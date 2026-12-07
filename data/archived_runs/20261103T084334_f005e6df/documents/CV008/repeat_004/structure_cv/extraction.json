@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "ILYA RUMYANTSEV",
     "headline": "Freelance Automation Consultant and Developer",
     "emails": [
@@ -18,10 +15,6 @@
   "summary": "IT Consultant with strong theoretical skills and a passion for OpenSource software.\n\nDevOps Engineer, specialized both in automation and in custom application development, experienced with large projects and heterogeneous infrastructures. The link between development and operations, comfortable in both.\n\nCustomer-oriented and structured method of working, focused on quality and maintainability. Highly motivated to work in a team, both comfortable in big companies as in small teams.",
   "work_experience": [
     {
-      "source_pages": [
-        3,
-        4
-      ],
       "employer": "Research and Development",
       "role": "DevOps/FullStack developer",
       "client": null,
@@ -37,9 +30,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        4
-      ],
       "employer": "Research and Development",
       "role": "DevOps engineer",
       "client": null,
@@ -55,9 +45,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        4
-      ],
       "employer": "Research and Development",
       "role": "Systems Analyst",
       "client": null,
@@ -73,9 +60,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        5
-      ],
       "employer": "Tourism industry",
       "role": "Systems Analyst",
       "client": null,
@@ -91,9 +75,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        5
-      ],
       "employer": "Tourism industry",
       "role": "Systems Analyst",
       "client": null,
@@ -109,9 +90,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        6
-      ],
       "employer": "Accenture Tech. Solutions",
       "role": "IT Consultant",
       "client": null,
@@ -130,9 +108,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        7
-      ],
       "institution": "Universität Bonn",
       "qualification": "M. Sc. Physics.",
       "dates": {
@@ -145,9 +120,6 @@
       ]
     },
     {
-      "source_pages": [
-        7
-      ],
       "institution": "Universität Bonn",
       "qualification": "B. Sc. Physics.",
       "dates": {
@@ -162,7 +134,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Python",
       "proficiency": {
         "text": "5+ yrs",
@@ -173,7 +144,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Ansible",
       "proficiency": {
         "text": "5+ yrs",
@@ -184,7 +154,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Linux",
       "proficiency": {
         "text": "5+ yrs",
@@ -195,7 +164,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Open Source Tools",
       "proficiency": {
         "text": "5+ yrs",
@@ -206,7 +174,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Django",
       "proficiency": {
         "text": "5+ yrs",
@@ -217,7 +184,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Html/CSS",
       "proficiency": {
         "text": "3+ yrs",
@@ -228,7 +194,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Javascript",
       "proficiency": {
         "text": "3+ yrs",
@@ -239,7 +204,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "GIT",
       "proficiency": {
         "text": "3+ yrs",
@@ -253,7 +217,6 @@
   "languages": [],
   "certifications": [
     {
-      "source_pages": [],
       "name": "LPIC 1 - Linux administrator",
       "issuer": "Linux Professional Institute",
       "date": null,
@@ -262,7 +225,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "IBM InfoSphere Advanced DataStage Essentials",
       "issuer": "IBM",
       "date": null,
@@ -271,7 +233,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Jump Start Program",
       "issuer": null,
       "date": null,
@@ -280,7 +241,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Online Classes",
       "issuer": null,
       "date": null,
@@ -292,27 +252,22 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "• NOVELL eDirectory\n\n  • Shibboleth as identity Provider combined with ldap\n\n  • SLES11\n\n  • Git for configuration and documentation versioning"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "Achievements include:\n\n  • Drastically accelerated ( 20x faster) the update process and improved its reliability by introduction of centralized configuration management\n\n  • Extended the python-ldap library with interfaces for simplified access and modification of LDAP-Objects and searches\n\n  • Introduction of a complete and reliable centralized logging solution including log filtering and alerting for both windows and Linux systems"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "Achievements include:\n\n  • Implementing code coverage and dynamic code checker for c++ legacy source code based on gcov\n\n  • Introduction of Python + Environment in project"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "Achievements include:\n\n  • Customized wiki and documentation application for developers with Jenkins and Git integration\n\n  • Django web application to test the product performance using selenium tests in background with customizable tests / test environments ad a graphical evaluation using the jqPlot library (also Jaiascript / jQuery)\n\n  • Improvement of the overall code quality by raising test coverage (+ ˜30%) and identification + elimination of potential code flaws"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "Achievements include:\n\n  • Definition of uniform standards\n\n  • Introduction of the standard Linux stack as global toolset for data analysis in project"
     }

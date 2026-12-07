@@ -1,6 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [],
     "full_name": "MOHANA KUMARI",
     "headline": null,
     "emails": [
@@ -20,9 +19,6 @@
   "summary": "- Oracle Fusion SCM Functional Consultant with 3+ years of experience delivering end-to-end Oracle fusion implementations, integrations, and production Support.\n- Proven expertise across Order Management (OM), Inventory (INV), Procurement (P2P), DOO, pricing, SSP, Supplies postal, and integrations, with hands on experience in data migration (FDBI, ADFDI), OTBI reporting, UAT leadership, and post go live stabilization.\n- Recognized for driving business outcomes, reducing operational issues, accelerating order cycles, and ensuring zero defect deployments through rigorous testing and stakeholder collaboration.\n- Detailed knowledge and Hands on experience of Oracle Fusion Supply chain Modules Procurement, Order Management, Inventory.\n- Excellent written, Oral, visual and Communication skills.\n- Extensive experience in creating knowledge documents.\n- Productive in both team based and self managed projects.\n- Professional at managing priorities, learning new concepts quickly, and building strong relationships with colleagues and clients.\n- Currently seeking roles in Consulting / Implementation role to leverage their expertise and problem solving skills.",
   "work_experience": [
     {
-      "source_pages": [
-        1
-      ],
       "employer": "ONQE India private Limited",
       "role": "Senior Medical Coder",
       "client": null,
@@ -38,9 +34,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Global Solutions",
       "role": "Senior Medical Coding Analyst",
       "client": null,
@@ -56,9 +49,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "LTM",
       "role": "Senior Consultant - Package Implementation",
       "client": null,
@@ -76,9 +66,6 @@
   ],
   "projects": [
     {
-      "source_pages": [
-        2
-      ],
       "name": "NIWC (National Water Company)",
       "organization": null,
       "client": null,
@@ -101,9 +88,6 @@
       ]
     },
     {
-      "source_pages": [
-        2
-      ],
       "name": "Onsemi",
       "organization": null,
       "client": null,
@@ -125,9 +109,6 @@
       ]
     },
     {
-      "source_pages": [
-        3
-      ],
       "name": "Quadien",
       "organization": null,
       "client": null,
@@ -151,9 +132,6 @@
   ],
   "education": [
     {
-      "source_pages": [
-        1
-      ],
       "institution": "Dr. NTR University of Health Sciences",
       "qualification": "B.Sc (Nursing)",
       "dates": {
@@ -164,9 +142,6 @@
       "details": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "Board of Intermediate Education, AP",
       "qualification": "Intermediate",
       "dates": {
@@ -177,9 +152,6 @@
       "details": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "Board of Secondary Education, AP",
       "qualification": "10th Grade",
       "dates": {
@@ -192,25 +164,16 @@
   ],
   "skills": [
     {
-      "source_pages": [
-        1
-      ],
       "name": "Oracle Fusion Supply chain Management",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "Oracle SQL",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "ERP Version",
       "proficiency": null,
       "details": [
@@ -218,49 +181,31 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "Oracle Fusion Applications",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "SQL Developer",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "Mulesoft",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "UAT",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "Leadership",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "Training",
       "proficiency": null,
       "details": []
@@ -271,23 +216,14 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [
-        1
-      ],
       "heading": "SKILLS",
       "text": "Domain: Oracle Fusion Supply chain Management\nProgramming Languages: Oracle SQL\nOperating system / ERP Version: R13\nTools / DB / packages / Frame work: Oracle Fusion Applications, SQL Developer\n\nCORE COMPONENTS:\nIntegration: Hands on experience with Mulesoft for WMS integrations.\nLeadership: Proven track record in leading UAT and end-to-end functional delivery.\nTraining: Conducted extensive users training to accelerate business adoption."
     },
     {
-      "source_pages": [
-        1
-      ],
       "heading": "PROFESSIONAL EXPERIENCE",
       "text": "* Worked as a Senior Consultant - Package Implementation at LTM from Jan 2023 to July 2026\n* Worked as a Senior Medical Coder at ONQE India private Limited from Nov 2021 to Oct 2022\n* Worked as Senior Medical Coding Analyst at Global Solutions from Sep 2021 to Sep 2021"
     },
     {
-      "source_pages": [
-        1
-      ],
       "heading": "EDUCATION",
       "text": "B.Sc (Nursing) | Dr. NTR University of Health sciences | 2013\nIntermediate | Board of Intermediate Education, AP | 2009\n10th Grade | Board of Secondary Education, AP | 2007"
     }

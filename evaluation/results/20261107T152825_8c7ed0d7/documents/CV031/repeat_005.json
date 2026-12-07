@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261107T152825_8c7ed0d7/documents/CV031/repeat_005/structure_cv/extraction.json",
-  "prediction_sha256": "a95c735edb878d1ab29c34b8091d16dc4b520ba69b99f11fca9474b94cb7b746",
+  "prediction_sha256": "1ba24927ec31706ae42ab36fcc095c43bed2f56a950677bc3d01c92ea018746a",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -1217,26 +1217,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 1,
-    "expected_facts": 0,
-    "predicted_facts": 1,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -1314,27 +1294,22 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "Publications",
             "text": "Event-Driven Architectures in Practice\nReal-Time Collaborative Editing with CRDTs\nReducing Cloud Costs Without Reducing Velocity"
           },
           {
-            "source_pages": [],
             "heading": "Hobbies",
             "text": "Street photography\nContributing to open-source projects"
           },
           {
-            "source_pages": [],
             "heading": "Open Source",
             "text": "crdt-collab (2.1K stars)\ncost-lens (890 stars)\nn26-react-ui contributor"
           },
           {
-            "source_pages": [],
             "heading": "Technical Leadership",
             "text": "Platform Architecture Initiative — Zalando SE — 2023–Present\nLeading cross-team working group (12 engineers) defining platform standards for 250+ microservices\nDesigned service mesh strategy using Istio, reducing inter-service latency by 30%\nAuthored ADRs (Architecture Decision Records) adopted as standard across 6 engineering domains\nEngineering Excellence Program — Zalando SE — 2022\nEstablished inner-source program enabling engineers to contribute to shared platform libraries\nIntroduced weekly architecture guild (40+ members) raising the bar on system design\nReduced new-engineer onboarding time from 3 weeks to 5 days via coding standards docs"
           },
           {
-            "source_pages": [],
             "heading": "Speaking",
             "text": "ReactDay Berlin 2023\nKubeCon EU 2022\nJSConf Berlin 2021"
           }
@@ -1346,32 +1321,26 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "Hobbies\n© Street photography\n5 Contributing to open-source projects"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Speaking\nReactDay Berlin 2023\nKubeCon EU 2022\nJSConf Berlin 2021"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Open Source\n©  crdt-collab (2.1K stars)\n©  cost-lens (890 stars)\n@ n26-react-ui contributor"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Languages: TypeScript, Go, Python, Rust"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "TECHNICAL LEADERSHIP\nPlatform Architecture Initiative\nZALANDO SE 2023-PRESENT\n\n- Leading cross-team working group (12 engineers) defining\nplatform standards for 250+ microservices\n\n- Designed service mesh strategy using Istio, reducing inter-\nservice latency by 30%\n\n- Authored ADRs (Architecture Decision Records) adopted as\nstandard across 6 engineering domains\n\nEngineering Excellence Program\nZALANDO SE 2022\n\n- Established inner-source program enabling engineers to con-\ntribute to shared platform libraries\n\n- Introduced weekly architecture guild (40+ members) raising\nthe bar on system design\n\n- Reduced new-engineer onboarding time from 3 weeks to 5\ndays via coding standards docs"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "PUBLICATIONS\nEvent-Driven Architectures in Practice\nZALANDO ENGINEERING BLOG 2023\n\nDeep dive on migrating checkout to event-driven microservices.\n45K+ reads.\n\nReal-Time Collaborative Editing with CRDTs\nTHE PRAGMATIC ENGINEER 2023\n\nTutorial on operational transforms vs CRDTs for collaborative apps.\n28K+ reads.\n\nReducing Cloud Costs Without Reducing Velocity\nINFOQ 2022\n\nCase study on EUR 180K/year savings through automated resource\nGovernance. 19K+ reads."
           }

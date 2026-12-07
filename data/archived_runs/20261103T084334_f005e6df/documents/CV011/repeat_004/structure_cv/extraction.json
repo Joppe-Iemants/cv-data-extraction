@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "ACHRAF NAJMI",
     "headline": null,
     "emails": [
@@ -37,9 +34,6 @@
   "work_experience": [],
   "projects": [
     {
-      "source_pages": [
-        2
-      ],
       "name": "Piscine d’école 1337 42 network",
       "organization": null,
       "client": null,
@@ -55,9 +49,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "name": "Hydrogéologie",
       "organization": null,
       "client": null,
@@ -73,9 +64,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "name": "Gmail",
       "organization": null,
       "client": null,
@@ -91,9 +79,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "name": "MathPy",
       "organization": null,
       "client": null,
@@ -109,9 +94,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "name": "MathPy",
       "organization": null,
       "client": null,
@@ -127,9 +109,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "name": "MathPy",
       "organization": null,
       "client": null,
@@ -147,9 +126,6 @@
   ],
   "education": [
     {
-      "source_pages": [
-        2
-      ],
       "institution": "Université Hassan II de Casablanca",
       "qualification": "Licence d’Études Fondamentales (LEF) - Filière : Science Matière Physique - Parcours : Électronique",
       "dates": {
@@ -162,31 +138,26 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Électronique",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Électrotechnique",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Numérique",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Télécommunication",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Réseau",
       "proficiency": null,
       "details": []
@@ -194,7 +165,6 @@
   ],
   "languages": [
     {
-      "source_pages": [],
       "name": "Français",
       "proficiency": {
         "text": "B2",
@@ -205,7 +175,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Anglais",
       "proficiency": {
         "text": "A2",
@@ -218,7 +187,6 @@
   ],
   "certifications": [
     {
-      "source_pages": [],
       "name": "Scientific Computing with Python",
       "issuer": "freecodecamp.org",
       "date": "3/2021",
@@ -230,37 +198,30 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "La plus grande partie de ma contribution à mon travail se situe dans le domaine du développement et maintenance informatique."
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "J’utilise régulièrement pour mes projets de développement PyCharm et CLion comme IDE, et j’utilise pour la capture schématique et la simulation Proteus CAD."
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "Actuellement, je développe des applications en temps réel avec Python, et crée une interface graphique avec tkinter, et extrait du script ‘file.py‘ un fichier exécutable par pyinstaller en utilisant auto py to exe."
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "Parmis les dominantes activités que je pratique est de naviguer sur internet à la recherche de nouvelles sur le monde d’informatique et entraîné sur tous les tutoriels qui m’intéresse."
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "§ Jeux Cérébrale"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "dans mon Compte GitHub"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "Î Sport"
     }

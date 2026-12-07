@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      9
-    ],
     "full_name": "JAN KUSTER",
     "headline": null,
     "emails": [
@@ -28,9 +25,6 @@
   "summary": null,
   "work_experience": [
     {
-      "source_pages": [
-        9
-      ],
       "employer": "UB",
       "role": "Software Engineer",
       "client": null,
@@ -46,9 +40,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        9
-      ],
       "employer": "UB",
       "role": "Software Engineer",
       "client": null,
@@ -64,9 +55,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        9
-      ],
       "employer": "We4IT",
       "role": "IT Consultant",
       "client": null,
@@ -80,9 +68,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        9
-      ],
       "employer": "UB",
       "role": "Scientific Employee",
       "client": null,
@@ -96,9 +81,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        9
-      ],
       "employer": "UB",
       "role": "Student Assistant",
       "client": null,
@@ -114,9 +96,6 @@
   ],
   "projects": [
     {
-      "source_pages": [
-        9
-      ],
       "name": "Startup Weekend",
       "organization": null,
       "client": null,
@@ -130,9 +109,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        9
-      ],
       "name": "Master Project - PriMA",
       "organization": null,
       "client": null,
@@ -146,9 +122,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        9
-      ],
       "name": "Global Game Jam @UB",
       "organization": null,
       "client": null,
@@ -164,9 +137,6 @@
   ],
   "education": [
     {
-      "source_pages": [
-        9
-      ],
       "institution": "University of Bremen",
       "qualification": "M.Sc. Digital Media",
       "dates": {
@@ -179,9 +149,6 @@
       ]
     },
     {
-      "source_pages": [
-        9
-      ],
       "institution": "University of Bremen",
       "qualification": "Bachelor Studies",
       "dates": {
@@ -194,7 +161,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Software Engineering",
       "proficiency": null,
       "details": [
@@ -202,7 +168,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Research",
       "proficiency": null,
       "details": [
@@ -210,19 +175,16 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Consulting",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Design",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Javascript",
       "proficiency": null,
       "details": [
@@ -230,55 +192,46 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Blaze",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "MongoDB",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "HTML/CSS",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Meir TA",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Webstorm",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Git",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Sourcetree",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Linux",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Office",
       "proficiency": null,
       "details": []
@@ -288,7 +241,6 @@
   "certifications": [],
   "training": [
     {
-      "source_pages": [],
       "name": "PM Training",
       "provider": "UB",
       "dates": {
@@ -301,12 +253,10 @@
   ],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "In my freetime | read lots Stackoverflow 10/2007 Bachelor Studies of news and help others on N Stackoverflow. Via body- ews weight training | keep my . body and mind in balance. Fitness of participation at Game Dev"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "Events Education 10/2020 Meteor Impact Conference as latest degree from University of Bremen SKILLS AND TECHNOLOGIES Research 10/2018 Software Engineer @UB Projects sf Consulting The biggest part | con- tribute to my work is in the area of Software Engineer- ing. Design | 9/2016 Software Engineer @UB 5/2016 Startup Weekend Software Engineering 7/2015 M.Sc. Graduation 11/2014 IT Consultant @We4IT Javascript (a Blaze (ls Meir TA Currently, | develop re 9/2013 DELFI Conference altine apps with Me- ee Bootstrap teor and Blaze. MongoDB iii Formerly | worked with 11/2012 Master Project - PriMA HTML/CSS TAS Lalex 1/2012 Scientific Employee @UB 6/2011 PM Training | regularly use Me- Webstorm Git Sourcetree Linux Office teor, Git and Web- storm for my dev projects. 6/2010 Student Assistant @UB 5/2009 Semester Abroad ACTVITIES"
     }

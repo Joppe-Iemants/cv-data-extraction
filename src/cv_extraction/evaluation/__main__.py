@@ -3,7 +3,7 @@
 import argparse
 import json
 
-from .runner import ROOT, evaluate_run
+from .mathematical.runner import ROOT, evaluate_run
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)

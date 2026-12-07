@@ -1,13 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
-    ],
     "full_name": "MARCUS T. WILLIAMS",
     "headline": "Senior Data Scientist",
     "emails": [
@@ -23,14 +15,6 @@
   "summary": "Senior Data Scientist with 12 years of progressive federal experience in statistical modeling, machine learning, and cybersecurity analytics. Demonstrated expertise in designing and deploying large-scale data infrastructure supporting national security missions. Proven track record of leading cross-agency analytical initiatives, mentoring junior data scientists, and translating complex analytical findings into actionable intelligence for senior leadership. Skilled in Python, R, Spark, and cloud-based ML platforms with extensive experience processing classified datasets at scale. Holds active Top Secret/SCI clearance with CI polygraph.",
   "work_experience": [
     {
-      "source_pages": [
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
       "employer": "Department of Homeland Security, Cybersecurity and Infrastructure Security Agency (CISA)",
       "role": "Senior Data Scientist (Lead)",
       "client": "Department of Homeland Security",
@@ -58,14 +42,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
       "employer": "National Security Agency (NSA), Cybersecurity Directorate",
       "role": "Data Scientist",
       "client": "National Security Agency",
@@ -92,14 +68,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
       "employer": "U.S. Census Bureau, Center for Statistical Research and Methodology",
       "role": "Mathematical Statistician",
       "client": "U.S. Census Bureau",
@@ -124,14 +92,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
       "employer": "Department of Homeland Security, Office of Intelligence and Analysis (I&A)",
       "role": "Data Analyst (Pathways Recent Graduate)",
       "client": "Department of Homeland Security",
@@ -159,11 +119,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        5,
-        6,
-        7
-      ],
       "institution": "University of Michigan, Ann Arbor, MI",
       "qualification": "Doctor of Philosophy (Ph.D.) in Statistics",
       "dates": {
@@ -180,11 +135,6 @@
       ]
     },
     {
-      "source_pages": [
-        5,
-        6,
-        7
-      ],
       "institution": "Georgia Institute of Technology, Atlanta, GA",
       "qualification": "Master of Science (M.S.) in Computational Science and Engineering",
       "dates": {
@@ -199,11 +149,6 @@
       ]
     },
     {
-      "source_pages": [
-        5,
-        6,
-        7
-      ],
       "institution": "Howard University, Washington, DC",
       "qualification": "Bachelor of Science (B.S.) in Mathematics, Magna Cum Laude",
       "dates": {
@@ -220,7 +165,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Python",
       "proficiency": {
         "text": "NumPy, pandas, scikit-learn, PyTorch, TensorFlow",
@@ -231,7 +175,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "R",
       "proficiency": {
         "text": "tidyverse, Stan, caret",
@@ -242,7 +185,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "SQL",
       "proficiency": {
         "text": null,
@@ -253,7 +195,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Scala",
       "proficiency": {
         "text": null,
@@ -264,7 +205,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Java",
       "proficiency": {
         "text": null,
@@ -275,7 +215,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Bash/Shell scripting",
       "proficiency": {
         "text": null,
@@ -286,7 +225,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "C++",
       "proficiency": {
         "text": null,
@@ -297,7 +235,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Deep Learning",
       "proficiency": {
         "text": "CNNs, RNNs, Transformers, GANs, Autoencoders",
@@ -308,7 +245,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "NLP",
       "proficiency": {
         "text": "BERT, GPT fine-tuning",
@@ -319,7 +255,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Graph Neural Networks",
       "proficiency": {
         "text": null,
@@ -330,7 +265,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Reinforcement Learning",
       "proficiency": {
         "text": null,
@@ -341,7 +275,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Bayesian Methods",
       "proficiency": {
         "text": null,
@@ -352,7 +285,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Ensemble Methods",
       "proficiency": {
         "text": null,
@@ -363,7 +295,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Apache Spark",
       "proficiency": {
         "text": null,
@@ -374,7 +305,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Kafka",
       "proficiency": {
         "text": null,
@@ -385,7 +315,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Hadoop/HDFS",
       "proficiency": {
         "text": null,
@@ -396,7 +325,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Elasticsearch",
       "proficiency": {
         "text": null,
@@ -407,7 +335,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Databricks",
       "proficiency": {
         "text": null,
@@ -418,7 +345,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Dask",
       "proficiency": {
         "text": null,
@@ -429,7 +355,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Ray",
       "proficiency": {
         "text": null,
@@ -440,7 +365,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "AWS GovCloud",
       "proficiency": {
         "text": "SageMaker, EMR, Glue, Redshift",
@@ -451,7 +375,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Kubernetes",
       "proficiency": {
         "text": null,
@@ -462,7 +385,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Docker",
       "proficiency": {
         "text": null,
@@ -473,7 +395,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Terraform",
       "proficiency": {
         "text": null,
@@ -484,7 +405,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "GitLab CI/CD",
       "proficiency": {
         "text": null,
@@ -495,7 +415,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "MLflow",
       "proficiency": {
         "text": null,
@@ -506,7 +425,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Kubeﬂow",
       "proficiency": {
         "text": null,
@@ -517,7 +435,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "PostgreSQL",
       "proficiency": {
         "text": null,
@@ -528,7 +445,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "MongoDB",
       "proficiency": {
         "text": null,
@@ -539,7 +455,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Neo4j",
       "proficiency": {
         "text": null,
@@ -550,7 +465,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Apache Cassandra",
       "proficiency": {
         "text": null,
@@ -561,7 +475,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Amazon Redshift",
       "proficiency": {
         "text": null,
@@ -572,7 +485,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Snowflake",
       "proficiency": {
         "text": null,
@@ -583,7 +495,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Tableau",
       "proficiency": {
         "text": null,
@@ -594,7 +505,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Kibana",
       "proficiency": {
         "text": null,
@@ -605,7 +515,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "D3.js",
       "proficiency": {
         "text": null,
@@ -616,7 +525,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Matplotlib",
       "proficiency": {
         "text": null,
@@ -627,7 +535,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Plotly",
       "proficiency": {
         "text": null,
@@ -638,7 +545,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "ArcGIS Pro",
       "proficiency": {
         "text": null,
@@ -649,7 +555,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Splunk",
       "proficiency": {
         "text": null,
@@ -660,7 +565,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Elastic SIEM",
       "proficiency": {
         "text": null,
@@ -671,7 +575,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "MITRE ATT&CK framework",
       "proficiency": {
         "text": null,
@@ -682,7 +585,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Wireshark",
       "proficiency": {
         "text": null,
@@ -693,7 +595,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "YARA",
       "proficiency": {
         "text": null,
@@ -704,7 +605,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Snort/Suricata",
       "proficiency": {
         "text": null,
@@ -715,7 +615,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "JWICS",
       "proficiency": {
         "text": null,
@@ -726,7 +625,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "SIPRNet",
       "proficiency": {
         "text": null,
@@ -737,7 +635,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "NSANet",
       "proficiency": {
         "text": null,
@@ -748,7 +645,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "IC Cloud (C2S)",
       "proficiency": {
         "text": null,
@@ -759,7 +655,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Xkeyscore",
       "proficiency": {
         "text": "read-only analytical access",
@@ -773,70 +668,60 @@
   "languages": [],
   "certifications": [
     {
-      "source_pages": [],
       "name": "AWS Certified Machine Learning – Specialty",
       "issuer": "Amazon Web Services",
       "date": "2023",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Certified Information Systems Security Professional (CISSP)",
       "issuer": "(ISC)2",
       "date": "2022",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "GIAC Cyber Threat Intelligence (GCTI)",
       "issuer": "SANS Institute",
       "date": "2021",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Databricks Certified Machine Learning Professional",
       "issuer": "Databricks",
       "date": "2022",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Google Cloud Professional Data Engineer",
       "issuer": "Google",
       "date": "2020",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Intelligence Community Officer Training (ICOT)",
       "issuer": "ODNI",
       "date": "2017",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Federal Executive Institute – Leadership for a Democratic Society",
       "issuer": "OPM",
       "date": "2023",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Certified Analytics Professional (CAP)",
       "issuer": "INFORMS",
       "date": "2019",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "SANS SEC504: Hacker Tools, Techniques, and Incident Handling",
       "issuer": "SANS Institute",
       "date": "2018",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "DHS Cybersecurity Workforce Development Program – Advanced Track",
       "issuer": "DHS CDM",
       "date": "2021",
@@ -846,27 +731,22 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": "PUBLICATIONS",
       "text": "PUBLICATIONS\n\n   1. Williams, M.T., Richardson, A.L., & Park, S. (2023).  “Graph Neural Networks for Lateral Movement Detection in Enterprise Networks.” Proceedings of the ACM Conference on Computer and Communications Security (CCS), pp. 1847–1862.\n\n   2. Williams, M.T. & Okonkwo, J.K. (2020). “Deep Learning Approaches to Encrypted Traffic Classification for Cyber Threat Detection.” IEEE Transactions on Information Forensics and Security, 15(4), pp. 2891–2904.\n\n   3. Williams, M.T., Huang, P., & Torres, R. (2017). “Bayesian Hierarchical Models for Small Area Estimation in the American Community Survey.” Journal of the American Statistical Association, 112(518), pp. 564–578.\n\n   4. Williams, M.T. & Rothwell, S.T. (2016). “Scalable Entity Resolution Using Locality-Sensitive Hashing with Applications to Administrative Records.” Survey Methodology, 42(1), pp. 89–\n\n      107.\n\n   5. Williams, M.T., Chen, R.M., & Foster, K. (2015). “Statistical Methods for Detecting Anomalous Patterns in Suspicious Activity Reporting.” Journal of Homeland Security and Emergency Management, 12(3), pp. 445–468.\n\n   6. Williams, M.T. (2012).  “Bayesian Nonparametric Methods for Large-Scale Record Linkage with Applications to National Security Databases.” Doctoral Dissertation, University of Michigan."
     },
     {
-      "source_pages": [],
       "heading": "AWARDS AND RECOGNITION",
       "text": "AWARDS AND RECOGNITION\n\n• DHS Secretary’s Award for Excellence in Cybersecurity | 2023\n   Recognized for leadership in developing the CISA Automated Threat Detection platform, credited with preventing 3 major cyber intrusions against federal civilian networks.\n\n• Presidential Rank Award – Meritorious Service (Nominated) | 2023\n   Nominated by CISA Director for sustained exceptional performance in advancing national cybersecurity analytics capabilities.\n\n• NSA Director’s Distinguished Service Medal | 2020\n   Awarded for exceptional contributions to signals intelligence analytics and development of novel machine learning approaches for cyber operations support.\n\n• DHS Under Secretary’s Special Act Award ($5,000) | 2022\n   For developing the cross-agency insider threat detection framework adopted by DHS, DOD, and DOE.\n\n• Federal Employee of the Year – Data Science Category | 2019\n   Awarded by the Partnership for Public Service in recognition of innovative applications of AI/ML to national security challenges.\n\n• Census Bureau Bronze Medal | 2016\n   For contributions to the development of differential privacy methods for the 2020 Census Disclosure Avoidance System."
     },
     {
-      "source_pages": [],
       "heading": "TECHNICAL PROFICIENCIES",
       "text": "TECHNICAL PROFICIENCIES\n\nProgramming:           Python (NumPy, pandas,  scikit-learn, PyTorch, TensorFlow), R\n                               (tidyverse, Stan, caret), SQL, Scala, Java, Bash/Shell scripting, C++\nML/AI:                 Deep Learning (CNNs, RNNs, Transformers, GANs, Autoencoders),\n                   NLP (BERT, GPT fine-tuning), Graph Neural Networks, Reinforcement Learning, Bayesian Methods, Ensemble Methods\nBig Data:               Apache Spark, Kafka, Hadoop/HDFS, Elasticsearch,  Databricks,\n                           Dask, Ray\nCloud/DevOps:       AWS GovCloud (SageMaker, EMR, Glue, Redshift), Kubernetes,\n                            Docker, Terraform, GitLab CI/CD, MLflow, Kubeﬂow\nDatabases:               PostgreSQL, MongoDB, Neo4j, Apache Cassandra, Amazon Redshift,\n                        Snowflake\nVisualization:             Tableau, Kib, D3.js, Matplotlib, Plotly, ArcGIS Pro\n\nSecurity Tools:            Splunk, Elastic SIEM, MITRE ATT&CK framework, Wireshark,\n                     YARA, Snort/Suricata\nClassiﬁed Systems:      JWICS, SIPRNet, NSANet, IC Cloud (C2S), Xkeyscore (read-only\n                               analytical access)"
     },
     {
-      "source_pages": [],
       "heading": "PROFESSIONAL AFFILIATIONS",
       "text": "PROFESSIONAL AFFILIATIONS\n\n• American Statistical Association (ASA) – Member, Section on National Defense and\n   Homeland Security (2012–Present); Program Committee, JSM Government Statistics Section\n   (2019–2021)\n\n• Institute for Operations Research and Management Sciences (INFORMS) – Member,\n   Analytics Society (2014–Present)\n\n• Association for Computing Machinery (ACM) – Member, Special Interest Group on\n    Security, Audit and Control (SIGSAC) (2017–Present)\n\n• Intelligence and National Security Alliance (INSA) – Member, Cyber Council (2021–\n   Present)\n\n• National Society of Black Engineers (NSBE) – Member; Mentor, NSBE Jr. Data Science\n   Pipeline Program (2015–Present)\n\n• Federal Data Science Community of Practice – Co-Chair (2022–Present); Founding mem-\n   ber (2019)"
     },
     {
-      "source_pages": [],
       "heading": "REFERENCES",
       "text": "REFERENCES\n\nAvailable upon request. Federal supervisor references can be veriﬁed through the DHS Oﬃce of\nHuman Capital, (202) 555-0100."
     }

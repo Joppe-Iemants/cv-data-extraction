@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261031T195225_76b44b09/documents/CV009/repeat_001/structure_cv/extraction.json",
-  "prediction_sha256": "f888ec4df3bd2c5d20081516e9d91618ddce2df968033b7b8e6d5345920f035a",
+  "prediction_sha256": "9c0470c989913d5f7d589296ad6ff9bcc4e183d2bbcb4cad8b176a0fe55a481c",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -341,19 +341,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 0,
-    "expected_facts": 0,
-    "predicted_facts": 0,
-    "precision": null,
-    "recall": null,
-    "f1": null,
-    "differences": []
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -365,12 +352,10 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "EXPERIENCE AND EDUCATION",
             "text": "10/2020 Meteor Impact Conference\n5/2016 Startup Weekend\n9/2013 DELFI Conference"
           },
           {
-            "source_pages": [],
             "heading": "ACTVITIES",
             "text": "7 years of participation at Global Game Jam\nIn my freetime I read lots of news and help others on Stackoverflow. Via bodyweight training I keep my body and mind in balance.\nStackoverflow\nNews\nFitness\nGame Dev"
           }
@@ -398,17 +383,14 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "EXPERIENCE AND EDUCATION",
             "text": "2021\n10/2020 Meteor Impact Conference\n10/2018 Software Engineer @UB\n9/2016 Software Engineer @UB\n5/2016 Startup Weekend\n7/2015 M.Sc. Graduation\n11/2014 IT Consultant @We4IT\n9/2013 DELFI Conference\n11/2012 Master Project - PrlMA\n1/2012 Scientific Employee @UB\n6/2011 PM Training\n6/2010 Student Assistant @UB\n5/2009 Semester Abroad\n10/2007 Bachelor Studies"
           },
           {
-            "source_pages": [],
             "heading": "SKILLS AND TECHNOLOGIES",
             "text": "The biggest part I contribute to my work is in the area of Software Engineering.\nCurrently, I develop real-time apps with Meteor and Blaze. Formerly I worked with Java and XPages.\nI regularly use Meteor, Git-Webstorm for my dev projects."
           },
           {
-            "source_pages": [],
             "heading": "ACTIVITIES",
             "text": "7 years of participation at Global Game Jam\nIn my freetime I read lots of news and help others on Stackoverflow. Via bodyweight training I keep my body and mind in balance.\nStackoverflow\nNews\nFitness\nGame Dev"
           }

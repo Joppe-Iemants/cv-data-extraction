@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261029T215235_8e602a1a/documents/CV011/repeat_004/structure_cv/extraction.json",
-  "prediction_sha256": "b1846d80633e793e331793733d86403b48f15097766d54a7fc259c23db6969c3",
+  "prediction_sha256": "494d7843e66ccd5d96ec208ffa8887d6bacf6741e71403b9cf42a59eaa7649e7",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -443,56 +443,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 6,
-    "expected_facts": 0,
-    "predicted_facts": 6,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:3].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -553,7 +503,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "ACTIVITES",
             "text": "Tutoriels\nActualités Tech\nJeux Cérébrale\nSport\n8 repos publique dans mon Compte GitHub"
           }
@@ -686,7 +635,6 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "Je suis diplômé en Physique, Électronique avec une expérience de travail dans des projets de recherche. comme dernier diplôme de Physique.\n\nJe suis toujours à la recherche de nouveaux projets interdisciplinaires passionnants liés à la physique.\n\nEDUCATION ET PROJET ET EXPERIENCE\n\nÉlectronique •  Électrotechnique • < Numérique\nl Télécommunication • X Réseau\n\n2022                         Université Hassan II de\n\nCasablanca : Faculté des\n\nSciences Ben M’sik.\n\nCOMPETENCES\n\nLa plus grande partie de\n\nma contribution à mon\n\ntravail se situe dans le\n\ndomaine du développement\n\net maintenance informatique.\n\nLANGUES\n\nþ  Français (B2)\n\nþ  Anglais (A2)\n\nSOFTWARE PROGRAMS\n\nPyCharm  MD     CLion   Terminal  Proteus  £\n\n¥ github.com/NajmiAchraf\n\nB   ð     B   \n\nû     Ï\n\nOS\n\nJ’utilise régulièrement pour mes projets de\n\ndéveloppement PyCharm et CLion comme\n\nIDE, et j’utilise pour la capture schématique et\n\nla simulation Proteus CAD.\n\n DEVELOPPEMENT INFORMATIQUE\n\n4/2020 Mis le projet MathPy dans GitHub\n\n¥ github.com/NajmiAchraf/MathPy\n\n*  Python 3  ]  C\n\nLangage  Front End Back End\n\nProjet MathPy est constamment mis à jour\n\nÎ Syntaxe                       * & ] & LATEX\n\nd Bibliothèques                       â  intégré\n\nÑ Data Science                           B  pyinstaller\n\n12/2019 Début du Projet MathPy\n\n• Calculatrice Scientifique Moderne\n\n9/2019 Débuter à apprendre Python\n\nL  pandas\n\nACTIVITES\n\nParmis les dominantes        Tutoriels\n\nactivités que je pratique\n\nest de naviguer sur         8\n\ninternet à la recherche      Z Actualités Tech      repos\n\npublique       de nouvelles sur le\n\nmonde d’informatique\n\net entraîné sur tous les\n\ntutoriels qui\n\nm’intéresse.         2019\n\n§ Jeux Cérébrale              \n\nÎ Sport\n\nCompte GitHub\n\n¥ /no_think"
           }

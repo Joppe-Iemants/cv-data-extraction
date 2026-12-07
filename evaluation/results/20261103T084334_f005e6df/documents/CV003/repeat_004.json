@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261103T084334_f005e6df/documents/CV003/repeat_004/structure_cv/extraction.json",
-  "prediction_sha256": "40a03ddc25e329d572deee080386090ebd5dd83eb072e64f9687f498626b2300",
+  "prediction_sha256": "298a17bbcc5a6be1616f0a1aff365399b93c9773253c3c5d299fd8e44c96f448",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -443,140 +443,6 @@
       "reason": "Ambiguous or non-exact identity alignment; review this pair."
     }
   ],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 20,
-    "expected_facts": 0,
-    "predicted_facts": 20,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[0->5].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[1->6].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[prediction:0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[prediction:2].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[prediction:3].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[prediction:4].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[0->0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[1->1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[2->2].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[3->3].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[4->4].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[5->6].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "projects[prediction:5].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "education[1->2].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "education[2->3].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "education[3->4].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "education[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -672,12 +538,10 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "PUBLICATIONS",
             "text": "Belli, A., Küster, J., Matayeva, L., Hohmann, F., Sinner, P., Krüger, G., Wolf, K., &\nHepp, A. (2025). OpenQDA (1.0.0). Zenodo.\nhttps://doi.org/10.5281/zenodo.14772936\nKüster, J. (2024, March 6). Software Applications for Individuals with Low Lit-\neracy - Key Insights and Takeaways in Research Software Engineering from an\nInterdisciplinary Project. 4th conference for Research Software Engineering in\nGermany (deRSE24), Julius-Maximilians-Universität Würzburg. Zenodo.\nhttps://doi.org/10.5281/zenodo.10810074\nKüster, J., Meyer, I. A. M., Windler, M., Karsten D. Wolf, & Koppel, I. (2023).\nleaonline/leaonline-app: 1.1.0 (v1.1.0). Zenodo.\nhttps://doi.org/10.5281/zenodo.10816689"
           },
           {
-            "source_pages": [],
             "heading": "RELEVANT REPOSITORIES",
             "text": "OpenQDA - https://github.com/openqda\nlea.Online - https://github.com/leaonline\nNode OAuth - https://github.com/node-oauth"
           }
@@ -852,77 +716,62 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": null,
             "text": "I am a Digital Media graduate with 10+ years of experience as research software engineer. My main focus is on production-grade web applications, involving real world users for long-term evaluations in the ﬁeld. For this I leverage primarily web standards, as well as available modern web-technologies."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "PUBLICATIONS\n\nBelli, A., Küster, J., Matayeva, L., Hohmann, F., Sinner, P., Krüger, G., Wolf, K., & Hepp, A. (2025). OpenQDA (1.0.0). Zenodo.\nhttps://doi.org/10.5281/zenodo.14772936\n\nKüster, J. (2024, March 6). Software Applications for Individuals with Low Lit-\neracy - Key Insights and Takeaways in Research Software Engineering from an\nInterdisciplinary Project. 4th conference for Research Software Engineering in\nGermany (deRSE24), Julius-Maximilians-Universität Würzburg. Zenodo.\nhttps://doi.org/10.5281/zenodo.10810074\n\nKüster, J., Meyer,  I. A. M., Windler, M., Karsten D. Wolf, & Koppel,  I. (2023).\nleaonline/leaonline-app: 1.1.0 (v1.1.0). Zenodo.\nhttps://doi.org/10.5281/zenodo.10816689"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "RELEVANT REPOSITORIES\n\nOpenQDA - https://github.com/openqda\n\nlea.Online - https://github.com/leaonline\n\nNode OAuth - https://github.com/node-oauth"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "RESEARCH PROJECTS\n\nOpenQDA - A Free Sustainable Qualitative Research Software\n\nZeMKI, University of Bremen | 2023 - Today\n\nGoal: Develop a free and alternative to commercial QDA software\n\nKey responsibilities: System architecture, software design, (web-) client\narchitecture and dependencies management.\n\nMajor activity: Frontend implementation of rich interactive UI for qualitative\ndata analysis using Vue3, Vite and TailwindCss.\n\nSecondary activities: Managing Github repositories, documentation, CI, code\nquality assurance.\n\nAvailable via https://openqda.org"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "IMPACT\n\nUniversity of Bremen | 2023 - 2025\n\nGoal: Implement AI-based services as key tools in formative and summative\nassessment activities at the University of Bremen\n\nKey responsibilities: System architecture, software design, infrastructure, legal\nimplications, GDPR, ethical considerations, requirements engineering\n\nMajor activities: Requirements engineering and consulting\n\nSecondary activities: AI tool development using Python and respective\nlibraries"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "lea.online\n\nUniversity of Bremen | 2019 - 2023\n\nGoals: Develop a multi-application system to allow diagnostics and learning of\nadults with low literacy\n\nKey responsibilities: System architecture, software design, infrastructure, legal\nimplications, GDPR, ethical considerations, outsourcing development,\nrequirements engineering\n\nMajor activities: web-app development, mobile app development (react native\n+ expo)\n\nSecondary activities: GitHub repository management and maintenance\n\nPublications:\n\nMeyer, I. A. M., Wolf, K. D., Windler, M., & Küster, J. (2024). Digitale\nberufsfeldbezogene Förderung von Literalität und Numeralität in der\narbeitsorientierten Grundbildung mit der lea.App. In K.-H. Gerholz, S. Annen, R.\nBraches-Chyrek, J. Hufnagl, & A. Wagner (Eds.), bwp@ Spezial HT2023\nFachkräftesicherung – Zukunftsweisende Qualiﬁerziung, gesellschaftliche\nTeilhabe und Integration durch beruﬂiche Bildung.\n\nhttps://www.bwpat.de/ausgabe/spezial-ht2023/meyer-etal"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "CARO - Care Reﬂexion Online\n\nUniversity of Bremen | 2016 - 2019\n\nGoals: Develop and evaluate a interactionistic classroom management\nsystem for German nursing education using MeteorJS.\n\nKey responsibilities: System architecture, software Design, (web-) client\narchitecture and dependencies management.\n\nMajor activity: Fullstack implementation of entire software\n\nSecondary activities: Managing Github repositories, documentation, CI, code\nquality assurance.\n\nPublications:\n\nDarmann-Finck, I., Wolf, K. D., Schepers, C., & Küster, J. (2021). Digital\nunterstütztes Lernen in der Pﬂegeausbildung: Die Care Reﬂection Online\n(CARO) – Lernumgebung. MedienPädagogik: Zeitschrift Für Theorie Und\nPraxis Der Medienbildung, 317–345.\n\nhttps://doi.org/10.21240/mpaed/jb16/2021.04.30.X\n\nSchepers, C., & Küster, J. (2020). Sind Pﬂegeschulen bereit für den Einsatz\ndigitaler Lehr-Lernformate? Berufsbildung, 181.\n\nhttps://www.zeitschrift-berufsbildung.de/archiv/74-care-work-4-0\n\nProject blog: https://blogs.uni-bremen.de/caroprojekt/ (German)"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "DomPL-IK\n\nUniversity of Bremen, part time | 2012 - 2014\n\nInvented a ﬂexible assessment framework, targeting industrial trainees\n\nSupervised software development lifecycle, Recruited team members\n\nPublications:\n\nSeifried,J., Rausch,A., Kögler,K., Brandt,S., Eigenmann,R., Schley,T., Siegfried,C.,\nEgloffstein, M., Küster,J., Wuttke,E., Sembill,D., Martens,T., Wolf,K.D. (2016).\nProblemlösekompetenz angehender Industriekauﬂeute – Konzeption des\nMessinstruments und ausgewählte empirische Befunde (DomPL-IK). In K.\nBeck/M. Landenberger/F. Oser (Hrsg.): Technologiebasierte\nKompetenzmessung in der beruﬂichen Bildung – Ergebnisse aus der\nBMBF-Förderinitiative ASCOT. Bielefeld:WBV, 119-138"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Project Management Simulation Training\n\nGetoq Consulting | 2011 / 11\n\nPerformed a two-day project simulation from management perspective\n\nTopics included customer contracts, change management, controlling,\noperational tasks"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Student Assistant / Programmer\n\nUniversity of Bremen | 2010 - 2011\n\nRealized an online diagnosis platform for workforce literacy development\n(Flex)\n\nModeled software design, implemented various prototypes, conducted\nusability tests\n\nPublications:\n\nKoppel, I., Küster, J., & Wolf, K. D. (2013). Usability testing with female\nfunctional illiterates,Usability-testing mit funktionalen analphabetinnen.\nLecture Notes in Informatics (LNI), DEFLI Proceedings - Series of the\nGesellschaft Für Informatik (GI), P-218, 293–296."
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "EDUCATION\n\nGraduated as M.Sc. Digital Media\n\nUniversity of Bremen | 2015 / 07\n\nMaster Thesis: Semi Automated Scoring in Technology Based Assessment\n\nDeveloped and evaluated an algorithm for semi automated scoring of\nspreadsheet data"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Master Project - PrIMA\n\nUniversity of Bremen | 2012 - 2013\n\nCo-Invented a touch table application for medical support, co-developed\nsoftware (Java)\n\nFormed a scrum team, mainted project dev server (Debian), surveyed target\naudience"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Master Studies Digital Media\n\nUniversity of Bremen | 2012 - 2015\n\nInter-cultural classes in English, covering special topics in computer science\nand design\n\nProfessionalized in research methods, software development and\ne-assessment"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Semester Abroad\n\nUniversity of Melbourne | 2009 - 2010\n\nMastered six months of study and trans-cultural experience in Melbourne,\nAustralia\n\nFinished machine programming, information visualization, professional essay\nwriting"
           },
           {
-            "source_pages": [],
             "heading": null,
             "text": "Bachelor Studies Digital Media\n\nUniversity of Bremen | 2007 - 2011\n\nFoundations of Digial Media, Computer Science and Software Engineering\n\nhttps://jankuester.com · github.com/jankapunkt"
           }

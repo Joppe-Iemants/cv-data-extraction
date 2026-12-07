@@ -216,6 +216,25 @@ def plot_average_accuracy():
     plt.show()
 
 
+def _cv_accuracy_scores(run_id):
+    reports = ROOT / "evaluation" / "results" / run_id / "documents"
+    counts_by_cv = defaultdict(Counter)
+    for path in sorted(reports.glob("*/repeat_*.json")):
+        report = _read_json(path)
+        if report["status"] == "evaluated":
+            overall = report["overall"]
+            counts_by_cv[path.parent.name].update(
+                {key: overall[key] for key in ("correct", "expected_facts", "predicted_facts")}
+            )
+
+    scores = {}
+    for cv_id, counts in counts_by_cv.items():
+        total_facts = counts["expected_facts"] + counts["predicted_facts"]
+        if total_facts:
+            scores[cv_id] = 200 * counts["correct"] / total_facts
+    return scores
+
+
 def plot_cv_accuracy():
     """Show one pooled structured-fact F1 score per CV and configuration."""
     manifest = _read_json(ROOT / "data" / "manifest.json")
@@ -227,21 +246,7 @@ def plot_cv_accuracy():
     labels = []
     for row, (run_id, run) in enumerate(runs):
         label = LABELS.get(run_id, run["title"])
-        reports = ROOT / "evaluation" / "results" / run_id / "documents"
-        counts_by_cv = defaultdict(Counter)
-        for path in sorted(reports.glob("*/repeat_*.json")):
-            report = _read_json(path)
-            if report["status"] == "evaluated":
-                overall = report["overall"]
-                counts_by_cv[path.parent.name].update(
-                    {key: overall[key] for key in ("correct", "expected_facts", "predicted_facts")}
-                )
-
-        scores = {}
-        for cv_id, counts in counts_by_cv.items():
-            total_facts = counts["expected_facts"] + counts["predicted_facts"]
-            if total_facts:
-                scores[cv_id] = 200 * counts["correct"] / total_facts
+        scores = _cv_accuracy_scores(run_id)
         labels.append(f"{label} ({len(scores)} CVs)")
         if not scores:
             ax.annotate("No scored CVs", (2, row), va="center")
@@ -259,6 +264,32 @@ def plot_cv_accuracy():
     ax.set_xticks(range(0, 101, 20))
     ax.grid(axis="x", alpha=0.25)
     _add_cv_category_legend(ax, legend_handles)
+    plt.show()
+
+
+def plot_cv_accuracy_heatmap():
+    """Compare pooled structured-fact F1 across CVs and configurations."""
+    runs = list(_archived_runs())
+    cv_ids = sorted({cv_id for _, run in runs for cv_id in run["document_attempts"]})
+    scores_by_run = [_cv_accuracy_scores(run_id) for run_id, _ in runs]
+    values = [[scores.get(cv_id, float("nan")) for cv_id in cv_ids]
+              for scores in scores_by_run]
+    fig, ax = plt.subplots(figsize=(max(11, len(cv_ids) * 0.39 + 3), 5.5),
+                           layout="constrained")
+    colors = plt.get_cmap("viridis").with_extremes(bad="#d9dde2")
+    image = ax.imshow(values, cmap=colors, vmin=0, vmax=100, aspect="auto",
+                      interpolation="nearest")
+    for row, scores in enumerate(scores_by_run):
+        for column, cv_id in enumerate(cv_ids):
+            score = scores.get(cv_id)
+            if score is not None:
+                ax.text(column, row, f"{score:.0f}", ha="center", va="center",
+                        fontsize=8, color="white" if score < 55 else "black")
+
+    ax.set_xticks(range(len(cv_ids)), cv_ids, rotation=90)
+    ax.set_yticks(range(len(runs)), [LABELS.get(run_id, run["title"]) for run_id, run in runs])
+    ax.set(title="Extraction accuracy by CV and configuration", xlabel="CV")
+    fig.colorbar(image, ax=ax, label="Structured-fact F1 (%)")
     plt.show()
 
 

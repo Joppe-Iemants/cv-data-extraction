@@ -1,8 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1
-    ],
     "full_name": "JAN KUSTER",
     "headline": "JavaScript fullstack engineer, M.Sc. Digital Media, focuses on education and healthcare",
     "emails": [
@@ -29,9 +26,6 @@
   "summary": null,
   "work_experience": [
     {
-      "source_pages": [
-        1
-      ],
       "employer": "University of Bremen",
       "role": "Fullstack Javascript Engineer",
       "client": null,
@@ -48,9 +42,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Scientific Employee / Software Development",
       "role": "Invented a flexible assessment framework, targeting industrial trainees",
       "client": null,
@@ -67,9 +58,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Project Management Simulation Training",
       "role": "Performed a two-day project simulation from management perspective",
       "client": null,
@@ -85,9 +73,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Student Assistant / Programmer",
       "role": "Realized an online diagnosis platform for workforce literacy development (Flex)",
       "client": null,
@@ -106,9 +91,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        1
-      ],
       "institution": "University of Bremen",
       "qualification": "Graduated as M.Sc. Digital Media",
       "dates": {
@@ -122,9 +104,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "Master Project - PriMA",
       "qualification": "Co-Invented a touch table application for medical support, co-developed software (Java)",
       "dates": {
@@ -137,9 +116,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "Master Studies Digital Media",
       "qualification": "Inter-cultural classes in English, covering special topics in computer science and design",
       "dates": {
@@ -152,9 +128,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "Semester Abroad",
       "qualification": "Mastered six months of study and trans-cultural experience in Melbourne, Australia",
       "dates": {
@@ -169,7 +142,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Software Development",
       "proficiency": {
         "text": "KKKKKKKKKK",
@@ -184,7 +156,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "JavaScript",
       "proficiency": {
         "text": "</> JavaScript",
@@ -195,7 +166,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Meteor",
       "proficiency": {
         "text": "</> Meteor",
@@ -206,7 +176,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Blaze",
       "proficiency": {
         "text": "@ Blaze",
@@ -217,7 +186,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "MongoDB",
       "proficiency": {
         "text": "S MongoDB",
@@ -228,7 +196,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Git",
       "proficiency": {
         "text": "P Git",
@@ -239,7 +206,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Webstorm",
       "proficiency": {
         "text": "</> Webstorm",
@@ -250,7 +216,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "SourceTree",
       "proficiency": {
         "text": "P SourceTree",
@@ -261,7 +226,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Terminal",
       "proficiency": {
         "text": "> Terminal",
@@ -272,7 +236,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Inkscape",
       "proficiency": {
         "text": "@ Inkscape",
@@ -283,7 +246,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Blender",
       "proficiency": {
         "text": "@ Blender",
@@ -294,7 +256,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Operating Systems",
       "proficiency": {
         "text": "OQ @ i",
@@ -310,17 +271,14 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "FIELDS\n\n</> Software Development\n\nKKKKKKKKKK\n\nConsulting\nKKkKkKKkKKKkKKkKKik\n\nPB Project Management\n\nwk kee KKK"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "TECHNOLOGIES\n\n</> JavaScript\n\n</> Meteor\n\n@ Blaze\n\nS MongoDB\n\nP Git\n\nTOOLS\n\n</> Webstorm P SourceTree\n\n> Terminal 4@ Inkscape @ Blender"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "ACTIVITIES\n\n@® QO\n\nOPERATING SYSTEMS\n\nOQ @ i"
     }

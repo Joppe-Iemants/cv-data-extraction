@@ -15,7 +15,7 @@
   "extraction_status": "error",
   "prediction_source": "repair",
   "prediction_path": "data/archived_runs/20261101T205301_7aaa95ea/documents/CV008/repeat_002/repair/extraction.json",
-  "prediction_sha256": "6472e8170b6b6960090cd36e0e7600ef570f98df45cfe3bcbe766a83463af2e4",
+  "prediction_sha256": "5082460fd256409b59f34d5b3cce8db1ba93ecd3b290dba90319765a4c0f8ae9",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -592,116 +592,6 @@
   ],
   "matching_review_required": false,
   "matching_warnings": [],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 16,
-    "expected_facts": 0,
-    "predicted_facts": 16,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "work_experience[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[2->2].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "work_experience[3->3].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[4->4].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "work_experience[5->5].source_pages",
-        "result": "unexpected",
-        "page": 3,
-        "count": 1
-      },
-      {
-        "path": "education[0->0].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "education[1->1].source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      },
-      {
-        "path": "certifications[0->0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "certifications[prediction:1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "certifications[prediction:2].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[0].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[1].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[2].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[3].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[4].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      },
-      {
-        "path": "additional_sections[5].source_pages",
-        "result": "unexpected",
-        "page": 2,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -933,44 +823,26 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [
-              2
-            ],
             "heading": "CERTIFICATIONS",
             "text": "LPIC 1 - Linux administrator\nIBM InfoSphere Advanced DataStage Essentials\nJump Start Program\nOnline Classes"
           },
           {
-            "source_pages": [
-              2
-            ],
             "heading": "CERTIFICATIONS",
             "text": "NOVELL eDirectory\nShibboleth as identity Provider combined with ldap\nSLES11\nGit for configuration and documentation versioning"
           },
           {
-            "source_pages": [
-              2
-            ],
             "heading": "CERTIFICATIONS",
             "text": "Drastically accelerated ( 20x faster) the update process and improved its reliability by introduction of centralized configuration management\nExtended the python-ldap library with interfaces for simplified access and modification of LDAP-Objects and searches\nIntroduction of a complete and reliable centralized logging solution including log filtering and alerting for both windows and Linux systems"
           },
           {
-            "source_pages": [
-              2
-            ],
             "heading": "CERTIFICATIONS",
             "text": "Implementing code coverage and dynamic code checker for c++ legacy source code based on gcov\nIntroduction of Python + Environment in project"
           },
           {
-            "source_pages": [
-              2
-            ],
             "heading": "CERTIFICATIONS",
             "text": "Implementation of automated reports on code quality and performance\nCustomized wiki and documentation application for developers with Jenkins and Git integration\nDjango web application to test the product performance using selenium tests in background with customizable tests / test environments ad a graphical evaluation using the jqPlot library (also Jaiascript / jQuery)\nImprovement of the overall code quality by raising test coverage (+ 30%) and identification + elimination of potential code flaws"
           },
           {
-            "source_pages": [
-              2
-            ],
             "heading": "CERTIFICATIONS",
             "text": "Definition of uniform standards\nIntroduction of the standard Linux stack as global toolset for data analysis in project"
           }

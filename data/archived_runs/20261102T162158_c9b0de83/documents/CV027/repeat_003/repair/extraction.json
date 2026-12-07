@@ -1,6 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [],
     "full_name": "Raghav Chowdary",
     "headline": "Process leader | DPA, Case Handling, BRMS & ML",
     "emails": [
@@ -23,9 +22,6 @@
   "summary": "Pega Lead Business Architect bringing 15+ yrs rolling out large-scale solutions for US public-sector, healthcare and BFSI clients from Indian delivery centres. Adept at converting policy plus market goals toward robust Pegasystems workflows, record handling, and rules engines to raise intake pace, adherence, and productivity. Deep hands-on knowledge of Pegasystems design tooling, Direct Capture practices, envisioning, process automation, decision engines, plus responsible machine intelligence with human review gates. Seasoned at executive partner management, coaching analyst groups, change control, plus bid-phase solutioning.",
   "work_experience": [
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Cognizant Technology Solutions India Pvt. Ltd., Hyderabad",
       "role": "Senior Manager (Pega Lead Business Architect)",
       "client": "US state health-agency",
@@ -66,9 +62,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Infosys Limited, Bangalore",
       "role": "Lead Consultant (Pega BA / Scrum Lead)",
       "client": null,
@@ -88,9 +81,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Kakatiya Infosolutions Pvt. Ltd., Secunderabad",
       "role": "Associate Product Analyst",
       "client": null,
@@ -111,9 +101,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [
-        1
-      ],
       "institution": "VNR VJIT, affiliated to JNTU Hyderabad",
       "qualification": "B.Tech (Mechanical)",
       "dates": {
@@ -128,7 +115,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Platform and Design",
       "proficiency": null,
       "details": [
@@ -139,7 +125,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Decisions and ML",
       "proficiency": null,
       "details": [
@@ -150,7 +135,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Tools and systems",
       "proficiency": null,
       "details": [
@@ -161,7 +145,6 @@
       ]
     },
     {
-      "source_pages": [],
       "name": "Management",
       "proficiency": null,
       "details": [
@@ -174,33 +157,21 @@
   ],
   "languages": [
     {
-      "source_pages": [
-        2
-      ],
       "name": "English",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "name": "Telugu",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "name": "Hindi",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "name": "Kannada",
       "proficiency": null,
       "details": []
@@ -208,27 +179,18 @@
   ],
   "certifications": [
     {
-      "source_pages": [
-        1
-      ],
       "name": "Certified Pega Business Architect",
       "issuer": null,
       "date": null,
       "details": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "TOGAF 9 Certified",
       "issuer": null,
       "date": null,
       "details": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "name": "SAFe Scrum Master",
       "issuer": null,
       "date": null,
@@ -238,16 +200,10 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [
-        1
-      ],
       "heading": "AWARDS & RECOGNITION",
       "text": "Rising Star Recognition – Infosys\nKey Contributor – Cognizant"
     },
     {
-      "source_pages": [
-        2
-      ],
       "heading": "LANGUAGES",
       "text": "English | Telugu | Hindi | Kannada"
     }

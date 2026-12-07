@@ -15,7 +15,7 @@
   "extraction_status": "completed",
   "prediction_source": "original",
   "prediction_path": "data/archived_runs/20261029T215235_8e602a1a/documents/CV029/repeat_004/structure_cv/extraction.json",
-  "prediction_sha256": "a3b242c7ce3080012fd635c2ddb56d67142a410f3e37527c1427fd1453ad2ba1",
+  "prediction_sha256": "1f4f2ae2b6efff9557e69a48d734628fe82b9841818b14f0e47c69f32e27e5e9",
   "json_valid": true,
   "schema_valid": true,
   "categories": {
@@ -580,26 +580,6 @@
   ],
   "matching_review_required": false,
   "matching_warnings": [],
-  "provenance": {
-    "policy": "empty",
-    "correct": 0,
-    "missing": 0,
-    "incorrect": 0,
-    "unexpected": 1,
-    "expected_facts": 0,
-    "predicted_facts": 1,
-    "precision": 0.0,
-    "recall": null,
-    "f1": 0.0,
-    "differences": [
-      {
-        "path": "personal_information.source_pages",
-        "result": "unexpected",
-        "page": 1,
-        "count": 1
-      }
-    ]
-  },
   "content_review": {
     "status": "pending",
     "reference": [
@@ -655,17 +635,14 @@
         "path": "additional_sections",
         "content": [
           {
-            "source_pages": [],
             "heading": "KEY ACHIEVEMENTS",
             "text": "Built an end-to-end security program at CyberCX, cutting risk exposure ~29% and deploying a UEBA platform.\nReduced exposure at Transurban by rolling out an IR playbook and training, protecting IP and privacy at multi-billion scale.\nCut audit scope at Transurban, improving risk ratings and contributing to share price gains.\nSecured provider terms and deployed caching proxies, yielding as much as 37% lower bandwidth spend."
           },
           {
-            "source_pages": [],
             "heading": "AREAS OF EXPERTISE",
             "text": "Strong background in varied technical aspects of Cybersecurity, including Firewalls, IDS/IPS, Routing, OS, and dedicated cyber tools.\nExpertise in security review and vulnerability scan, secure design, and system design.\nProven track record of stakeholder influence and progressing Cybersecurity initiatives.\nOutstanding presentation skills.\nConversant in Spanish."
           },
           {
-            "source_pages": [],
             "heading": "CAREER SUMMARY",
             "text": "CyberCX Senior Security Engineer 2019 – 2023\nSense of Security Security Team Lead 2016 – 2019\nBrennan IT Pty Ltd Security Advisor 2014 – 2016\nTransurban Systems Security Analyst 2011– 2013"
           }

@@ -1,6 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [],
     "full_name": "DHRUV CHAUHAN",
     "headline": "Treasury Analyst",
     "emails": [
@@ -16,7 +15,6 @@
   "summary": null,
   "work_experience": [
     {
-      "source_pages": [],
       "employer": "Nirma Limited",
       "role": "Senior Treasury Analyst",
       "client": null,
@@ -34,7 +32,6 @@
       "skills": []
     },
     {
-      "source_pages": [],
       "employer": "Nirma Limited",
       "role": "Treasury Analyst",
       "client": null,
@@ -51,7 +48,6 @@
       "skills": []
     },
     {
-      "source_pages": [],
       "employer": "Arvind Limited",
       "role": "Treasury Executive",
       "client": null,
@@ -72,7 +68,6 @@
   "projects": [],
   "education": [
     {
-      "source_pages": [],
       "institution": "C. U. J. University",
       "qualification": "Bachelor of Commerce in Accounting and Finance",
       "dates": {
@@ -90,67 +85,56 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Cash Flow Forecasting",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Forex Hedging With Forwards",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Bank Limit Management",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Working Capital Financing",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "SAP/S4HANA Treasury",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Kyriba Cash Management",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Microsoft Excel Power Query",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Bloomberg Terminal",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "FEMA Regulations",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "RBI Reforms Reporting",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "RBI AS 109 Hedge Accounting",
       "proficiency": null,
       "details": []
@@ -158,25 +142,21 @@
   ],
   "languages": [
     {
-      "source_pages": [],
       "name": "Hindi (Native)",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "English (Fluent)",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Marathi",
       "proficiency": null,
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Conversational",
       "proficiency": null,
       "details": []
@@ -184,21 +164,18 @@
   ],
   "certifications": [
     {
-      "source_pages": [],
       "name": "NIISM Series I: Currency Derivatives",
       "issuer": "National Institute of Securities Markets",
       "date": "2014",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Certified Treasury Professional (CTP)",
       "issuer": "Associations for Financial Professionals",
       "date": "2020",
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Certificate in Foreign Exchange Banking and Finance",
       "issuer": "Indian Institute of Banking and Finance",
       "date": "2015",
@@ -208,12 +185,10 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": "SPEAKING ENGAGEMENTS",
       "text": "Holding INR exposure for mid-size importers, IC AI, Ahmedabad\nHedging seminar, March 2022\nRolling 13-week cash forecasts, Gujarat Chamber of Commerce\nWorkshop, October 2023"
     },
     {
-      "source_pages": [],
       "heading": "EDUCATION",
       "text": "Postgraduate Diploma in Banking and Finance\nFirst Class with Distinction\nBachelor of Commerce in Accounting and Finance\nKailapur Commercial Co-operative Bank\nGoogle Sheets\nSet up a weekly bank-balance dashboard for the two promoters in"
     }

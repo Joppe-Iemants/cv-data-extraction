@@ -1,9 +1,5 @@
 {
   "personal_information": {
-    "source_pages": [
-      1,
-      2
-    ],
     "full_name": "John Doe",
     "headline": null,
     "emails": [],
@@ -30,9 +26,6 @@
   "summary": null,
   "work_experience": [
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Nexus Al",
       "role": "Co-Founder & CTO",
       "client": null,
@@ -51,9 +44,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "NVIDIA Research",
       "role": "Research Intern",
       "client": null,
@@ -70,9 +60,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Google DeepMind",
       "role": "Research Intern",
       "client": null,
@@ -92,9 +79,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Apple ML Research",
       "role": "Research Intern",
       "client": null,
@@ -111,9 +95,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        1
-      ],
       "employer": "Microsoft Research",
       "role": "Research Intern",
       "client": null,
@@ -130,9 +111,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "Nexus Al",
       "role": "Co-Founder & CTO",
       "client": null,
@@ -146,9 +124,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "Nexus Al",
       "role": "Co-Founder & CTO",
       "client": null,
@@ -162,9 +137,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "Nexus Al",
       "role": "Co-Founder & CTO",
       "client": null,
@@ -178,9 +150,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "Nexus Al",
       "role": "Co-Founder & CTO",
       "client": null,
@@ -194,9 +163,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "employer": "Nexus Al",
       "role": "Co-Founder & CTO",
       "client": null,
@@ -212,9 +178,6 @@
   ],
   "projects": [
     {
-      "source_pages": [
-        2
-      ],
       "name": "Flashinfer",
       "organization": "Open-source",
       "client": null,
@@ -228,9 +191,6 @@
       "skills": []
     },
     {
-      "source_pages": [
-        2
-      ],
       "name": "NeuralPrune",
       "organization": "Publications",
       "client": null,
@@ -246,9 +206,6 @@
   ],
   "education": [
     {
-      "source_pages": [
-        1
-      ],
       "institution": "Princeton University",
       "qualification": "PhD Computer Science",
       "dates": {
@@ -263,9 +220,6 @@
       ]
     },
     {
-      "source_pages": [
-        1
-      ],
       "institution": "Bogazici University",
       "qualification": "BS Computer Engineering",
       "dates": {
@@ -281,7 +235,6 @@
   ],
   "skills": [
     {
-      "source_pages": [],
       "name": "Languages",
       "proficiency": {
         "text": "Python, C++, CUDA, Rust, Julia",
@@ -292,7 +245,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "ML Frameworks",
       "proficiency": {
         "text": "PyTorch, JAX, TensorFlow, Triton, ONNX",
@@ -303,7 +255,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Infrastructure",
       "proficiency": {
         "text": "Kubernetes, Ray, distributed training, AWS, GCP",
@@ -314,7 +265,6 @@
       "details": []
     },
     {
-      "source_pages": [],
       "name": "Research Areas",
       "proficiency": {
         "text": "Neural architecture search, model compression, efficient inference, multi-agent RL",
@@ -330,22 +280,18 @@
   "training": [],
   "additional_sections": [
     {
-      "source_pages": [],
       "heading": null,
       "text": "Publications\n\nJan 2023 - present\n\nJohn Doe, Sarah Williams, David Park\n10.1234/neurips.2023.1234 (NeurlPS 2023)\n\nJames Liu, John Doe\n\nMaria Garcia, John Doe, Tom Anderson\n10.1234/icml.2022.9012 (ICML 2022)\n\nJan 2021\n\nAutomated neural network pruning toolkit with differentiable masks\n\nReduced model size by 90% with less than 1% accuracy degradation on ImageNet\n\nFeatured in PyTorch ecosystem tools, 4,200+ GitHub stars\nSparse Mixture-of-Experts at Scale: Efficient Routing for Trillion-Parameter Models July 2023\nNeural Architecture Search via Differentiable Pruning Dec 2022\n10.1234/neurips.2022.5678 (NeurlPS 2022, Spotlight)\nMulti-Agent Reinforcement Learning with Emergent Communication July 2022\nOn-Device Model Compression via Learned Quantization May 2021\n\nJohn Doe, Kevin Wu\n10.1234/iclr.2021.3456 (ICLR 2021, Best Paper Award)"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "Selected Honors\n\n* MIT Technology Review 35 Under 35 Innovators (2024)\n\n¢ Forbes 30 Under 30 in Enterprise Technology (2024)\n\n« ACM Doctoral Dissertation Award Honorable Mention (2023)\n* Google PhD Fellowship in Machine Learning (2020 - 2023)\n\n¢ Fulbright Scholarship for Graduate Studies (2018)"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "Patents\n\n1. Adaptive Quantization for Neural Network Inference on Edge Devices (US Patent 11,234,567)\n\n2. Dynamic Sparsity Patterns for Efficient Transformer Attention (US Patent 11,345,678)\n3. Hardware-Aware Neural Architecture Search Method (US Patent 11,456,789)"
     },
     {
-      "source_pages": [],
       "heading": null,
       "text": "Invited Talks\n\n4. Scaling Laws for Efficient Inference — Stanford HAI Symposium (2024)\n\n3. Building Al Infrastructure for the Next Decade — TechCrunch Disrupt (2024)\n\n2. From Research to Production: Lessons in ML Systems — NeurIPS Workshop (2023)\n1. Efficient Deep Learning: A Practitioner’s Perspective — Google Tech Talk (2022)"
     }
