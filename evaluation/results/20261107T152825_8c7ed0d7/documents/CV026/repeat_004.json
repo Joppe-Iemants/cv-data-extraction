@@ -13,6 +13,8 @@
     "f1": 0.5
   },
   "extraction_status": "completed",
+  "prediction_source": "original",
+  "prediction_path": "data/archived_runs/20261107T152825_8c7ed0d7/documents/CV026/repeat_004/structure_cv/extraction.json",
   "prediction_sha256": "efca50abab66df0bfc367a6b37f95005c083a67ed4874c6367afbe8a09cd94e4",
   "json_valid": true,
   "schema_valid": true,

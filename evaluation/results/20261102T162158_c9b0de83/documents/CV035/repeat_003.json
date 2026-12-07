@@ -1,7 +1,745 @@
 {
   "document_id": "CV035",
   "repetition": 3,
-  "overall": null,
+  "overall": {
+    "correct": 38,
+    "missing": 0,
+    "incorrect": 14,
+    "unexpected": 16,
+    "expected_facts": 52,
+    "predicted_facts": 68,
+    "precision": 0.5588235294117647,
+    "recall": 0.7307692307692307,
+    "f1": 0.6333333333333333
+  },
   "extraction_status": "error",
-  "status": "extraction_failed"
+  "prediction_source": "repair",
+  "prediction_path": "data/archived_runs/20261102T162158_c9b0de83/documents/CV035/repeat_003/repair/extraction.json",
+  "prediction_sha256": "f7eab06eb171c53e15025ce717563e515c79558ddf894a92188a0aaa80f51f12",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 6,
+      "missing": 0,
+      "incorrect": 1,
+      "unexpected": 0,
+      "expected_facts": 7,
+      "predicted_facts": 7,
+      "precision": 0.8571428571428571,
+      "recall": 0.8571428571428571,
+      "f1": 0.8571428571428571
+    },
+    "work_experience": {
+      "correct": 23,
+      "missing": 0,
+      "incorrect": 2,
+      "unexpected": 15,
+      "expected_facts": 25,
+      "predicted_facts": 40,
+      "precision": 0.575,
+      "recall": 0.92,
+      "f1": 0.7076923076923077
+    },
+    "projects": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "education": {
+      "correct": 1,
+      "missing": 0,
+      "incorrect": 3,
+      "unexpected": 0,
+      "expected_facts": 4,
+      "predicted_facts": 4,
+      "precision": 0.25,
+      "recall": 0.25,
+      "f1": 0.25
+    },
+    "skills": {
+      "correct": 4,
+      "missing": 0,
+      "incorrect": 4,
+      "unexpected": 0,
+      "expected_facts": 8,
+      "predicted_facts": 8,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5
+    },
+    "languages": {
+      "correct": 2,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 2,
+      "predicted_facts": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "certifications": {
+      "correct": 2,
+      "missing": 0,
+      "incorrect": 4,
+      "unexpected": 1,
+      "expected_facts": 6,
+      "predicted_facts": 7,
+      "precision": 0.2857142857142857,
+      "recall": 0.3333333333333333,
+      "f1": 0.3076923076923077
+    },
+    "training": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  },
+  "differences": [
+    {
+      "path": "personal_information.weblinks[0->0].url",
+      "result": "incorrect",
+      "expected": "linkedin.com/in/jane-doe",
+      "actual": "linkedin.com/in/jane.doe"
+    },
+    {
+      "path": "work_experience[0->0].employer",
+      "result": "incorrect",
+      "expected": "Familial Cancer Center, Peter MacCallum Cancer Center",
+      "actual": "Familial Cancer Centre, Peter MacCallum Cancer Centre"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Pre and post-test genetic counselling"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:1]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Patient psychological support and crisis counselling"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:2]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Genetic counselling student supervision and clinical placement"
+    },
+    {
+      "path": "work_experience[1->1].skills[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Pre and post-test genetic counselling"
+    },
+    {
+      "path": "work_experience[1->1].skills[prediction:1]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Patient psychological support and crisis counselling"
+    },
+    {
+      "path": "work_experience[1->1].skills[prediction:2]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Genetic counselling student supervision and clinical placement"
+    },
+    {
+      "path": "work_experience[2->2].skills[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Pre and post-test genetic counselling"
+    },
+    {
+      "path": "work_experience[2->2].skills[prediction:1]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Patient psychological support and crisis counselling"
+    },
+    {
+      "path": "work_experience[2->2].skills[prediction:2]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Genetic counselling student supervision and clinical placement"
+    },
+    {
+      "path": "work_experience[3->3].employer",
+      "result": "incorrect",
+      "expected": "SA Clinical Genetics Service, Women's and Children's Hospital",
+      "actual": "Clinical Genetics Service, Women's and Children's Hospital"
+    },
+    {
+      "path": "work_experience[3->3].skills[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Pre and post-test genetic counselling"
+    },
+    {
+      "path": "work_experience[3->3].skills[prediction:1]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Patient psychological support and crisis counselling"
+    },
+    {
+      "path": "work_experience[3->3].skills[prediction:2]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Genetic counselling student supervision and clinical placement"
+    },
+    {
+      "path": "work_experience[4->4].skills[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Pre and post-test genetic counselling"
+    },
+    {
+      "path": "work_experience[4->4].skills[prediction:1]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Patient psychological support and crisis counselling"
+    },
+    {
+      "path": "work_experience[4->4].skills[prediction:2]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Genetic counselling student supervision and clinical placement"
+    },
+    {
+      "path": "education[0->0].institution",
+      "result": "incorrect",
+      "expected": "University of Melbourne",
+      "actual": "University of Melbourne, Melbourne, VIC"
+    },
+    {
+      "path": "education[1->1].institution",
+      "result": "incorrect",
+      "expected": "University of Sydney",
+      "actual": "University of Sydney, Sydney, NSW"
+    },
+    {
+      "path": "education[1->1].qualification",
+      "result": "incorrect",
+      "expected": "Bachelor of Science (Honours) Genetics",
+      "actual": "Bachelor of Science (Honours), Genetics"
+    },
+    {
+      "path": "skills[7->1].name",
+      "result": "incorrect",
+      "expected": "Pedigree construction and heredratary risk assessment",
+      "actual": "Pedigree construction and hereditary risk assessment"
+    },
+    {
+      "path": "skills[2->3].name",
+      "result": "incorrect",
+      "expected": "Non-invasive prenatal testing (NIPT) counselling",
+      "actual": "Non-invasive prenatal testing (NIPT). Counselling"
+    },
+    {
+      "path": "skills[6->5].name",
+      "result": "incorrect",
+      "expected": "Patient psychosocial support and crisis counselling",
+      "actual": "Patient psychological support and crisis counselling"
+    },
+    {
+      "path": "skills[4->6].name",
+      "result": "incorrect",
+      "expected": "Genetic counselling student supervision and clinical placement monitoring",
+      "actual": "Genetic counselling student supervision and clinical placement"
+    },
+    {
+      "path": "certifications[0->0].date",
+      "result": "incorrect",
+      "expected": "2011",
+      "actual": "Certified 2011, Recertified 2016, 2021"
+    },
+    {
+      "path": "certifications[0->0].issuer",
+      "result": "incorrect",
+      "expected": "Human Genetics Society of Australasia (HGSA)",
+      "actual": "Human Genetics Society of Australia (HGSA)"
+    },
+    {
+      "path": "certifications[0->0].name",
+      "result": "incorrect",
+      "expected": "Certified Genetic Counsellor",
+      "actual": "Certified Genetic Counsellor, Human Genetics Society of Australia (HGSA)"
+    },
+    {
+      "path": "certifications[1->1].name",
+      "result": "incorrect",
+      "expected": "full member",
+      "actual": "Full member, Australasian Society of Genetic Counsellors (ASGC)"
+    },
+    {
+      "path": "certifications[2->2].issuer",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Cardiopulmonary Resuscitation (CPR) Certification"
+    }
+  ],
+  "matching_review_required": true,
+  "matching_warnings": [
+    {
+      "path": "personal_information.weblinks",
+      "reference_index": 0,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "work_experience",
+      "reference_index": 0,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "work_experience",
+      "reference_index": 3,
+      "prediction_index": 3,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "education",
+      "reference_index": 0,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "education",
+      "reference_index": 1,
+      "prediction_index": 1,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "skills",
+      "reference_index": 7,
+      "prediction_index": 1,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "skills",
+      "reference_index": 2,
+      "prediction_index": 3,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "skills",
+      "reference_index": 6,
+      "prediction_index": 5,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "skills",
+      "reference_index": 4,
+      "prediction_index": 6,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "certifications",
+      "reference_index": 0,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "certifications",
+      "reference_index": 1,
+      "prediction_index": 1,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    }
+  ],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 15,
+    "expected_facts": 0,
+    "predicted_facts": 15,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "work_experience[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[2->2].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "work_experience[3->3].source_pages",
+        "result": "unexpected",
+        "page": 3,
+        "count": 1
+      },
+      {
+        "path": "work_experience[4->4].source_pages",
+        "result": "unexpected",
+        "page": 4,
+        "count": 1
+      },
+      {
+        "path": "education[0->0].source_pages",
+        "result": "unexpected",
+        "page": 4,
+        "count": 1
+      },
+      {
+        "path": "education[1->1].source_pages",
+        "result": "unexpected",
+        "page": 4,
+        "count": 1
+      },
+      {
+        "path": "languages[0->0].source_pages",
+        "result": "unexpected",
+        "page": 5,
+        "count": 1
+      },
+      {
+        "path": "languages[1->1].source_pages",
+        "result": "unexpected",
+        "page": 5,
+        "count": 1
+      },
+      {
+        "path": "certifications[0->0].source_pages",
+        "result": "unexpected",
+        "page": 4,
+        "count": 1
+      },
+      {
+        "path": "certifications[1->1].source_pages",
+        "result": "unexpected",
+        "page": 4,
+        "count": 1
+      },
+      {
+        "path": "certifications[2->2].source_pages",
+        "result": "unexpected",
+        "page": 4,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[0].source_pages",
+        "result": "unexpected",
+        "page": 5,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[1].source_pages",
+        "result": "unexpected",
+        "page": 5,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[2].source_pages",
+        "result": "unexpected",
+        "page": 5,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "summary",
+        "content": "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals. Skilled in patient-centred risk assessments, complex pedigree analysis, genomic test interpretation, and psychosocial support for individuals and families navigating hereditary conditions. Proven track record leading multidisciplinary case conferences, mentoring genetic counselling students, and contributing to service redesign that improved patient throughput by over 30%. Deep expertise in NATA-accredited laboratory liaison, Medicare Benefits Schedule (MBS) genetic testing item numbers, and the NSW/VIC public health genomics landscape. Committed to evidence-based, culturally safe care in alignment with the Human Genetics Society of Australasia (HGSA) and Australasian Society of Genetic Counsellors (ASGC) standards."
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Lead genetic counsellor for the hereditary breast and ovarian cancer (HBOC) clinic, managing a caseload of approximately 25-30 new patient consultations per month across BRCA1/2, PALB2 and Lynch syndrome referrals.",
+          "Coordinated care for over 450 active familial cancer families, ensuring cascade testing uptake among at-risk relatives increased from 42% to 68% over three years through structured family letter protocols and follow-up call procedures.",
+          "Supervise a team of four genetic counsellors and two genetic counselling registrars, conducting monthly case review sessions and competency assessments.",
+          "Serve as the primary liason with the Peter MacCallum Molecular Pathology laboratory.",
+          "Redesigned the pretest counselling pathway to incorporate a group education session model.",
+          "Developed and delivered GP education sessions across four Victorian Primary Health Networks (PHNs) on appropriate genetic testing referral pathways, reaching over 200 general practitioners."
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Provided genetic counselling to paediatric patients and families across neurodevelopmental, metabolic and rare disease clinics, managing on average caseload of 20 families per week",
+          "Delivered pre and post test counselling for whole exome and whole genome sequencing as part of the Melbourne Genomics Health Alliance flagship program, one of the first public genomic sequencing initiatives in Australia.",
+          "Coordinated results disclosure for over 200 exome sequencing cases; including delivery of complex and incidental findings in line with HGSA guidelines.",
+          "Collaborated closely with paediatricians, clinal geneticists and allied health teams in fortnightly undiagnosed disease MDT meetings; contributing case summaries and psychosocial impact assessments.",
+          "Established a peer support group for parents of children with newly diagnosed rare genetics conditions, which ran continuously for four years and supported over 80 families.",
+          "Contributed data and case summaries to two published case series on novel variant phenotype correlations in paediatric neurodevelopmental disorders."
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Provided prenatal genetic counselling to a caseload of approximately 15-18 patients per week following abnormal first-trimester screening, NIPT and ultrasound findings.",
+          "Counselled patients on invasive testing options, including risk-benefit discussions and informed consent processes.",
+          "Supported patients and partners through decision-making following diagnosis of chromosomal abnormalities and structural anomalies, including options counselling and referral to termination of pregnancy services where relevant",
+          "Worked closely with maternal-fetal medicine specialists and sonographers in a weekly high-risk pregnancy MDT clinic, contributing to management plans for over 200 complex pregnancies annually.",
+          "Introduced a standardised NIPT pre-test counselling checklist that was adopted hospital-wide, improving consistency of informed consent documentation.",
+          "Participated in the NSW Genetics Education Program, delivering training sessions to midwives and obstetric registrars on genetic screening pathways."
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "Completed a 12 month rotational secondment supporting general genetics, cardiac genetics and prenal clinics during a service capacity shortfall.",
+          "Managed a mixed caseload including adult-onset neurogenetic conditions and inherited cardiac conditions.",
+          "Delivered predictive testing counselling for Huntington disease in accordance with international predictive testing protocols, including multi-session pre-test counselling and long term follow-up planning."
+        ]
+      },
+      {
+        "path": "work_experience[4].details",
+        "content": [
+          "Provided general genetics counselling across adult and paediatric referrals, including skeletal dysplasia, connective tissue disorders and undiagonosed syndromic presentation.",
+          "Conducted detailed three-generational pedigree analyses and coordinated targeted single-gene and panel testing through VCGS and NSW Health Pathology."
+        ]
+      },
+      {
+        "path": "education[1].details",
+        "content": [
+          "Honours thesis: \"Variant penetrance in Hereditary Cardiomyopathy Cohorts: A Retrospective Analysis\""
+        ]
+      },
+      {
+        "path": "certifications[0].details",
+        "content": [
+          "recertified 2016, 2021"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "PROFESSIONAL MEMBERSHIPS",
+            "text": "Australasian Society of Genetic Counsellors (ASGC)\nHuman Genetics Society of Australasia (HGSA)\nFamilial Cancer Special Interest Group, HGSA"
+          },
+          {
+            "source_pages": [],
+            "heading": "REFEREES",
+            "text": "Available upon request."
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "Genetic Counsellor\nVictoria, Australia"
+        ]
+      },
+      {
+        "path": "summary",
+        "content": "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals. Skilled in patient-centred care, assessment, complex pedigree analysis, genomic test interpretation, and psychosocial support for individuals and families navigating hereditary conditions. Proven track record leading multidisciplinary care conference, mentoring genetic counselling students, and contributing to service redesign that improved patient throughput by over 30%. Deep expertise in NATA-accredited laboratory liaison, Medicare Benefits Schedule (MBS) genetic testing item numbers, and the NSW VIC public health genomics landscape. Committed to evidence-based, culturally safe care in alignment with the Human Genetics Society of Australia (HGSA) and Australasian Society of Genetic Counsellors (ASGC) standards."
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Led genetic counsellor for the hereditary breast and ovarian cancer (HBOC) Clinic, managing a caseload of approximately 20-30 new patient consultations per month across BRCA1/2, PALB2 and Lynch syndrome referrals.",
+          "Coordinated care for over 450 active familial cancer families, ensuring cascade testing uptake among at-risk relatives increased from 42% to 68% over three years through structured family letter protocols and follow-up all procedures.",
+          "Supervised a team of four genetic counsellors and two genetic counselling registrars, conducting monthly case review seminars and competency assessments.",
+          "Served as the primary liaison with the Peter MacCallum Molecular Pathology Laboratory.",
+          "Redesigned the pretest counselling pathway to incorporate a group education session model.",
+          "Developed and delivered GP education sessions across four Victorian Primary Health Networks (PHNs) on appropriate genetic testing referral pathways, reaching over 200 general practitioners."
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Provided genetic counselling to paediatric patients and families across neurodevelopmental, metabolic and rare disease clinics, managing on average caseload of 20 families per week.",
+          "Delivered pre and post test counselling for whole exome and whole genome sequencing as part of the Melbourne Genomics Health Alliance flagship program, one of the first public genomic sequencing initiatives in Australia.",
+          "Coordinated results disclosure for over 200 genome sequencing cases, including delivery of complex and incidental findings in line with HASAGuidelines.",
+          "Collaborated closely with paediatricians, clinical geneticists and allied health teams in fortnightly undiagnosed disease (MDD) meetings, contributing case summaries and psychosocial impact assessments.",
+          "Established a peer support group for parents of children with newly-diagnosed rare genetic conditions, which ran continuously for four years and supported over 50 families.",
+          "Contributed data and case summaries to two published case series on novel variant phenotype correlations in paediatric neurodevelopmental disorders."
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Provided prenatal genetic counselling to a caseload of approximately 10-18 patients per week following abnormal first trimester screening, NIPT and ultrasound findings.",
+          "Counseled patients on invasive testing options, including risk-benefit discussions and informed consent processes.",
+          "Supported patients and partners through decision-making following diagnosis of chromosomal abnormalities and structural anomalies, including options counselling and referral to termination of pregnancy services where relevant.",
+          "Worked closely with maternal-fetal medicine specialists and sonographers in a weekly high-risk pregnancy NIPT clinic, contributing to management plans for over 200 complex pregnancies annually.",
+          "Introduced a standardised NIPT pre-test counselling checklist that was adopted hospital-wide, improving consistency of informed consent documentation.",
+          "Participated in the NSW Genetics Education program, delivering training sessions to midwives and obstetric surgeons on genetic screening pathways."
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "Completed a 12 month rotational secondment supporting general genetics, cardiac genetics and prenatal clinics during a service capacity shortfall.",
+          "Managed a mixed caseload including adult-onset neurogenetic conditions and inherited cardiac conditions.",
+          "Delivered predictive testing counselling for Huntington disease in accordance with international predictive testing protocols, including multi-session pre-test counselling and long-term follow-up planning."
+        ]
+      },
+      {
+        "path": "work_experience[4].details",
+        "content": [
+          "Provided general genetic counselling across adult and paediatric referrals, including skeletal dysplasia, connective tissue disorders and undiagnosed syndromic presentations.",
+          "Conducted detailed three-generation pedigree analyses and coordinated targeted single-gene and panel testing through CEDS and NSW Health Pathology."
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "Honours thesis: 'Variant penetrance in Hereditary Cardiomyopathy Cohorts: A Retrospective Analysis'"
+        ]
+      },
+      {
+        "path": "education[1].details",
+        "content": [
+          "Honours thesis: 'Variant penetrance in Hereditary Cardiomyopathy Cohorts: A Retrospective Analysis'"
+        ]
+      },
+      {
+        "path": "skills[0].details",
+        "content": [
+          "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals."
+        ]
+      },
+      {
+        "path": "skills[1].details",
+        "content": [
+          "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals."
+        ]
+      },
+      {
+        "path": "skills[2].details",
+        "content": [
+          "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals."
+        ]
+      },
+      {
+        "path": "skills[3].details",
+        "content": [
+          "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals."
+        ]
+      },
+      {
+        "path": "skills[4].details",
+        "content": [
+          "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals."
+        ]
+      },
+      {
+        "path": "skills[5].details",
+        "content": [
+          "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals."
+        ]
+      },
+      {
+        "path": "skills[6].details",
+        "content": [
+          "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals."
+        ]
+      },
+      {
+        "path": "skills[7].details",
+        "content": [
+          "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals."
+        ]
+      },
+      {
+        "path": "languages[0].details",
+        "content": [
+          "English"
+        ]
+      },
+      {
+        "path": "languages[1].details",
+        "content": [
+          "Spanish"
+        ]
+      },
+      {
+        "path": "certifications[0].details",
+        "content": [
+          "Certified Genetic Counsellor, Human Genetics Society of Australia (HGSA) - Certified 2011, Recertified 2016, 2021"
+        ]
+      },
+      {
+        "path": "certifications[1].details",
+        "content": [
+          "Full member, Australasian Society of Genetic Counsellors (ASGC)"
+        ]
+      },
+      {
+        "path": "certifications[2].details",
+        "content": [
+          "Cardiopulmonary Resuscitation (CPR) Certification"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [
+              5
+            ],
+            "heading": "PROFESSIONAL MEMBERSHIPS",
+            "text": "• Australasian Society of Genetic Counsellors (ASGC)\n• Human Genetics Society of Australia (HGSA)\n• Familial Cancer Special Interest Group; HGSA"
+          },
+          {
+            "source_pages": [
+              5
+            ],
+            "heading": "LANGUAGES",
+            "text": "• English\n• Spanish"
+          },
+          {
+            "source_pages": [
+              5
+            ],
+            "heading": "REFEREES",
+            "text": "Available upon request."
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
 }

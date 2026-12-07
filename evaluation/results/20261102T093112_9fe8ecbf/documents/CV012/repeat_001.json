@@ -1,7 +1,780 @@
 {
   "document_id": "CV012",
   "repetition": 1,
-  "overall": null,
+  "overall": {
+    "correct": 49,
+    "missing": 47,
+    "incorrect": 6,
+    "unexpected": 7,
+    "expected_facts": 102,
+    "predicted_facts": 62,
+    "precision": 0.7903225806451613,
+    "recall": 0.4803921568627451,
+    "f1": 0.5975609756097561
+  },
   "extraction_status": "error",
-  "status": "extraction_failed"
+  "prediction_source": "repair",
+  "prediction_path": "data/archived_runs/20261102T093112_9fe8ecbf/documents/CV012/repeat_001/repair/extraction.json",
+  "prediction_sha256": "cf3b7074e92b27f873464232f82c99abd242cbb60e51b64da18e84a7424cf8cd",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 9,
+      "missing": 3,
+      "incorrect": 6,
+      "unexpected": 2,
+      "expected_facts": 18,
+      "predicted_facts": 17,
+      "precision": 0.5294117647058824,
+      "recall": 0.5,
+      "f1": 0.5142857142857142
+    },
+    "work_experience": {
+      "correct": 20,
+      "missing": 22,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 42,
+      "predicted_facts": 20,
+      "precision": 1.0,
+      "recall": 0.47619047619047616,
+      "f1": 0.6451612903225806
+    },
+    "projects": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "education": {
+      "correct": 5,
+      "missing": 3,
+      "incorrect": 0,
+      "unexpected": 4,
+      "expected_facts": 8,
+      "predicted_facts": 9,
+      "precision": 0.5555555555555556,
+      "recall": 0.625,
+      "f1": 0.5882352941176471
+    },
+    "skills": {
+      "correct": 15,
+      "missing": 19,
+      "incorrect": 0,
+      "unexpected": 1,
+      "expected_facts": 34,
+      "predicted_facts": 16,
+      "precision": 0.9375,
+      "recall": 0.4411764705882353,
+      "f1": 0.6
+    },
+    "languages": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "certifications": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "training": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  },
+  "differences": [
+    {
+      "path": "personal_information.emails[reference:1]",
+      "result": "missing",
+      "expected": "dd367@cornell.edu",
+      "actual": null
+    },
+    {
+      "path": "personal_information.emails[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "debarghyadas.com"
+    },
+    {
+      "path": "personal_information.location",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "New York, NY"
+    },
+    {
+      "path": "personal_information.weblinks[2->0].url",
+      "result": "incorrect",
+      "expected": "dd",
+      "actual": "Facebook://dd"
+    },
+    {
+      "path": "personal_information.weblinks[3->1].url",
+      "result": "incorrect",
+      "expected": "deedydas",
+      "actual": "Github://deedydas"
+    },
+    {
+      "path": "personal_information.weblinks[4->2].url",
+      "result": "incorrect",
+      "expected": "debarghyadas",
+      "actual": "LinkedIn://debarghyadas"
+    },
+    {
+      "path": "personal_information.weblinks[5->3].url",
+      "result": "incorrect",
+      "expected": "DeedyDash007",
+      "actual": "YouTube://DeedyDash007"
+    },
+    {
+      "path": "personal_information.weblinks[6->4].url",
+      "result": "incorrect",
+      "expected": "@debarghya_das",
+      "actual": "Twitter://@Deebarghya-Das"
+    },
+    {
+      "path": "personal_information.weblinks[7->5].url",
+      "result": "incorrect",
+      "expected": "Debarghya-Das",
+      "actual": "Quora://Debarghya-Das"
+    },
+    {
+      "path": "personal_information.weblinks[reference:0].url",
+      "result": "missing",
+      "expected": "debarghyadas.com",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:1].url",
+      "result": "missing",
+      "expected": "fb.co/dd",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:0]",
+      "result": "missing",
+      "expected": "JS",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:1]",
+      "result": "missing",
+      "expected": "Backbone",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:2]",
+      "result": "missing",
+      "expected": "Jade",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:3]",
+      "result": "missing",
+      "expected": "Stylus",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:4]",
+      "result": "missing",
+      "expected": "Require",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:5]",
+      "result": "missing",
+      "expected": "Scala",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:6]",
+      "result": "missing",
+      "expected": "Play",
+      "actual": null
+    },
+    {
+      "path": "work_experience[2->2].skills[reference:0]",
+      "result": "missing",
+      "expected": "Javascript",
+      "actual": null
+    },
+    {
+      "path": "work_experience[2->2].skills[reference:1]",
+      "result": "missing",
+      "expected": "Python",
+      "actual": null
+    },
+    {
+      "path": "work_experience[2->2].skills[reference:2]",
+      "result": "missing",
+      "expected": "backbone.js",
+      "actual": null
+    },
+    {
+      "path": "work_experience[3->3].skills[reference:0]",
+      "result": "missing",
+      "expected": "PHP",
+      "actual": null
+    },
+    {
+      "path": "work_experience[3->3].skills[reference:1]",
+      "result": "missing",
+      "expected": "Shell",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:4].dates.end",
+      "result": "missing",
+      "expected": "Jan 2015",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:4].dates.start",
+      "result": "missing",
+      "expected": "Jan 2014",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:4].employer",
+      "result": "missing",
+      "expected": "CORNELL ROBOT LEARNING LAB",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:4].location",
+      "result": "missing",
+      "expected": "Ithaca, NY",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:4].role",
+      "result": "missing",
+      "expected": "RESEARCHER",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:5].dates.end",
+      "result": "missing",
+      "expected": "May 2013",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:5].dates.start",
+      "result": "missing",
+      "expected": "Mar 2012",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:5].employer",
+      "result": "missing",
+      "expected": "CORNELL PHONETICS LAB",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:5].location",
+      "result": "missing",
+      "expected": "Ithaca, NY",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:5].role",
+      "result": "missing",
+      "expected": "HEAD UNDERGRADUATE RESEARCHER",
+      "actual": null
+    },
+    {
+      "path": "education[0->0].dates.end",
+      "result": "missing",
+      "expected": "Dec 2014",
+      "actual": null
+    },
+    {
+      "path": "education[0->0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Dec 2014"
+    },
+    {
+      "path": "education[1->1].dates.end",
+      "result": "missing",
+      "expected": "May 2014",
+      "actual": null
+    },
+    {
+      "path": "education[1->1].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "May 2014"
+    },
+    {
+      "path": "education[2->2].dates.end",
+      "result": "missing",
+      "expected": "May 2011",
+      "actual": null
+    },
+    {
+      "path": "education[2->2].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "May 2011"
+    },
+    {
+      "path": "education[2->2].qualification",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Grad."
+    },
+    {
+      "path": "skills[0->0].proficiency.text",
+      "result": "missing",
+      "expected": "Over 5000 lines",
+      "actual": null
+    },
+    {
+      "path": "skills[1->1].proficiency.text",
+      "result": "missing",
+      "expected": "Over 5000 lines",
+      "actual": null
+    },
+    {
+      "path": "skills[2->2].proficiency.text",
+      "result": "missing",
+      "expected": "Over 5000 lines",
+      "actual": null
+    },
+    {
+      "path": "skills[3->3].proficiency.text",
+      "result": "missing",
+      "expected": "Over 5000 lines",
+      "actual": null
+    },
+    {
+      "path": "skills[4->4].proficiency.text",
+      "result": "missing",
+      "expected": "Over 5000 lines",
+      "actual": null
+    },
+    {
+      "path": "skills[5->5].proficiency.text",
+      "result": "missing",
+      "expected": "Over 5000 lines",
+      "actual": null
+    },
+    {
+      "path": "skills[6->6].proficiency.text",
+      "result": "missing",
+      "expected": "Over 5000 lines",
+      "actual": null
+    },
+    {
+      "path": "skills[9->8].proficiency.text",
+      "result": "missing",
+      "expected": "Over 1000 lines",
+      "actual": null
+    },
+    {
+      "path": "skills[10->9].proficiency.text",
+      "result": "missing",
+      "expected": "Over 1000 lines",
+      "actual": null
+    },
+    {
+      "path": "skills[11->10].proficiency.text",
+      "result": "missing",
+      "expected": "Over 1000 lines",
+      "actual": null
+    },
+    {
+      "path": "skills[12->11].proficiency.text",
+      "result": "missing",
+      "expected": "Over 1000 lines",
+      "actual": null
+    },
+    {
+      "path": "skills[13->12].proficiency.text",
+      "result": "missing",
+      "expected": "Familiar",
+      "actual": null
+    },
+    {
+      "path": "skills[14->13].proficiency.text",
+      "result": "missing",
+      "expected": "Familiar",
+      "actual": null
+    },
+    {
+      "path": "skills[15->14].proficiency.text",
+      "result": "missing",
+      "expected": "Familiar",
+      "actual": null
+    },
+    {
+      "path": "skills[16->15].proficiency.text",
+      "result": "missing",
+      "expected": "Familiar",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:7].name",
+      "result": "missing",
+      "expected": "LATEX",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:7].proficiency.text",
+      "result": "missing",
+      "expected": "Over 5000 lines",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:8].name",
+      "result": "missing",
+      "expected": "C",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:8].proficiency.text",
+      "result": "missing",
+      "expected": "Over 1000 lines",
+      "actual": null
+    },
+    {
+      "path": "skills[prediction:7].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "ETEX"
+    }
+  ],
+  "matching_review_required": true,
+  "matching_warnings": [
+    {
+      "path": "personal_information.weblinks",
+      "reference_index": 2,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "personal_information.weblinks",
+      "reference_index": 3,
+      "prediction_index": 1,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "personal_information.weblinks",
+      "reference_index": 4,
+      "prediction_index": 2,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "personal_information.weblinks",
+      "reference_index": 5,
+      "prediction_index": 3,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "personal_information.weblinks",
+      "reference_index": 6,
+      "prediction_index": 4,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "personal_information.weblinks",
+      "reference_index": 7,
+      "prediction_index": 5,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "education",
+      "reference_index": 0,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "education",
+      "reference_index": 1,
+      "prediction_index": 1,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    }
+  ],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 7,
+    "expected_facts": 0,
+    "predicted_facts": 7,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "work_experience[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[2->2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[3->3].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[2->2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "52 out of 2500 applicants chosen to be a KPCB Fellow 2014.",
+          "Led and shipped Yoda - the admin interface for the new Phoenix platform.",
+          "Full-stack developer - Wrote and reviewed code for JS using Backbone, Jade, Stylus and Require and Scala using Play"
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Worked on the YouTube Captions team, in Javascript and Python to plan, to design and develop the full stack to add and edit Automatic Speech Recognition captions. In production.",
+          "Created a backbone.js-like framework for the Captions editor."
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "Phabricator is used daily by Facebook, Dropbox, Quora, Asana and more.",
+          "I created the Meme generator and more in PHP and Shell.",
+          "Led a team from MIT, Cornell, IC London and UHelsinki for the project."
+        ]
+      },
+      {
+        "path": "work_experience[4].details",
+        "content": [
+          "Worked with Ashesh Jain and Prof Ashutosh Saxena to create PlanIt, a tool which learns from large scale user preference feedback to plan robot trajectories in human environments."
+        ]
+      },
+      {
+        "path": "work_experience[5].details",
+        "content": [
+          "Led the development of QuickTongue, the first ever breakthrough tongue-controlled game with Prof Sam Tilsen to aid in Linguistics research."
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "Ithaca, NY"
+        ]
+      },
+      {
+        "path": "education[1].details",
+        "content": [
+          "Ithaca, NY",
+          "College of Engineering",
+          "Magna Cum Laude",
+          "Cum. GPA: 3.83 / 4.0",
+          "Major GPA: 3.9 / 4.0"
+        ]
+      },
+      {
+        "path": "education[2].details",
+        "content": [
+          "Grad.",
+          "Kolkata, India"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "COURSEWORK",
+            "text": "GRADUATE\nAdvanced Machine Learning\nOpen Source Software Engineering\nAdvanced Interactive Graphics\nCompilers + Practicum\nCloud Computing\nEvolutionary Computation\nDefending Computer Networks\nMachine Learning\nUNDERGRADUATE\nInformation Retrieval\nOperating Systems\nArtificial Intelligence + Practicum\nFunctional Programming\nComputer Graphics + Practicum\n(Research Asst. & Teaching Asst 2x)\nUnix Tools and Scripting"
+          },
+          {
+            "source_pages": [],
+            "heading": "AWARDS",
+            "text": "2014\ntop 52/2500\nKPCB Engineering Fellow\n2014\n1st/50\nMicrosoft Coding Competition, Cornell\n2013\nNational\nJump Trading Challenge Finalist\n2013\n7th/120\nCS 3410 Cache Race Bot Tournament\n2012\n2nd/150\nCS 3110 Biannual Intra-Class Bot Tournament\n2011\nNational\nIndian National Mathematics Olympiad (INMO) Finalist"
+          },
+          {
+            "source_pages": [],
+            "heading": "PUBLICATIONS",
+            "text": "[1] A. Jain, D. Das, and A. Saxena. Planit: A crowdsourcing approach for learning to\nplan paths from large scale preference feedback. Tech Report, ICRA, in press.\n[2] S. Tilsen, D. Das, and B. McKee. Real-time articulatory biofeedback with\nelectromagnetic articulography. Linguistics Vanguard, in press."
+          },
+          {
+            "source_pages": [],
+            "heading": "Document metadata",
+            "text": "Last Updated on 21st January 2015"
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "Last Updated on 21st January 2015"
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "52 out of 2500 applicants chosen to be a KPCB Fellow 2014.",
+          "Led and shipped Yoda - the admin interface for the new Phoenix platform.",
+          "Full-stack developer - Wrote and reviewed code for JS using Backbone, Jade, Stylus and Require and Scala using Play"
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Worked on the YouTube Captions team, in Javascript and Python to plan, to design and develop the full stack to add and edit Automatic Speech Recognition captions.",
+          "Created a backbone.js-like framework for the Captions editor."
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "Phabricator is used daily by Facebook, Dropbox, Quora, Asana and more.",
+          "I created the Meme generator and more in PHP and Shell.",
+          "Led a team from MIT, Cornell, IC London and UHelsinki for the project."
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "Location: Ithaca, NY"
+        ]
+      },
+      {
+        "path": "education[1].details",
+        "content": [
+          "College of Engineering",
+          "Magna Cum Laude",
+          "Cum. GPA: 3.83 / 4.0",
+          "Major GPA: 3.9 / 4.0",
+          "Location: Ithaca, NY"
+        ]
+      },
+      {
+        "path": "education[2].details",
+        "content": [
+          "Location: Kolkata, India"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "EDUCATION",
+            "text": "CORNELL UNIVERSITY\nMEng in Computer Science\nDec 2014 | Ithaca, NY\n\nCORNELL UNIVERSITY\nBS in Computer Science\nMay 2014 | Ithaca, NY\nCollege of Engineering\nMagna Cum Laude\nCum. GPA: 3.83 / 4.0\nMajor GPA: 3.9 / 4.0\n\nLA MARTINIERE FOR BOYS\nGrad. May 2011 Kolkata, India"
+          },
+          {
+            "source_pages": [],
+            "heading": "EXPERIENCE",
+            "text": "FACEBOOK | SOFTWARE ENGINEER\nJan 2015 - Present | New York, NY\n\nCOURSERA | KPCB FELLOW + SOFTWARE ENGINEERING INTERN\nJune 2014 - Sep 2014 | Mountain View, CA\n• 52 out of 2500 applicants chosen to be a KPCB Fellow 2014.\n• Led and shipped Yoda - the admin interface for the new Phoenix platform.\n• Full-stack developer - Wrote and reviewed code for JS using Backbone, Jade, Stylus and Require and Scala using Play\n\nGOOGLE | SOFTWARE ENGINEERING INTERN\nMay 2013 - Aug 2013 | Mountain View, CA\n• Worked on the YouTube Captions team, in Javascript and Python to plan, to design and develop the full stack to add and edit Automatic Speech Recognition captions.\n• Created a backbone.js-like framework for the Captions editor.\n\nPHABRICATOR | OPEN SOURCE CONTRIBUTOR & TEAM LEADER\nJan 2013 - May 2013 | Palo Alto, CA & Ithaca, NY\n• Phabricator is used daily by Facebook, Dropbox, Quora, Asana and more.\n• I created the Meme generator and more in PHP and Shell.\n• Led a team from MIT, Cornell, IC London and UHelsinki for the project."
+          },
+          {
+            "source_pages": [],
+            "heading": "LINKS",
+            "text": "Facebook://dd\nGithub://deedydas\nLinkedIn://debarghyadas\nYouTube://DeedyDash007\nTwitter://@Deebarghya-Das\nQuora://Debarghya-Das"
+          },
+          {
+            "source_pages": [],
+            "heading": "COURSEWORK",
+            "text": "GRADUATE\nAdvanced Machine Learning\nOpen Source Software Engineering\nAdvanced Interactive Graphics\nCompilers & Practicum\nCloud Computing\nEvolving Computation\nDefending Computer Networks\nMachine Learning\n\nUNDERGRADUATE\nInformation Retrieval\nOperating Systems\nArtificial Intelligence + Practicum\nFunctional Programming\nComputer Graphics + Practicum (Research Asst. & Teaching Asst 2x)\nUnix Tools and Scripting"
+          },
+          {
+            "source_pages": [],
+            "heading": "RESEARCH",
+            "text": "CORNELL ROBOT LEARNING LAB | RESEARCHER\nJan 2014 - Jan 2015 | Ithaca, NY\nWorked with Ashesh Jain and Prof Ashutosh Saxena to create PlanIt, a tool which learns from large scale user preference feedback to plan robot trajectories in human environments.\n\nCORNELL PHONETICS LAB | HEAD UNDERGRADUATE RESEARCHER\nMar 2012 - May 2013 | Ithaca, NY\nLed the development of QuickTongue, the first ever breakthrough tongue-controlled game with Prof Sam Tilsen to aid in Linguistics research."
+          },
+          {
+            "source_pages": [],
+            "heading": "AWARDS",
+            "text": "2014 top 52/2500 KPCB Engineering Fellow\n2014 1st/50 Microsoft Coding Competition, Cornell\n2013 National Jump Trading Challenge Finalist\n2013 7th/120 CS 3410 Cache Race Bot Tournament\n2012 2nd/150 CS 3110 Biannual Intra-Class Bot Tournament\n2011 National Indian National Mathematics Olympiad (INMO) Finalist"
+          },
+          {
+            "source_pages": [],
+            "heading": "PUBLICATIONS",
+            "text": "[1] A. Jain, D. Das, and A. Saxena. PlanIt: A crowdsourcing approach for learning to plan paths from large scale preference feedback. Tech Report, ICRA, in press.\n[2] S. Tilsen, D. Das, and B. McKee. Real-time articulatory biofeedback with electromagnetic articulography. Linguistics Vanguard, in press."
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
 }

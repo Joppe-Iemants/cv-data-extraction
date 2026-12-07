@@ -1,7 +1,630 @@
 {
   "document_id": "CV024",
   "repetition": 1,
-  "overall": null,
+  "overall": {
+    "correct": 57,
+    "missing": 12,
+    "incorrect": 0,
+    "unexpected": 9,
+    "expected_facts": 69,
+    "predicted_facts": 66,
+    "precision": 0.8636363636363636,
+    "recall": 0.8260869565217391,
+    "f1": 0.8444444444444444
+  },
   "extraction_status": "error",
-  "status": "extraction_failed"
+  "prediction_source": "repair",
+  "prediction_path": "data/archived_runs/20261101T205301_7aaa95ea/documents/CV024/repeat_001/repair/extraction.json",
+  "prediction_sha256": "94aa9b8e262990eb0e9d88ee2637e846d6f41404fe01e34c0f30b66459ffa237",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 4,
+      "missing": 4,
+      "incorrect": 0,
+      "unexpected": 6,
+      "expected_facts": 8,
+      "predicted_facts": 10,
+      "precision": 0.4,
+      "recall": 0.5,
+      "f1": 0.4444444444444444
+    },
+    "work_experience": {
+      "correct": 25,
+      "missing": 1,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 26,
+      "predicted_facts": 25,
+      "precision": 1.0,
+      "recall": 0.9615384615384616,
+      "f1": 0.9803921568627451
+    },
+    "projects": {
+      "correct": 5,
+      "missing": 3,
+      "incorrect": 0,
+      "unexpected": 2,
+      "expected_facts": 8,
+      "predicted_facts": 7,
+      "precision": 0.7142857142857143,
+      "recall": 0.625,
+      "f1": 0.6666666666666666
+    },
+    "education": {
+      "correct": 8,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 8,
+      "predicted_facts": 8,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "skills": {
+      "correct": 15,
+      "missing": 4,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 19,
+      "predicted_facts": 15,
+      "precision": 1.0,
+      "recall": 0.7894736842105263,
+      "f1": 0.8823529411764706
+    },
+    "languages": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 1,
+      "expected_facts": 0,
+      "predicted_facts": 1,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0
+    },
+    "certifications": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "training": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  },
+  "differences": [
+    {
+      "path": "personal_information.headline",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Welcome to RenderCV"
+    },
+    {
+      "path": "personal_information.weblinks[0->0].platform",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "website"
+    },
+    {
+      "path": "personal_information.weblinks[reference:1].platform",
+      "result": "missing",
+      "expected": "LinkedIn",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:1].url",
+      "result": "missing",
+      "expected": "rendercv",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:2].platform",
+      "result": "missing",
+      "expected": "GitHub",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:2].url",
+      "result": "missing",
+      "expected": "rendercv",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[prediction:1].platform",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "website"
+    },
+    {
+      "path": "personal_information.weblinks[prediction:1].url",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "rendercv"
+    },
+    {
+      "path": "personal_information.weblinks[prediction:2].platform",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "website"
+    },
+    {
+      "path": "personal_information.weblinks[prediction:2].url",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "rendercv"
+    },
+    {
+      "path": "work_experience[4->4].skills[reference:0]",
+      "result": "missing",
+      "expected": "Azure Cognitive Services",
+      "actual": null
+    },
+    {
+      "path": "projects[0->0].organization",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Open-source library for high-performance LLM inference kernels"
+    },
+    {
+      "path": "projects[0->0].skills[reference:0]",
+      "result": "missing",
+      "expected": "A100 GPUs",
+      "actual": null
+    },
+    {
+      "path": "projects[1->1].organization",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Automated neural network pruning toolkit with differentiable masks"
+    },
+    {
+      "path": "projects[1->1].skills[reference:0]",
+      "result": "missing",
+      "expected": "ImageNet",
+      "actual": null
+    },
+    {
+      "path": "projects[1->1].skills[reference:1]",
+      "result": "missing",
+      "expected": "PyTorch",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:15].name",
+      "result": "missing",
+      "expected": "Neural architecture search",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:16].name",
+      "result": "missing",
+      "expected": "model compression",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:17].name",
+      "result": "missing",
+      "expected": "efficient inference",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:18].name",
+      "result": "missing",
+      "expected": "multi-agent RL",
+      "actual": null
+    },
+    {
+      "path": "languages[prediction:0].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "English"
+    }
+  ],
+  "matching_review_required": false,
+  "matching_warnings": [],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 23,
+    "expected_facts": 0,
+    "predicted_facts": 23,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "work_experience[4->4].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "projects[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "projects[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[2->2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[3->3].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[4->4].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[5->5].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[6->6].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[7->7].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[8->8].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[9->9].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[10->10].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[11->11].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[12->12].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[13->13].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[14->14].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "languages[prediction:0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[3].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Built foundation model infrastructure serving 2M+ monthly API requests with 99.97% uptime",
+          "Raised $18M Series A led by Sequoia Capital, with participation from a16z and Founders Fund",
+          "Scaled engineering team from 3 to 28 across ML research, platform, and applied AI divisions",
+          "Developed proprietary inference optimization reducing latency by 73% compared to baseline"
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Designed sparse attention mechanism reducing transformer memory footprint by 4.2x",
+          "Co-authored paper accepted at NeurIPS 2022 (spotlight presentation, top 5% of submissions)"
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Developed reinforcement learning algorithms for multi-agent coordination",
+          "Published research at top-tier venues with significant academic impact",
+          "ICML 2022 main conference paper, cited 340+ times within two years",
+          "NeurIPS 2022 workshop paper on emergent communication protocols",
+          "Invited journal extension in JMLR (2023)"
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "Created on-device neural network compression pipeline deployed across 50M+ devices",
+          "Filed 2 patents on efficient model quantization techniques for edge inference"
+        ]
+      },
+      {
+        "path": "work_experience[4].details",
+        "content": [
+          "Implemented novel self-supervised learning framework for low-resource language modeling",
+          "Research integrated into Azure Cognitive Services, reducing training data requirements by 60%"
+        ]
+      },
+      {
+        "path": "projects[0].details",
+        "content": [
+          "Open-source library for high-performance LLM inference kernels",
+          "Achieved 2.8x speedup over baseline attention implementations on A100 GPUs",
+          "Adopted by 3 major AI labs, 8,500+ GitHub stars, 200+ contributors"
+        ]
+      },
+      {
+        "path": "projects[1].details",
+        "content": [
+          "Automated neural network pruning toolkit with differentiable masks",
+          "Reduced model size by 90% with less than 1% accuracy degradation on ImageNet",
+          "Featured in PyTorch ecosystem tools, 4,200+ GitHub stars"
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "Princeton, NJ",
+          "Thesis: Efficient Neural Architecture Search for Resource-Constrained Deployment",
+          "Advisor: Prof. Sanjeev Arora",
+          "NSF Graduate Research Fellowship, Siebel Scholar (Class of 2022)"
+        ]
+      },
+      {
+        "path": "education[1].details",
+        "content": [
+          "Istanbul, Türkiye",
+          "GPA: 3.97/4.00, Valedictorian",
+          "Fulbright Scholarship recipient for Graduate Studies"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "Welcome to RenderCV",
+            "text": "RenderCV reads a CV written in a YAML file, and generates a PDF with professional typography.\nEach section title is arbitrary.\nYou can choose any of the 9 entry types for each section.\nMarkdown syntax is supported everywhere. This is bold, italic, and link."
+          },
+          {
+            "source_pages": [],
+            "heading": "Publications",
+            "text": "Sparse Mixture-of-Experts at Scale: Efficient Routing for Trillion-Parameter Models July 2023\nJohn Doe, Sarah Williams, David Park\n10.1234/neurips.2023.1234 (NeurIPS 2023)\nNeural Architecture Search via Differentiable Pruning Dec 2022\nJames Liu, John Doe\n10.1234/neurips.2022.5678 (NeurIPS 2022, Spotlight)\nMulti-Agent Reinforcement Learning with Emergent Communication July 2022\nMaria Garcia, John Doe, Tom Anderson\n10.1234/icml.2022.9012 (ICML 2022)\nOn-Device Model Compression via Learned Quantization May 2021\nJohn Doe, Kevin Wu\n10.1234/iclr.2021.3456 (ICLR 2021, Best Paper Award)"
+          },
+          {
+            "source_pages": [],
+            "heading": "Selected Honors",
+            "text": "• MIT Technology Review 35 Under 35 Innovators (2024)\n• Forbes 30 Under 30 in Enterprise Technology (2024)\n• ACM Doctoral Dissertation Award Honorable Mention (2023)\n• Google PhD Fellowship in Machine Learning (2020 – 2023)\n• Fulbright Scholarship for Graduate Studies (2018)"
+          },
+          {
+            "source_pages": [],
+            "heading": "Patents",
+            "text": "1. Adaptive Quantization for Neural Network Inference on Edge Devices (US Patent 11,234,567)\n2. Dynamic Sparsity Patterns for Efficient Transformer Attention (US Patent 11,345,678)\n3. Hardware-Aware Neural Architecture Search Method (US Patent 11,456,789)"
+          },
+          {
+            "source_pages": [],
+            "heading": "Invited Talks",
+            "text": "4. Scaling Laws for Efficient Inference — Stanford HAI Symposium (2024)\n3. Building AI Infrastructure for the Next Decade — TechCrunch Disrupt (2024)\n2. From Research to Production: Lessons in ML Systems — NeurIPS Workshop (2023)\n1. Efficient Deep Learning: A Practitioner’s Perspective — Google Tech Talk (2022)"
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "RenderCV reads a CV written in a YAML file, and generates a PDF with professional typography."
+        ]
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Built foundation model infrastructure serving 2M+ monthly API requests with 99.97% uptime",
+          "Raised $18M Series A led by Sequoia Capital, with participation from a16z and Founders Fund",
+          "Scaled engineering team from 3 to 28 across ML research, platform, and applied AI divisions",
+          "Developed proprietary inference optimization reducing latency by 73% compared to baseline"
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Designed sparse attention mechanism reducing transformer memory footprint by 4.2x",
+          "Co-authored paper accepted at NeurIPS 2022 (spotlight presentation, top 5% of submissions)"
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Developed reinforcement learning algorithms for multi-agent coordination",
+          "Published research at top-tier venues with significant academic impact",
+          "ICML 2022 main conference paper, cited 340+ times within two years",
+          "NeurIPS 2022 workshop paper on emergent communication protocols",
+          "Invited journal extension in JMLR (2023)"
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "Created on-device neural network compression pipeline deployed across 50M+ devices",
+          "Filed 2 patents on efficient model quantization techniques for edge inference"
+        ]
+      },
+      {
+        "path": "work_experience[4].details",
+        "content": [
+          "Implemented novel self-supervised learning framework for low-resource language modeling",
+          "Research integrated into Azure Cognitive Services, reducing training data requirements by 60%"
+        ]
+      },
+      {
+        "path": "projects[0].details",
+        "content": [
+          "Achieved 2.8x speedup over baseline attention implementations on A100 GPUs",
+          "Adopted by 3 major AI labs, 8,500+ GitHub stars, 200+ contributors"
+        ]
+      },
+      {
+        "path": "projects[1].details",
+        "content": [
+          "Reduced model size by 90% with less than 1% accuracy degradation on ImageNet",
+          "Featured in PyTorch ecosystem tools, 4,200+ GitHub stars"
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "Thesis: Efficient Neural Architecture Search for Resource-Constrained Deployment",
+          "Advisor: Prof. Sanjeev Arora",
+          "NSF Graduate Research Fellowship, Siebel Scholar (Class of 2022)"
+        ]
+      },
+      {
+        "path": "education[1].details",
+        "content": [
+          "GPA: 3.97/4.00, Valedictorian",
+          "Fulbright Scholarship recipient for Graduate Studies"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [
+              1
+            ],
+            "heading": "Publications",
+            "text": "Sparse Mixture-of-Experts at Scale: Efficient Routing for Trillion-Parameter Models\nJohn Doe, Sarah Williams, David Park\n10.1234/neurips.2023.1234 (NeurIPS 2023)\nNeural Architecture Search via Differentiable Pruning\nJames Liu, John Doe\n10.1234/neurips.2022.5678 (NeurIPS 2022, Spotlight)\nMulti-Agent Reinforcement Learning with Emergent Communication\nMaria Garcia, John Doe, Tom Anderson\n10.1234/icml.2022.9012 (ICML 2022)\nOn-Device Model Compression via Learned Quantization\nJohn Doe, Kevin Wu\n10.1234/iclr.2021.3456 (ICLR 2021, Best Paper Award)"
+          },
+          {
+            "source_pages": [
+              1
+            ],
+            "heading": "Selected Honors",
+            "text": "MIT Technology Review 35 Under 35 Innovators (2024)\nForbes 30 Under 30 in Enterprise Technology (2024)\nACM Doctoral Dissertation Award Honorable Mention (2023)\nGoogle PhD Fellowship in Machine Learning (2020 – 2023)\nFulbright Scholarship for Graduate Studies (2018)"
+          },
+          {
+            "source_pages": [
+              1
+            ],
+            "heading": "Patents",
+            "text": "1. Adaptive Quantization for Neural Network Inference on Edge Devices (US Patent 11,234,567)\n2. Dynamic Sparsity Patterns for Efficient Transformer Attention (US Patent 11,345,678)\n3. Hardware-Aware Neural Architecture Search Method (US Patent 11,456,789)"
+          },
+          {
+            "source_pages": [
+              2
+            ],
+            "heading": "Invited Talks",
+            "text": "1. Efficient Deep Learning: A Practitioner’s Perspective – Google Tech Talk (2022)\n2. From Research to Production: Lessons in ML Systems – NeurIPS Workshop (2023)\n3. Building AI Infrastructure for the Next Decade – TechCrunch Disrupt (2024)\n4. Scaling Laws for Efficient Inference – Stanford HAI Symposium (2024)"
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
 }

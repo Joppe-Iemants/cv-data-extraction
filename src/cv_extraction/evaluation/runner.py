@@ -13,7 +13,7 @@ from ..storage import save_json
 from .scoring import CATEGORIES, COUNTS, evaluate, metrics
 from ..extraction.registry import STAGE_METHODS
 
-VERSION = "1.2"
+VERSION = "1.3"
 ROOT = Path(__file__).resolve().parents[3]
 
 def read_json(path):
@@ -38,6 +38,24 @@ def resolve_run(root, manifest, run_id):
     return saved if selected and saved in candidates else candidates[0]
 
 
+def repaired_prediction(attempt, attempt_report, stage_name):
+    if attempt_report.get("status") != "error" or stage_name is None:
+        return None
+    if not any(stage["name"] == stage_name and "validation error" in
+               (stage.get("error") or {}).get("message", "").casefold()
+               for stage in attempt_report.get("stages", [])):
+        return None
+    folder = attempt / "repair"
+    report_path = folder / "report.json"
+    prediction_path = folder / "extraction.json"
+    if not report_path.is_file() or not prediction_path.is_file():
+        return None
+    repair = read_json(report_path)
+    if repair.get("status") == "repaired" and repair.get("source_stage") == stage_name:
+        return prediction_path
+    return None
+
+
 def evaluate_run(root, run_id, overwrite=False, provenance_policy="empty"):
     manifest = read_json(root / "data/manifest.json")
     run_dir = resolve_run(root, manifest, run_id)
@@ -48,6 +66,8 @@ def evaluate_run(root, run_id, overwrite=False, provenance_policy="empty"):
         raise FileExistsError(f"{destination} already exists. Use --overwrite to replace it.")
     reports, references = [], {}
     catalog = manifest.get("references", {})
+    stage_name = next((stage["name"] for stage in reversed(config["stages"])
+                       if STAGE_METHODS.get(stage["method"], {}).get("output_kind") == "cv"), None)
     for document in config["inputs"]:
         cv_id = document["id"]
         entry = catalog.get(cv_id)
@@ -68,22 +88,20 @@ def evaluate_run(root, run_id, overwrite=False, provenance_policy="empty"):
                 "sha256": sha256(ref_path)})
         for repetition in range(1, config["repetitions"] + 1):
             attempt = run_dir / "documents" / cv_id / f"repeat_{repetition:03d}"
-            stage_names = [
-                stage["name"]
-                for stage in config["stages"]
-                if STAGE_METHODS.get(stage["method"], {}).get("output_kind") == "cv"
-            ]
             report = {"document_id": cv_id, "repetition": repetition, "overall": None}
             attempt_report = read_json(attempt / "report.json") if (attempt / "report.json").exists() else {}
-            prediction_path = attempt / stage_names[-1] / "extraction.json" if stage_names else None
+            repair_path = repaired_prediction(attempt, attempt_report, stage_name)
+            prediction_path = repair_path or (attempt / stage_name / "extraction.json" if stage_name else None)
             report["extraction_status"] = attempt_report.get("status", "incomplete")
-            if report["extraction_status"] not in {"completed", "success"}:
+            if repair_path is None and report["extraction_status"] not in {"completed", "success"}:
                 report["status"] = "extraction_failed" if attempt_report else "incomplete_attempt"
             elif prediction_path is None:
                 report["status"] = "no_structuring_stage"
             elif not prediction_path.exists():
                 report["status"] = "missing_output"
             else:
+                report["prediction_source"] = "repair" if repair_path else "original"
+                report["prediction_path"] = prediction_path.relative_to(root).as_posix()
                 report["prediction_sha256"] = sha256(prediction_path)
                 try:
                     raw = read_json(prediction_path)
@@ -120,6 +138,10 @@ def evaluate_run(root, run_id, overwrite=False, provenance_policy="empty"):
     summary = {"run_id": run_id, "attempt_count": len(reports),
                "status_counts": dict(Counter(report["status"] for report in reports)),
                "evaluated_attempts": sum(report["status"] == "evaluated" for report in reports),
+               "repaired_evaluated_attempts": sum(
+                   report["status"] == "evaluated" and report.get("prediction_source") == "repair"
+                   for report in reports
+               ),
                "scope": "structured_facts_only; free text requires manual review",
                "overall": metrics(totals), "categories": {k: metrics(v) for k, v in category_totals.items()}}
     save_json(destination / "config.json", settings)

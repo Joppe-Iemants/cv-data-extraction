@@ -1,0 +1,309 @@
+{
+  "personal_information": {
+    "source_pages": [
+      1
+    ],
+    "full_name": "Mia Evans",
+    "headline": "Cybersecurity professional with 10+ years across enterprises, MSPs, and outsourced operations. Focused on audits, vuln testing, secure design, and systems design.",
+    "emails": [
+      "evansmia279@hotmail.com"
+    ],
+    "phones": [
+      "+61 8 5550 2376"
+    ],
+    "location": null,
+    "weblinks": [
+      {
+        "url": "linkedin.com/in/evansmia279",
+        "platform": "linkedin"
+      }
+    ],
+    "details": [
+      "Conversant in Spanish."
+    ]
+  },
+  "summary": null,
+  "work_experience": [
+    {
+      "source_pages": [
+        1,
+        2
+      ],
+      "employer": "CyberCX",
+      "role": "Senior Security Engineer",
+      "client": null,
+      "dates": {
+        "start": "2019",
+        "end": "2023",
+        "duration": null
+      },
+      "location": "Melbourne, Sydney, Brisbane, Perth, and Canberra",
+      "details": [
+        "Lead CyberCX's security program, run audits, assessments, and design; partner across teams, coach juniors, and deliver broad security awareness training; manage outsourced firewall monitoring for timely detection and response; enforce policies and cut risk via periodic reviews."
+      ],
+      "skills": [
+        "Firewalls",
+        "IDS/IPS",
+        "Routing",
+        "OS",
+        "dedicated cyber tools",
+        "security review",
+        "vulnerability scan",
+        "secure design",
+        "system design",
+        "stakeholder influence",
+        "presentations"
+      ]
+    },
+    {
+      "source_pages": [
+        1,
+        2
+      ],
+      "employer": "Sense of Security",
+      "role": "Security Team Lead",
+      "client": null,
+      "dates": {
+        "start": "2016",
+        "end": "2019",
+        "duration": null
+      },
+      "location": null,
+      "details": [
+        "Oversaw cyber programs spanning advanced network reviews, platform upgrades, and forensic workflows; coordinated with layered vendors and agencies for secure ops; upheld availability targets in line with standards."
+      ],
+      "skills": [
+        "network security reviews",
+        "forensics work",
+        "advisory services",
+        "ISO 27001",
+        "DR plan"
+      ]
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "employer": "Brennan IT Pty Ltd",
+      "role": "Security Advisor",
+      "client": null,
+      "dates": {
+        "start": "2014",
+        "end": "2016",
+        "duration": null
+      },
+      "location": "NSW and VIC",
+      "details": [
+        "Managed security offerings at Brennan IT, spanning device monitoring, assessments, and advisory; maintained and upgraded back-end platforms and complex firewalls; provided client consulting and kept servers optimised."
+      ],
+      "skills": [
+        "end-to-end managed security",
+        "device monitoring",
+        "assessments",
+        "advisory",
+        "back-end platforms",
+        "complex firewalls"
+      ]
+    },
+    {
+      "source_pages": [
+        3
+      ],
+      "employer": "Transurban",
+      "role": "Systems Security Analyst",
+      "client": null,
+      "dates": {
+        "start": "2011",
+        "end": "2013",
+        "duration": null
+      },
+      "location": "Australia, the US, and Canada",
+      "details": [
+        "Core contributor on the Transurban security team, coordinating audits, assessments, and security projects; helped deploy upgraded controls, mentored staff, and led awareness training; selected external firewall services to enable round-the-clock monitoring."
+      ],
+      "skills": [
+        "audits",
+        "assessments",
+        "security projects",
+        "deployed upgraded controls",
+        "mentored staff",
+        "awareness training",
+        "external firewall services",
+        "round-the-clock monitoring"
+      ]
+    }
+  ],
+  "projects": [],
+  "education": [
+    {
+      "source_pages": [
+        4
+      ],
+      "institution": "Edith Cowan University",
+      "qualification": "Bachelor of Science (Computer & Security) (HON)",
+      "dates": null,
+      "details": []
+    }
+  ],
+  "skills": [
+    {
+      "source_pages": [
+        1
+      ],
+      "name": "Firewalls",
+      "proficiency": null,
+      "details": [
+        "Palo Alto, pfSense, Fortinet, Juniper, SonicWall, Check Point, iptables, ipfw, pf, etc."
+      ]
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "name": "Threat detection",
+      "proficiency": null,
+      "details": [
+        "UEBA, IDS, Suricata, Zeek, Tripwire"
+      ]
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "name": "Routing",
+      "proficiency": null,
+      "details": [
+        "IPv6, 802.1X, Wi-Fi LAN, BGP, OSPF, iKEv2, TLS, GRE, IPsec, PSK, EAP, etc."
+      ]
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "name": "OS",
+      "proficiency": null,
+      "details": [
+        "Windows Server, Linux, AIX, macOS"
+      ]
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "name": "Telemetry",
+      "proficiency": null,
+      "details": [
+        "NMS, Icinga, Cacti"
+      ]
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "name": "IAM",
+      "proficiency": null,
+      "details": [
+        "Duo MFA, YubiKey, SAML, SSO"
+      ]
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "name": "Languages",
+      "proficiency": null,
+      "details": [
+        "Spanish"
+      ]
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "name": "Devices",
+      "proficiency": null,
+      "details": [
+        "HP, HPE blades, Cisco NX-OS, F5 BIG-IP"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "source_pages": [
+        1
+      ],
+      "name": "Spanish",
+      "proficiency": null,
+      "details": [
+        "Conversant"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "source_pages": [
+        4
+      ],
+      "name": "GIAC Certified Incident Handler (GCIH)",
+      "issuer": null,
+      "date": null,
+      "details": [
+        "Achieved exam scores of 97% and 99%"
+      ]
+    },
+    {
+      "source_pages": [
+        4
+      ],
+      "name": "COBIT 5 Foundation",
+      "issuer": null,
+      "date": null,
+      "details": []
+    }
+  ],
+  "training": [],
+  "additional_sections": [
+    {
+      "source_pages": [
+        1
+      ],
+      "heading": "KEY ACHIEVEMENTS",
+      "text": "Built an end-to-end security program at CyberCX, cutting risk exposure ~29% and deploying a UEBA platform.\nReduced exposure at Transurban by rolling out an IR playbook and training, protecting IP and privacy at multi-billion scale.\nCut audit scope at Transurban, improving risk ratings and contributing to share price gains.\nSecured provider terms and deployed caching proxies, yielding as much as 37% lower bandwidth spend."
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "heading": "CAREER SUMMARY",
+      "text": "CyberCX Senior Security Engineer 2019 – 2023\nSense of Security Security Team Lead 2016 – 2019\nBrennan IT Pty Ltd Security Advisor 2014 – 2016\nTransurban Systems Security Analyst 2011– 2013"
+    },
+    {
+      "source_pages": [
+        4
+      ],
+      "heading": "TERTIARY EDUCATION",
+      "text": "Edith Cowan University Bachelor of Science (Computer & Security) (HON)"
+    },
+    {
+      "source_pages": [
+        4
+      ],
+      "heading": "FURTHER PROFESSIONAL DEVELOPMENT",
+      "text": "GIAC Certified Incident Handler (GCIH) Achieved exam scores of 97% and 99%\nCOBIT 5 Foundation"
+    },
+    {
+      "source_pages": [
+        4
+      ],
+      "heading": "TECHNICAL PROFICIENCY",
+      "text": "Firewalls: Palo Alto, pfSense, Fortinet, Juniper, SonicWall, Check Point, iptables, ipfw, pf, etc.\nThreat detection: UEBA, IDS, Suricata, Zeek, Tripwire\nRouting: IPv6, 802.1X, Wi-Fi LAN, BGP, OSPF, iKEv2, TLS, GRE, IPsec, PSK, EAP, etc.\nOS: Windows Server, Linux, AIX, macOS\nTelemetry: NMS, Icinga, Cacti\nIAM: Duo MFA, YubiKey, SAML, SSO\nLanguages: Python, PowerShell, PHP, Perl, KQL, SQL, C, Bash\nDevices: HP, HPE blades, Cisco NX-OS, F5 BIG-IP"
+    },
+    {
+      "source_pages": [
+        4
+      ],
+      "heading": "REFERENCES",
+      "text": "Referees available upon request"
+    }
+  ]
+}

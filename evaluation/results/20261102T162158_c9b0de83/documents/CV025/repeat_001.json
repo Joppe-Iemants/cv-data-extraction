@@ -1,7 +1,996 @@
 {
   "document_id": "CV025",
   "repetition": 1,
-  "overall": null,
+  "overall": {
+    "correct": 126,
+    "missing": 15,
+    "incorrect": 3,
+    "unexpected": 9,
+    "expected_facts": 144,
+    "predicted_facts": 138,
+    "precision": 0.9130434782608695,
+    "recall": 0.875,
+    "f1": 0.8936170212765957
+  },
   "extraction_status": "error",
-  "status": "extraction_failed"
+  "prediction_source": "repair",
+  "prediction_path": "data/archived_runs/20261102T162158_c9b0de83/documents/CV025/repeat_001/repair/extraction.json",
+  "prediction_sha256": "ea75fe1e8788c03b54223e0953ea4db16bf5eb7fe5813575aead88ec9f6e0507",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 6,
+      "missing": 0,
+      "incorrect": 1,
+      "unexpected": 0,
+      "expected_facts": 7,
+      "predicted_facts": 7,
+      "precision": 0.8571428571428571,
+      "recall": 0.8571428571428571,
+      "f1": 0.8571428571428571
+    },
+    "work_experience": {
+      "correct": 35,
+      "missing": 3,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 38,
+      "predicted_facts": 35,
+      "precision": 1.0,
+      "recall": 0.9210526315789473,
+      "f1": 0.958904109589041
+    },
+    "projects": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "education": {
+      "correct": 6,
+      "missing": 0,
+      "incorrect": 2,
+      "unexpected": 0,
+      "expected_facts": 8,
+      "predicted_facts": 8,
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1": 0.75
+    },
+    "skills": {
+      "correct": 53,
+      "missing": 12,
+      "incorrect": 0,
+      "unexpected": 9,
+      "expected_facts": 65,
+      "predicted_facts": 62,
+      "precision": 0.8548387096774194,
+      "recall": 0.8153846153846154,
+      "f1": 0.8346456692913385
+    },
+    "languages": {
+      "correct": 4,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 4,
+      "predicted_facts": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "certifications": {
+      "correct": 22,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 22,
+      "predicted_facts": 22,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "training": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  },
+  "differences": [
+    {
+      "path": "personal_information.location",
+      "result": "incorrect",
+      "expected": "Bistupur, Jamshedpur 831001",
+      "actual": "Bistapur, Jamshedpur 831001"
+    },
+    {
+      "path": "work_experience[4->4].skills[reference:0]",
+      "result": "missing",
+      "expected": "SAP- PM/PS",
+      "actual": null
+    },
+    {
+      "path": "work_experience[6->6].skills[reference:0]",
+      "result": "missing",
+      "expected": "VFDs",
+      "actual": null
+    },
+    {
+      "path": "work_experience[6->6].skills[reference:1]",
+      "result": "missing",
+      "expected": "PLCs",
+      "actual": null
+    },
+    {
+      "path": "education[1->0].qualification",
+      "result": "incorrect",
+      "expected": "B.Tech in Electrical Engineering",
+      "actual": "B.Tech in Electrical Engineering – CGPA 7.86/10"
+    },
+    {
+      "path": "education[0->1].institution",
+      "result": "incorrect",
+      "expected": "NICMAR, Pune (Distance Learning)",
+      "actual": "NICMAR, Pune"
+    },
+    {
+      "path": "skills[reference:1].name",
+      "result": "missing",
+      "expected": "Waterfall",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:2].name",
+      "result": "missing",
+      "expected": "Spiral",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:3].name",
+      "result": "missing",
+      "expected": "Evolutionary",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:4].name",
+      "result": "missing",
+      "expected": "Agile",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:5].name",
+      "result": "missing",
+      "expected": "Hybrid",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:6].name",
+      "result": "missing",
+      "expected": "End-to-end project lifecycle from concept, design, contracts, build, start-up and handover",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:8].name",
+      "result": "missing",
+      "expected": "Contract oversight, familiar with FIDIC contracts",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:9].name",
+      "result": "missing",
+      "expected": "Office 365",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:10].name",
+      "result": "missing",
+      "expected": "AutoCAD",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:11].name",
+      "result": "missing",
+      "expected": "Revit",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:23].name",
+      "result": "missing",
+      "expected": "Knowledge and understanding of Civil basic Building design and Structural analysis, Cost estimation, HVAC design",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:26].name",
+      "result": "missing",
+      "expected": "Vendor negotiations",
+      "actual": null
+    },
+    {
+      "path": "skills[prediction:1].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Delivery frameworks"
+    },
+    {
+      "path": "skills[prediction:2].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "End-to-end project lifecycle"
+    },
+    {
+      "path": "skills[prediction:4].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Contract oversight"
+    },
+    {
+      "path": "skills[prediction:5].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Tool proficiency"
+    },
+    {
+      "path": "skills[prediction:6].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Knowledge and understanding of use of AutoCAD and Revit software"
+    },
+    {
+      "path": "skills[prediction:18].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Knowledge and understanding of Civil basic Building design and Structural analysis"
+    },
+    {
+      "path": "skills[prediction:19].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Cost estimation"
+    },
+    {
+      "path": "skills[prediction:20].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "HVAC design"
+    },
+    {
+      "path": "skills[prediction:54].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Dispute resolution"
+    }
+  ],
+  "matching_review_required": true,
+  "matching_warnings": [
+    {
+      "path": "education",
+      "reference_index": 1,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "education",
+      "reference_index": 0,
+      "prediction_index": 1,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "skills",
+      "reference_index": 17,
+      "prediction_index": 12,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    }
+  ],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 82,
+    "expected_facts": 0,
+    "predicted_facts": 82,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "work_experience[4->4].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[5->5].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[6->6].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[1->0].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "education[0->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[7->3].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[12->7].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[13->8].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[14->9].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[15->10].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[16->11].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[17->12].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[18->13].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[19->14].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[20->15].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[21->16].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[22->17].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[24->21].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[25->22].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[27->23].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[28->24].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[29->25].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[30->26].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[31->27].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[32->28].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[33->29].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[34->30].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[35->31].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[36->32].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[37->33].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[38->34].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[39->35].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[40->36].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[41->37].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[42->38].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[43->39].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[44->40].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[45->41].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[46->42].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[47->43].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[48->44].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[49->45].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[50->46].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[51->47].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[52->48].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[53->49].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[54->50].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[55->51].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[64->52].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[56->53].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[57->55].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[58->56].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[59->57].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[60->58].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[61->59].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[62->60].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[63->61].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[prediction:1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[prediction:2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[prediction:4].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[prediction:5].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[prediction:6].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[prediction:18].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[prediction:19].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[prediction:20].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[prediction:54].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "languages[0->0].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "languages[1->1].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "languages[2->2].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "languages[3->3].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "certifications[0->0].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "certifications[1->1].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "certifications[2->2].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "certifications[3->3].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "certifications[4->4].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "certifications[5->5].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "certifications[6->6].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "certifications[7->7].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "certifications[8->8].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "certifications[9->9].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "certifications[10->10].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "summary",
+        "content": "PRINCE2 with Six Sigma Black Belt; Project and Energy Lead; PGDPM; B.Tech Electrical; 18+ years across projects, maintenance, OpEx, plant upkeep, and energy saving. Experience spans steel, cement, and food manufacturing. Directed and supported multi-crore capex initiatives. Core principles: Integrity, Commitment, Passion, Teamwork, Speed."
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Led design for 39kton food plant in Gamharia, Value: ₹ 265 Cr",
+          "Directed 4kton extrusion line at Adityapur, Value: ₹ 9 Cr",
+          "Managed Hammer Mill, Packer, roofing, fire alarm and more, Value: ₹ 650 lakh",
+          "Oversaw LPG system (75T, 468kg/hr.) for boiler, civil works (₹ 4.8 Cr), rooftop solar design (₹ 8.2 Cr), and atta line (₹ 4.9 Cr)",
+          "Ran pavement jobs, fuel automation and more (₹ 4.9 Cr), PFD line design, and madua (ragi) flour line",
+          "Delivered 1,36,735 litres soya oil tank and transfer system, plus plant upgrades (₹ 4.9 Cr)",
+          "Steered cross-team delivery end-to-end, meeting quality, budget, and timeline in a matrix setup."
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Raised plant availability from 84% to 92%",
+          "Cut downtime by 8%.",
+          "Boosted capacity 30% in 2 years with zero CAPEX via OpEx.",
+          "Lowered energy spend 74% and saved ₹ 36 crore in 2 years through efficiency, OpEx, kaizen, and select investments"
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Headed E&I for install and start-up of 2.7 MTPA integrated cement plant from mine, crusher, raw mill, kiln, cement mill, packing, utilities (Substation 132Kv, compressor, chilled water/management, coal handling), E&I scope: ₹ 210 Cr.",
+          "Completed plant ramp-up successfully.",
+          "Created WIs, JHAs, and maintenance plans for I&C.",
+          "Launched safety programs, JSA, LOTO, and electrical standards."
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "Built WIs, JHAs, and I&C maintenance plans.",
+          "Streamlined spares inventory.",
+          "Cut breakdowns by 19%",
+          "Conducted a successful BEE energy audit."
+        ]
+      },
+      {
+        "path": "work_experience[4].details",
+        "content": [
+          "Directed E&I install and start-up of 9 cement rail wagon loaders, truck loaders, and packers.",
+          "Led E&I installation in 31MW CPP, switchgear (160KV/6.6KV, 24.2 MVA & 7.5Kv/415V, 13MVA)",
+          "Implemented WCM, IEC, EHS, NFPA 70Es and administered SAP- PM/PS.",
+          "Reduced SEC from 2.0kwh/ton to 0.9kwh/ton over 3 years.",
+          "Shrank section downtime from 1722 to 166 hours in 3 years."
+        ]
+      },
+      {
+        "path": "work_experience[5].details",
+        "content": [
+          "Launched focused improvement",
+          "Deployed a maintenance system for EOT cranes, motors, panels, and cold-drawn ACSR equipment"
+        ]
+      },
+      {
+        "path": "work_experience[6].details",
+        "content": [
+          "Helped cut breakdowns by 2% in 11 months by improving care of motors, panels, VFDs, and PLCs",
+          "Supported E&I install and start-up of the CRM pickling line and 33kV grid feeders",
+          "Started continual improvement projects in the domain."
+        ]
+      },
+      {
+        "path": "education[1].details",
+        "content": [
+          "CGPA 7.86/10"
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "PRINCE2 with Six Sigma Black Belt; Project and Energy Lead; PGDPM; B.Tech Electrical; 18+ years across projects, maintenance, OpEx, plant upkeep, and energy saving. Experience spans steel, cement, and food manufacturing. Directed and supported multi-crore capex initiatives. Core principles: Integrity, Commitment, Passion, Teamwork, Speed."
+        ]
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Led design for 39kton food plant in Gamharia, Value: ₹ 265 Cr",
+          "Directed 4kton extrusion line at Adityapur, Value: ₹ 9 Cr",
+          "Managed Hammer Mill, Packer, roofing, fire alarm and more, Value: ₹ 650 lakh",
+          "Oversaw LPG system (75T, 468kg/hr) for boiler, civil works (₹ 4.8 Cr), rooftop solar design (₹ 8.2 Cr), and atta line (₹ 4.9 Cr)",
+          "Ran pavement jobs, fuel automation and more (₹ 4.9 Cr), PFD line design, and madua (ragi) flour line",
+          "Delivered 1,36,735 litres soya tank and transfer system, plus plant upgrades (₹ 4.9 Cr)",
+          "Steered cross-team delivery end-to-end, meeting quality, budget, and timeline in a matrix setup."
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Raised plant availability from 84% to 92%",
+          "Cut downtime by 8%",
+          "Boosted capacity 30% in 2 years with zero CAPEX via OpEx.",
+          "Lowered energy spend 74% and saved ₹ 36 crore in 2 years through efficiency, OpEx, kaizen, and select investments"
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Headed E&I for install and start-up of 2.7 MTPA integrated cement plant from mine, crusher, raw mill, kiln, cement mill, packing, utilities (Substation 132Kv, compressor, chilled water/management, coal handling), E&I scope: ₹ 210 Cr.",
+          "Completed plant ramp-up successfully.",
+          "Created WIs, JHAs, and maintenance plans for I&C.",
+          "Launched safety programs, JSA, LOTO, and electrical standards."
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "Built WIs, JHAs, and I&C maintenance plans.",
+          "Streamlined spares inventory.",
+          "Cut breakdowns by 19%",
+          "Conducted a successful BEE energy audit."
+        ]
+      },
+      {
+        "path": "work_experience[4].details",
+        "content": [
+          "Directed E&I install and start-up of 9 cement rail wagon loaders, truck loaders, and packers.",
+          "Led E&I installation in 31MW CPP, switchgear (160KV/6.6KV, 24.2 MVA & 7.5Kv/415V, 13MVA)",
+          "Implemented WCM, IEC, EHS, NFPA 70Es and administered SAP- PM/PS.",
+          "Reduced SEC from 2.0kWh/ton to 0.9kWh/ton over 3 years.",
+          "Shrank section downtime from 1722 to 166 hours in 3 years."
+        ]
+      },
+      {
+        "path": "work_experience[5].details",
+        "content": [
+          "Launched focused improvement",
+          "Deployed a maintenance system for EOT cranes, motors, panels, and cold-drawn ACSR equipment"
+        ]
+      },
+      {
+        "path": "work_experience[6].details",
+        "content": [
+          "Helped cut breakdowns by 2% in 11 months by improving care of motors, panels, VFDs, and PLCs",
+          "Supported E&I install and start-up of the CRM pickling line and 33kV grid feeders",
+          "Started continual improvement projects in the domain."
+        ]
+      },
+      {
+        "path": "skills[1].details",
+        "content": [
+          "Waterfall, Spiral, Evolutionary, Agile, Hybrid"
+        ]
+      },
+      {
+        "path": "skills[2].details",
+        "content": [
+          "from concept, design, contracts, build, start-up and handover"
+        ]
+      },
+      {
+        "path": "skills[4].details",
+        "content": [
+          "familiar with FIDIC contracts"
+        ]
+      },
+      {
+        "path": "skills[5].details",
+        "content": [
+          "Office 365 etc."
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
 }

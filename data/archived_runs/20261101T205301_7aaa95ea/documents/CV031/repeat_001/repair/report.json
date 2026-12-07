@@ -1,0 +1,9 @@
+{
+  "source_stage": "structure_cv",
+  "status": "repaired",
+  "changes": {
+    "removed_zero_page_reference": 29,
+    "normalized_null_details": 5,
+    "joined_section_text": 6
+  }
+}

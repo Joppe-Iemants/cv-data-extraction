@@ -1,0 +1,383 @@
+{
+  "personal_information": {
+    "source_pages": [
+      1
+    ],
+    "full_name": "MAJID AL SUWAIDI",
+    "headline": "IT professional with 7+ years in site administration, e-learning, and academic office roles.",
+    "emails": [
+      "alsuwaidimajid621@icloud.com"
+    ],
+    "phones": [
+      "+971 55 804 571"
+    ],
+    "location": "Dubai",
+    "weblinks": [
+      {
+        "url": "https://www.linkedin.com/in/majid-al-suwaidi",
+        "platform": "LinkedIn"
+      }
+    ],
+    "details": [
+      "IT professional with 7+ years in site administration, e-learning, and academic office roles. Duties cover publishing content, building and maintaining pages, and administering Plesk (mail, backups, etc.). I also oversee the ERP and LMS, including virtual classes, e-exams, admin accounts, training, and exam uploads. I also instruct courses like Intro to CS, Modeling, and Simulation."
+    ]
+  },
+  "summary": null,
+  "work_experience": [
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "EMIRCOM, UAE",
+      "role": "HYBRID CONTRACT",
+      "client": null,
+      "dates": {
+        "start": "2022",
+        "end": "Present",
+        "duration": null
+      },
+      "location": "UAE",
+      "details": [
+        "Built a corporate site with Drupal.",
+        "Deployed Canvas and configured it on the firm's server."
+      ],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "DUBAI POLICE ACADEMY, UAE",
+      "role": "ASSISTANT HEAD OF ICT AND LMS LEAD",
+      "client": null,
+      "dates": {
+        "start": "2022",
+        "end": "Present",
+        "duration": null
+      },
+      "location": "UAE",
+      "details": [
+        "Monitor staff progress.",
+        "Oversight of Canvas and training platform",
+        "Site administration and training on IMAP use.",
+        "Guided faculty to use and connect their official email to ORCID."
+      ],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "DUBAI PHARMACY COLLEGE, UAE",
+      "role": "IT SUPPORT",
+      "client": null,
+      "dates": {
+        "start": "2022",
+        "end": "2022",
+        "duration": null
+      },
+      "location": "UAE",
+      "details": [
+        "Administered the site and trained faculty on the instructor portal.",
+        "E-learning (managed Canvas platform).",
+        "Provided technical help for the college journal, its website, and editorial unit.",
+        "Taught CS courses to Pharmacy students",
+        "Trained faculty to use and connect official email with ORCID"
+      ],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "SKYLINE UNIVERSITY COLLEGE, UAE",
+      "role": "IT SUPPORT",
+      "client": null,
+      "dates": {
+        "start": "2019",
+        "end": "2021",
+        "duration": null
+      },
+      "location": "UAE",
+      "details": [
+        "E-learning (trained staff and students on Canvas; managed platform)"
+      ],
+      "skills": []
+    }
+  ],
+  "projects": [],
+  "education": [
+    {
+      "source_pages": [
+        2
+      ],
+      "institution": "AJMAN UNIVERSITY, UAE",
+      "qualification": "MSc., INFORMATION SYSTEMS",
+      "dates": {
+        "start": "2016",
+        "end": "2018",
+        "duration": null
+      },
+      "details": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "institution": "AJMAN UNIVERSITY, UAE",
+      "qualification": "BSc., COMPUTER SCIENCE",
+      "dates": {
+        "start": "2012",
+        "end": "2016",
+        "duration": null
+      },
+      "details": []
+    }
+  ],
+  "skills": [
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "Robust analysis ability",
+      "proficiency": null,
+      "details": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "workplace problem-solving skills",
+      "proficiency": null,
+      "details": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "Practical grasp of OS, software, and coding",
+      "proficiency": null,
+      "details": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "Outstanding troubleshooting and reasoning skills",
+      "proficiency": null,
+      "details": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "High attention to detail",
+      "proficiency": null,
+      "details": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "Skilled in organizing, time, and prioritization",
+      "proficiency": null,
+      "details": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "Education focused",
+      "proficiency": null,
+      "details": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "Analytical mindset to diagnose issues, find root causes, and deliver effective fixes",
+      "proficiency": null,
+      "details": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "Inventive troubleshooting to create workarounds or short-term fixes when instant solutions are unavailable",
+      "proficiency": null,
+      "details": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "Efficient diagnostic skills",
+      "proficiency": null,
+      "details": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "Clear communication abilities, covering speaking, writing, and active listening",
+      "proficiency": null,
+      "details": []
+    }
+  ],
+  "languages": [
+    {
+      "source_pages": [
+        3
+      ],
+      "name": "Arabic",
+      "proficiency": {
+        "text": "native",
+        "type": null,
+        "value": null,
+        "maximum": null
+      },
+      "details": []
+    },
+    {
+      "source_pages": [
+        3
+      ],
+      "name": "English",
+      "proficiency": {
+        "text": "fluent writing and speaking",
+        "type": null,
+        "value": null,
+        "maximum": null
+      },
+      "details": []
+    }
+  ],
+  "certifications": [
+    {
+      "source_pages": [
+        3
+      ],
+      "name": "Cisco CCNA",
+      "issuer": null,
+      "date": null,
+      "details": []
+    },
+    {
+      "source_pages": [
+        3
+      ],
+      "name": "SAP TERP10",
+      "issuer": null,
+      "date": null,
+      "details": []
+    },
+    {
+      "source_pages": [
+        3
+      ],
+      "name": "CIW Web Design",
+      "issuer": null,
+      "date": null,
+      "details": []
+    },
+    {
+      "source_pages": [
+        3
+      ],
+      "name": "Office Management Certificate",
+      "issuer": null,
+      "date": null,
+      "details": []
+    },
+    {
+      "source_pages": [
+        3
+      ],
+      "name": "QuickBooks ProAdvisor",
+      "issuer": null,
+      "date": null,
+      "details": []
+    },
+    {
+      "source_pages": [
+        3
+      ],
+      "name": "Online Teaching Certificate",
+      "issuer": "Coursera",
+      "date": null,
+      "details": []
+    }
+  ],
+  "training": [
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "training in the use of the Canvas system",
+      "provider": "Dubai Pharmacy College",
+      "dates": {
+        "start": "2022",
+        "end": "2022",
+        "duration": null
+      },
+      "details": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "training on the use of the Canvas system",
+      "provider": "Skyline University College",
+      "dates": {
+        "start": "2019",
+        "end": "2021",
+        "duration": null
+      },
+      "details": []
+    }
+  ],
+  "additional_sections": [
+    {
+      "source_pages": [
+        2
+      ],
+      "heading": "PUBLICATIONS",
+      "text": "Distributed Systems Review ICCCEE19"
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "heading": "TRAINING COURSES OFFERED",
+      "text": "training in the use of the Canvas system - Dubai Pharmacy College\ntraining on the use of the Canvas system - Skyline University College"
+    },
+    {
+      "source_pages": [
+        3
+      ],
+      "heading": "WORKSHOPS AND CONFERENCES",
+      "text": "Modern Database Query Optimization at University of Sharjah.\nEfficient Resource Allocation Methods\nNovel Approaches to Network Security\nScalable Machine Learning Frameworks"
+    },
+    {
+      "source_pages": [
+        3
+      ],
+      "heading": "CERTIFICATES",
+      "text": "Cisco CCNA\nSAP TERP10\nCIW Web Design\nOffice Management Certificate\nQuickBooks ProAdvisor\nOnline Teaching Certificate, Coursera"
+    },
+    {
+      "source_pages": [
+        3
+      ],
+      "heading": "SOFTWARE",
+      "text": "Windows 7, 8, 10, 11, and Fedora.\nGoogle Workspace\nPHP, XSL, XML\nDrupal."
+    },
+    {
+      "source_pages": [
+        3
+      ],
+      "heading": "LANGUAGES",
+      "text": "Arabic (native).\nEnglish (fluent writing and speaking)."
+    }
+  ]
+}

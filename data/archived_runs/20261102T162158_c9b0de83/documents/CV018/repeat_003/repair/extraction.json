@@ -1,0 +1,259 @@
+{
+  "personal_information": {
+    "source_pages": [
+      1
+    ],
+    "full_name": "Doruk Çetin",
+    "headline": null,
+    "emails": [
+      "dce tin@ethz.ch"
+    ],
+    "phones": [],
+    "location": null,
+    "weblinks": [
+      {
+        "url": "dce tin.me",
+        "platform": "null"
+      },
+      {
+        "url": "github.com/dce tin",
+        "platform": "null"
+      }
+    ],
+    "details": []
+  },
+  "summary": null,
+  "work_experience": [
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "ETH Zurich",
+      "role": "Student Research Assistant at Data Analytics Lab",
+      "client": null,
+      "dates": {
+        "start": "Summer 2019",
+        "end": null,
+        "duration": null
+      },
+      "location": "Zurich, CH",
+      "details": [
+        "Interpretability in adversarial word embeddings for text",
+        "Adapted the codebase for adversarial attacks on embeddings, conducted qualitative and quantitative analyses, worked on adversarial text generation via embedding projection"
+      ],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "Imperial College London",
+      "role": "Research Intern at Intelligent Behaviour Understanding Group (iBUG)",
+      "client": null,
+      "dates": {
+        "start": "Summer 2017",
+        "end": null,
+        "duration": null
+      },
+      "location": "London, UK",
+      "details": [
+        "A novel audiovisual dataset for normal, whispered and silent speech",
+        "Created tools for data collection and analysis, analysed the collected data, implemented fixes, worked on the reimplementation of the existing network in a different library"
+      ],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "École Polytechnique Fédérale de Lausanne",
+      "role": "Research Intern at Data Intensive Applications and Systems Laboratory (DIAS)",
+      "client": null,
+      "dates": {
+        "start": "Summer 2016",
+        "end": null,
+        "duration": null
+      },
+      "location": "Lausanne, CH",
+      "details": [
+        "Microarchitectural analysis of OLAP database systems",
+        "Examined the changes in microarchitectural utilization of different column-oriented database systems on distinct workloads"
+      ],
+      "skills": []
+    }
+  ],
+  "projects": [
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "eth-cs-notes",
+      "organization": null,
+      "client": null,
+      "role": "Lecture notes/cheatsheets for Master's in CS",
+      "dates": {
+        "start": "2019",
+        "end": null,
+        "duration": null
+      },
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "bert-adv-embed",
+      "organization": null,
+      "client": null,
+      "role": "Adversarial perturbations on BERT word embeddings",
+      "dates": {
+        "start": "2019",
+        "end": null,
+        "duration": null
+      },
+      "details": [],
+      "skills": []
+    }
+  ],
+  "education": [
+    {
+      "source_pages": [
+        1
+      ],
+      "institution": "ETH Zurich",
+      "qualification": "M.S. in Computer Science",
+      "dates": {
+        "start": "2018",
+        "end": "2020",
+        "duration": "2018-2020"
+      },
+      "details": [
+        "Thesis: \"Learning in-the-wild Temporal 3D Pose Estimation from MoCap Data\""
+      ]
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "institution": "Middle East Technical University",
+      "qualification": "B.S. in Computer Engineering",
+      "dates": {
+        "start": "2013",
+        "end": "2018",
+        "duration": "2013-2018"
+      },
+      "details": [
+        "Thesis: \"AlgoTrade: A web-based algorithmic trading and backtesting framework\"",
+        "GPA: 3.96/4.00 (ranked 2nd/190 in the dept.)"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "Programming",
+      "proficiency": null,
+      "details": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "M. Learning",
+      "proficiency": null,
+      "details": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "Tools/Techs",
+      "proficiency": null,
+      "details": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "Web",
+      "proficiency": null,
+      "details": []
+    }
+  ],
+  "languages": [
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "English",
+      "proficiency": {
+        "text": "Proficient",
+        "type": null,
+        "value": null,
+        "maximum": null
+      },
+      "details": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "Turkish",
+      "proficiency": {
+        "text": "Mother tongue, native speaker",
+        "type": null,
+        "value": null,
+        "maximum": null
+      },
+      "details": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "name": "Spanish",
+      "proficiency": {
+        "text": "Conversational, CEFR level: A1-A2",
+        "type": null,
+        "value": null,
+        "maximum": null
+      },
+      "details": []
+    }
+  ],
+  "certifications": [],
+  "training": [],
+  "additional_sections": [
+    {
+      "source_pages": [
+        1
+      ],
+      "heading": "TEACHING",
+      "text": "Student Teaching Assistant at Middle East Technical University\nProgramming Language Concepts (CENG 242)\nSpring 2018\nStudent Teaching Assistant at Middle East Technical University\nIntroduction to C Programming (CENG 230)\nFall 2016"
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "heading": "SCHOLARSHIPS AND AWARDS",
+      "text": "ETH Zurich Direct Doctorate Scholarship\n2018-2020\n3rd place in METU Ceng Demo Day 2018, final year project exhibition of the department\n2018\nErasmus+ Traineeship Scholarship\n2017\nSummer@EPFL Scholarship\n2016\nMETU Development Foundation Scholarship for Outstanding Success\n2013-2018\nMerit based Prime Ministry Scholarship\n2013-2018\nIbank Altın Gençler Award and mobility grant\n2013\nRanked 4th among 1.9 million participants nationwide in Undergraduate Placement Examination (LYS)\n2013"
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "heading": "VOLUNTEERING & MENTORING",
+      "text": "Career Mentor at Crossing Paths\nHelping undergraduate students on their career goals, also took part in their Career Chats program\n2017-Current\nMaster Helper at ETH VIS Welcome Day 2019\nMentored newcomer Master students, gave a campus tour and aided them in Study Planning Workshop\nFall 2019\nC Programming Language Tutor at IEEE METU Student Branch\nAn introduction to programming and a tutorial for the school courses for non-CS students\nFall 2016\nOfficial Turkish localization of the video game Human Resource Machine\nA puzzle game by Tomorrow Corporation, simulating a simple computer in an office environment\nWinter 2015"
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "heading": "PUBLICATIONS",
+      "text": "S. Petridis, J. Shen, D. Çetin, and M. Pantic, \"Visual-Only Recognition of Normal, Whispered and Silent Speech\", in 2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Apr. 2018, pp. 6219-6223."
+    }
+  ]
+}

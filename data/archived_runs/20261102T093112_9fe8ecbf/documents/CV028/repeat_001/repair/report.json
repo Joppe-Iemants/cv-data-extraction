@@ -1,0 +1,8 @@
+{
+  "source_stage": "structure_cv",
+  "status": "repaired",
+  "changes": {
+    "joined_section_text": 6,
+    "normalized_null_proficiency_type": 2
+  }
+}

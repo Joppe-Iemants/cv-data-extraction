@@ -6,6 +6,7 @@
     "extraction_failed": 11
   },
   "evaluated_attempts": 159,
+  "repaired_evaluated_attempts": 0,
   "scope": "structured_facts_only; free text requires manual review",
   "overall": {
     "correct": 4509,

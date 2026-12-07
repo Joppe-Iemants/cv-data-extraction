@@ -1,7 +1,854 @@
 {
   "document_id": "CV011",
   "repetition": 2,
-  "overall": null,
+  "overall": {
+    "correct": 30,
+    "missing": 27,
+    "incorrect": 0,
+    "unexpected": 66,
+    "expected_facts": 57,
+    "predicted_facts": 96,
+    "precision": 0.3125,
+    "recall": 0.5263157894736842,
+    "f1": 0.39215686274509803
+  },
   "extraction_status": "error",
-  "status": "extraction_failed"
+  "prediction_source": "repair",
+  "prediction_path": "data/archived_runs/20261102T093112_9fe8ecbf/documents/CV011/repeat_002/repair/extraction.json",
+  "prediction_sha256": "39861ae29e32cf8798bea1afef72a04116f90ad031131b02d669e5adc4d3f4fb",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 11,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 11,
+      "predicted_facts": 11,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "work_experience": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "projects": {
+      "correct": 0,
+      "missing": 6,
+      "incorrect": 0,
+      "unexpected": 15,
+      "expected_facts": 6,
+      "predicted_facts": 15,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "education": {
+      "correct": 0,
+      "missing": 3,
+      "incorrect": 0,
+      "unexpected": 3,
+      "expected_facts": 3,
+      "predicted_facts": 3,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "skills": {
+      "correct": 13,
+      "missing": 14,
+      "incorrect": 0,
+      "unexpected": 43,
+      "expected_facts": 27,
+      "predicted_facts": 56,
+      "precision": 0.23214285714285715,
+      "recall": 0.48148148148148145,
+      "f1": 0.3132530120481928
+    },
+    "languages": {
+      "correct": 4,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 4,
+      "predicted_facts": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "certifications": {
+      "correct": 2,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 1,
+      "expected_facts": 2,
+      "predicted_facts": 3,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8
+    },
+    "training": {
+      "correct": 0,
+      "missing": 4,
+      "incorrect": 0,
+      "unexpected": 4,
+      "expected_facts": 4,
+      "predicted_facts": 4,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "differences": [
+    {
+      "path": "projects[reference:0].dates.start",
+      "result": "missing",
+      "expected": "2/2021",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:0].name",
+      "result": "missing",
+      "expected": "Projet Hydrogéologie",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:1].dates.start",
+      "result": "missing",
+      "expected": "9/2020",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:1].name",
+      "result": "missing",
+      "expected": "Projet Gmail",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:2].dates.start",
+      "result": "missing",
+      "expected": "12/2019",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:2].name",
+      "result": "missing",
+      "expected": "Projet MathPy",
+      "actual": null
+    },
+    {
+      "path": "projects[prediction:0].client",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "PROJET PRIVÉ"
+    },
+    {
+      "path": "projects[prediction:0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2/2021"
+    },
+    {
+      "path": "projects[prediction:0].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Hydrogéologie"
+    },
+    {
+      "path": "projects[prediction:0].organization",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "NajmiAchraf"
+    },
+    {
+      "path": "projects[prediction:0].role",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Début du Projet Hydrogéologie"
+    },
+    {
+      "path": "projects[prediction:1].client",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "PROJET PRIVÉ"
+    },
+    {
+      "path": "projects[prediction:1].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "9/2020"
+    },
+    {
+      "path": "projects[prediction:1].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Gmail"
+    },
+    {
+      "path": "projects[prediction:1].organization",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "NajmiAchraf"
+    },
+    {
+      "path": "projects[prediction:1].role",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Début du Projet Gmail"
+    },
+    {
+      "path": "projects[prediction:2].client",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "PROJET PRIVÉ"
+    },
+    {
+      "path": "projects[prediction:2].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "12/2019"
+    },
+    {
+      "path": "projects[prediction:2].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "MathPy"
+    },
+    {
+      "path": "projects[prediction:2].organization",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "NajmiAchraf"
+    },
+    {
+      "path": "projects[prediction:2].role",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Début du Projet MathPy"
+    },
+    {
+      "path": "education[reference:0].dates.end",
+      "result": "missing",
+      "expected": "6/2019",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].institution",
+      "result": "missing",
+      "expected": "Université Hassan II de Casablanca : Faculté des Sciences Ben M’sik.",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].qualification",
+      "result": "missing",
+      "expected": "Licence d’Études Fondamentales (LEF)",
+      "actual": null
+    },
+    {
+      "path": "education[prediction:0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "6/2019"
+    },
+    {
+      "path": "education[prediction:0].institution",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Université Hassan II de Casablanca"
+    },
+    {
+      "path": "education[prediction:0].qualification",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Faculté des Sciences Ben M'sik"
+    },
+    {
+      "path": "skills[8->0].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[8->0].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "bars"
+    },
+    {
+      "path": "skills[8->0].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 1.0
+    },
+    {
+      "path": "skills[9->1].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[9->1].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "bars"
+    },
+    {
+      "path": "skills[9->1].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 1.0
+    },
+    {
+      "path": "skills[21->2].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[21->2].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "bars"
+    },
+    {
+      "path": "skills[21->2].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 1.0
+    },
+    {
+      "path": "skills[22->3].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[22->3].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "bars"
+    },
+    {
+      "path": "skills[22->3].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 1.0
+    },
+    {
+      "path": "skills[23->4].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[23->4].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "bars"
+    },
+    {
+      "path": "skills[23->4].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 1.0
+    },
+    {
+      "path": "skills[24->5].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[24->5].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "bars"
+    },
+    {
+      "path": "skills[24->5].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 1.0
+    },
+    {
+      "path": "skills[25->6].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[25->6].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "bars"
+    },
+    {
+      "path": "skills[25->6].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 1.0
+    },
+    {
+      "path": "skills[11->8].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[11->8].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "bars"
+    },
+    {
+      "path": "skills[11->8].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 1.0
+    },
+    {
+      "path": "skills[12->9].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[12->9].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "bars"
+    },
+    {
+      "path": "skills[12->9].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 1.0
+    },
+    {
+      "path": "skills[13->10].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[13->10].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "bars"
+    },
+    {
+      "path": "skills[13->10].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 1.0
+    },
+    {
+      "path": "skills[14->11].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[14->11].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "bars"
+    },
+    {
+      "path": "skills[14->11].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 1.0
+    },
+    {
+      "path": "skills[15->12].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[15->12].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "bars"
+    },
+    {
+      "path": "skills[15->12].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 1.0
+    },
+    {
+      "path": "skills[16->13].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[16->13].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "bars"
+    },
+    {
+      "path": "skills[16->13].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 1.0
+    },
+    {
+      "path": "skills[reference:0].name",
+      "result": "missing",
+      "expected": "PyCharm",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:1].name",
+      "result": "missing",
+      "expected": "MD",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:2].name",
+      "result": "missing",
+      "expected": "CLion",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:3].name",
+      "result": "missing",
+      "expected": "Terminal",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:4].name",
+      "result": "missing",
+      "expected": "Proteus",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:5].name",
+      "result": "missing",
+      "expected": "git",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:6].name",
+      "result": "missing",
+      "expected": "Windows",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:7].name",
+      "result": "missing",
+      "expected": "macOS",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:10].name",
+      "result": "missing",
+      "expected": "LATEX",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:17].name",
+      "result": "missing",
+      "expected": "Développement",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:18].name",
+      "result": "missing",
+      "expected": "Maintenance",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:19].name",
+      "result": "missing",
+      "expected": "Désigne",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:20].name",
+      "result": "missing",
+      "expected": "Schématisation",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:26].name",
+      "result": "missing",
+      "expected": "auto py to exe",
+      "actual": null
+    },
+    {
+      "path": "skills[prediction:7].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "intégré"
+    },
+    {
+      "path": "skills[prediction:7].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[prediction:7].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "bars"
+    },
+    {
+      "path": "skills[prediction:7].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 1.0
+    },
+    {
+      "path": "certifications[0->0].issuer",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "freecodecamp.org"
+    },
+    {
+      "path": "training[reference:0].dates.duration",
+      "result": "missing",
+      "expected": "Un mois",
+      "actual": null
+    },
+    {
+      "path": "training[reference:0].dates.start",
+      "result": "missing",
+      "expected": "7/2021",
+      "actual": null
+    },
+    {
+      "path": "training[reference:0].name",
+      "result": "missing",
+      "expected": "Piscine d’école 1337 42 network",
+      "actual": null
+    },
+    {
+      "path": "training[reference:0].provider",
+      "result": "missing",
+      "expected": "UM6P",
+      "actual": null
+    },
+    {
+      "path": "training[prediction:0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "7/2021"
+    },
+    {
+      "path": "training[prediction:0].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Un mois intensif dans UM6P Piscine d'école 1337 42 network"
+    },
+    {
+      "path": "training[prediction:1].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "9/2019"
+    },
+    {
+      "path": "training[prediction:1].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Débutter à apprendre Python"
+    }
+  ],
+  "matching_review_required": false,
+  "matching_warnings": [],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 0,
+    "expected_facts": 0,
+    "predicted_facts": 0,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "differences": []
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "Né le: 24/07/1994",
+          "Permis : B"
+        ]
+      },
+      {
+        "path": "summary",
+        "content": "Je suis diplômé en Physique Électronique avec une expérience de travail dans des projets de recherche. Je suis toujours à la recherche de nouveaux projets interdisciplinaires passionnants liés à la physique."
+      },
+      {
+        "path": "projects[0].details",
+        "content": [
+          "Hydrologie des eaux souterraines",
+          "github.com/NajmiAchraf/Hydrogeologie (PROJET PRIVÉ)"
+        ]
+      },
+      {
+        "path": "projects[1].details",
+        "content": [
+          "Expéditeur CSV de Google messagerie",
+          "github.com/NajmiAchraf/Gmail"
+        ]
+      },
+      {
+        "path": "projects[2].details",
+        "content": [
+          "Calculatrice Scientifique Moderne",
+          "4/2020 Mis le projet MathPy dans GitHub",
+          "github.com/NajmiAchraf/MathPy (PROJET PRIVÉ)",
+          "Projet MathPy est constamment mis à jour"
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "Filière : Science Matière Physique",
+          "Parcours : Électronique"
+        ]
+      },
+      {
+        "path": "certifications[0].details",
+        "content": [
+          "freecodecamp.org/certification/najmiachraf/scientific-computing-with-python-v7"
+        ]
+      },
+      {
+        "path": "training[0].details",
+        "content": [
+          "github.com/NajmiAchraf/1337_Piscine"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "ACTIVITES",
+            "text": "Tutoriels\nActualités Tech\nJeux Cérébrale\nSport\n8 repos publique dans mon Compte GitHub"
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "Né le: 24/07/1994",
+          "Permis: B"
+        ]
+      },
+      {
+        "path": "summary",
+        "content": "Je suis diplômé en Physique Électronique avec une expérience de travail dans des projets de recherche. Je suis toujours à la recherche de nouveaux projets interdisciplinaires passionnants liés à la physique."
+      },
+      {
+        "path": "projects[0].details",
+        "content": [
+          "Hydrologie des eaux souterraines"
+        ]
+      },
+      {
+        "path": "projects[1].details",
+        "content": [
+          "Expéditeur CSV de Google messagerie"
+        ]
+      },
+      {
+        "path": "projects[2].details",
+        "content": [
+          "Calculatrice Scientifique Moderne"
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "Licence d'Études Fondamentales (LEF)",
+          "Filière : Science Matière Physique",
+          "Parcours : Électronique"
+        ]
+      },
+      {
+        "path": "certifications[0].details",
+        "content": [
+          "najmiachraf/scientific-computing-with-python-v7"
+        ]
+      },
+      {
+        "path": "training[0].details",
+        "content": [
+          "github.com/NajmiAchraf/1337_Piscine"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "COMPETENCES",
+            "text": "La plus grande partie de ma contribution à mon travail se situe dans le domaine du développement et maintenance informatique."
+          },
+          {
+            "source_pages": [],
+            "heading": "SOFTWARE PROGRAMS",
+            "text": "PyCharm\nMD\nCLion\nTerminal\nProteus\ngit"
+          },
+          {
+            "source_pages": [],
+            "heading": "OS",
+            "text": "Windows\nmacOS"
+          },
+          {
+            "source_pages": [],
+            "heading": "DEVELOPPEMENT INFORMATIQUE",
+            "text": "J'utilise régulièrement pour mes projets de développement PyCharm et CLion comme IDE, et j'utilise pour la capture schématique et la simulation Proteus CAD.\nActuellement, je développe des applications en temps réel avec Python, et crée une interface graphique avec tkinter, et extrait du script 'file.py' un fichier exécutable par pyinstaller en utilisant auto py to exe."
+          },
+          {
+            "source_pages": [],
+            "heading": "ACTIVITES",
+            "text": "Tutoriels\nActualités Tech\nJeux Cérébrale\nSport\nParfois les dominantes activités que je pratique est de naviguer sur internet à la recherche de nouvelles sur le monde d'informatique et entraine sur tous les tutoriels qui m'intéresse.\n8 repos publique dans mon Compte GitHub"
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
 }

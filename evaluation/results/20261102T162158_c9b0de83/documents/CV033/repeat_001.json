@@ -1,7 +1,531 @@
 {
   "document_id": "CV033",
   "repetition": 1,
-  "overall": null,
+  "overall": {
+    "correct": 36,
+    "missing": 1,
+    "incorrect": 2,
+    "unexpected": 14,
+    "expected_facts": 39,
+    "predicted_facts": 52,
+    "precision": 0.6923076923076923,
+    "recall": 0.9230769230769231,
+    "f1": 0.7912087912087912
+  },
   "extraction_status": "error",
-  "status": "extraction_failed"
+  "prediction_source": "repair",
+  "prediction_path": "data/archived_runs/20261102T162158_c9b0de83/documents/CV033/repeat_001/repair/extraction.json",
+  "prediction_sha256": "e17c31b422616f8d8eb9e1d9aa3b01e2d65bb4ba1586b47b56971d4cbefcd862",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 4,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 4,
+      "predicted_facts": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "work_experience": {
+      "correct": 11,
+      "missing": 0,
+      "incorrect": 1,
+      "unexpected": 0,
+      "expected_facts": 12,
+      "predicted_facts": 12,
+      "precision": 0.9166666666666666,
+      "recall": 0.9166666666666666,
+      "f1": 0.9166666666666666
+    },
+    "projects": {
+      "correct": 8,
+      "missing": 0,
+      "incorrect": 1,
+      "unexpected": 6,
+      "expected_facts": 9,
+      "predicted_facts": 15,
+      "precision": 0.5333333333333333,
+      "recall": 0.8888888888888888,
+      "f1": 0.6666666666666666
+    },
+    "education": {
+      "correct": 9,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 3,
+      "expected_facts": 9,
+      "predicted_facts": 12,
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.8571428571428571
+    },
+    "skills": {
+      "correct": 4,
+      "missing": 1,
+      "incorrect": 0,
+      "unexpected": 5,
+      "expected_facts": 5,
+      "predicted_facts": 9,
+      "precision": 0.4444444444444444,
+      "recall": 0.8,
+      "f1": 0.5714285714285714
+    },
+    "languages": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "certifications": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "training": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  },
+  "differences": [
+    {
+      "path": "work_experience[1->0].employer",
+      "result": "incorrect",
+      "expected": "ONGC India private Limited",
+      "actual": "ONQE India private Limited"
+    },
+    {
+      "path": "projects[0->0].name",
+      "result": "incorrect",
+      "expected": "NWC (National Water Company)",
+      "actual": "NIWC (National Water Company)"
+    },
+    {
+      "path": "projects[0->0].skills[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Oracle Fusion Applications"
+    },
+    {
+      "path": "projects[0->0].skills[prediction:1]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "SQL Developer"
+    },
+    {
+      "path": "projects[1->1].skills[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Oracle Fusion Applications"
+    },
+    {
+      "path": "projects[1->1].skills[prediction:1]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "SQL Developer"
+    },
+    {
+      "path": "projects[2->2].skills[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Oracle Fusion Applications"
+    },
+    {
+      "path": "projects[2->2].skills[prediction:1]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "SQL Developer"
+    },
+    {
+      "path": "education[0->0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2013"
+    },
+    {
+      "path": "education[1->1].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2009"
+    },
+    {
+      "path": "education[2->2].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2007"
+    },
+    {
+      "path": "skills[reference:2].name",
+      "result": "missing",
+      "expected": "R13",
+      "actual": null
+    },
+    {
+      "path": "skills[prediction:2].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "ERP Version"
+    },
+    {
+      "path": "skills[prediction:5].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Mulesoft"
+    },
+    {
+      "path": "skills[prediction:6].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "UAT"
+    },
+    {
+      "path": "skills[prediction:7].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Leadership"
+    },
+    {
+      "path": "skills[prediction:8].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Training"
+    }
+  ],
+  "matching_review_required": true,
+  "matching_warnings": [
+    {
+      "path": "work_experience",
+      "reference_index": 1,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "projects",
+      "reference_index": 0,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    }
+  ],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 21,
+    "expected_facts": 0,
+    "predicted_facts": 21,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "work_experience[1->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[2->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[0->2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "projects[0->0].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "projects[1->1].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "projects[2->2].source_pages",
+        "result": "unexpected",
+        "page": 3,
+        "count": 1
+      },
+      {
+        "path": "education[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[2->2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[3->3].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[4->4].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[prediction:2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[prediction:5].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[prediction:6].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[prediction:7].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[prediction:8].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "summary",
+        "content": "- Oracle Fusion SCM Functional Consultant with 3+ years of experience delivering end-to-end Oracle Fusion implementations, integrations, and production support.\n- Proven expertise across Order Management (OM), Inventory (INV), Procurement (P2P), DOO, Pricing, SSP, Supplier portal, and integrations, with hands on experience in data migration (FDBI, ADFDI), OTBI reporting, UAT leadership, and post go live stabilization.\n- Recognized for driving business outcomes, reducing operational issues, accelerating order cycles, and ensuring zero defect deployments through rigorous testing and stakeholder collaboration.\n- Detailed knowledge and Hands on experience of Oracle Fusion Supply chain Modules Procurement, Order Management, Inventory, Product Management.\n- Excellent written, oral, visual and communication skills.\n- Extensive experience in creating knowledge documents.\n- Productive in both team based and self managed projects.\n- Professional at managing priorities, learning new concepts quickly, and building strong relationships with colleagues and clients. Currently seeking roles in Consulting / Implementation role to leverage their expertise and problem solving skills."
+      },
+      {
+        "path": "projects[0].details",
+        "content": [
+          "Implemented Oracle Fusion SCM for aviation operations, covering P2P, O2C, Dropship, Back-to-Back, and RMA cycles",
+          "Designed and configured orchestration rules, including SSD pause logic when on-hand quality falls short.",
+          "Built and supported CRP, SIT, UAT, and production instances, ensuring controlled system progression",
+          "Supported Blue yonder WMS integration via Mulesoft, handling field mapping and data exchange validations",
+          "Conducted user training sessions, enabling fast adoption across business teams",
+          "Technology & tools: Oracle Fusion Applications, SQL Developer."
+        ]
+      },
+      {
+        "path": "projects[1].details",
+        "content": [
+          "Led end-to-end functional delivery for SCM modules, aligning Oracle Fusion capabilities with manufacturing business processes",
+          "Conducted Fit-gap analysis and designed future state processes, reduced manual interventions by 30%.",
+          "Configured inventory, Procurement, and OM modules to support Streamlined D2C & P2P flow",
+          "Supported UAT and go-live stabilization, ensuring zero business disruption during deployment.",
+          "Technology & Tools: Oracle Fusion Applications, SQL Developer"
+        ]
+      },
+      {
+        "path": "projects[2].details",
+        "content": [
+          "provided production support, resolving PO, requisition, supplier and OM issues within SLA.",
+          "Led enhancement initiatives, configuring workflows and business rules to meet evolving business needs.",
+          "Conducted functional and regression testing, improving release quality and reducing post-deployment defects.",
+          "Delivered P2P and O2C demos and training sessions for business and IT stakeholders.",
+          "Technology & tools: Oracle Fusion Applications, SQL Developer."
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "CORE COMPONENTS",
+            "text": "Integration: Hands on experience with Mulesoft for WMS integrations.\nLeadership: Proven track record in leading UAT and end-to-end functional delivery.\nTraining: Conducted extensive user training to accelerate business adoption."
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "Mail ID: Mkumari@example.com",
+          "Mobile: 7208762147",
+          "Location: Hyderabad, India"
+        ]
+      },
+      {
+        "path": "summary",
+        "content": "- Oracle Fusion SCM Functional Consultant with 3+ years of experience delivering end-to-end Oracle fusion implementations, integrations, and production Support.\n- Proven expertise across Order Management (OM), Inventory (INV), Procurement (P2P), DOO, pricing, SSP, Supplies postal, and integrations, with hands on experience in data migration (FDBI, ADFDI), OTBI reporting, UAT leadership, and post go live stabilization.\n- Recognized for driving business outcomes, reducing operational issues, accelerating order cycles, and ensuring zero defect deployments through rigorous testing and stakeholder collaboration.\n- Detailed knowledge and Hands on experience of Oracle Fusion Supply chain Modules Procurement, Order Management, Inventory.\n- Excellent written, Oral, visual and Communication skills.\n- Extensive experience in creating knowledge documents.\n- Productive in both team based and self managed projects.\n- Professional at managing priorities, learning new concepts quickly, and building strong relationships with colleagues and clients.\n- Currently seeking roles in Consulting / Implementation role to leverage their expertise and problem solving skills."
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Worked as a Senior Medical Coder at ONQE India private Limited from Nov 2021 to Oct 2022"
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Worked as Senior Medical Coding Analyst at Global Solutions from Sep 2021 to Sep 2021"
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Worked as a Senior Consultant - Package Implementation at LTM from Jan 2023 to July 2026"
+        ]
+      },
+      {
+        "path": "projects[0].details",
+        "content": [
+          "* Implemented Oracle Fusion SCM for aviation operations, Covering P2P, O2C, Dropship, Back-to-Back, and RMA cycles",
+          "* Designed and Configured Orchestration rules, including SSP pause logic when on-hand quality falls short.",
+          "* Built and supported CRP, SIT, UAT, and production instances, ensuring controlled system progression",
+          "* Supported Blue yonder WMS integration via Mulesoft, handling field mapping and data exchange validations",
+          "* Conducted user training sessions, enabling fast adoption across business teams"
+        ]
+      },
+      {
+        "path": "projects[1].details",
+        "content": [
+          "* Led end-end functional delivery for SCM modules, aligning Oracle Fusion capabilities with manufacturing business processes",
+          "* Conducted Fit-gap analysis and designed future state processes, reduced manual interventions by 30%.",
+          "* Configured inventory, procurement, and OM modules to support Streamlined O2C & P2P Flow",
+          "* Supported UAT and go-live stabilization, ensuring zero business disruption during deployment"
+        ]
+      },
+      {
+        "path": "projects[2].details",
+        "content": [
+          "* Provided production support, resolving PO, requisition, supplier and OM issues within SLA.",
+          "* Led enhancement initiatives, configuring workflows and business rules to meet evolving business needs.",
+          "* Conducted functional and regression testing, improving release quality and reducing post-deployment defects.",
+          "* Delivered P2P and O2C demos and training sessions for business and IT stakeholders."
+        ]
+      },
+      {
+        "path": "skills[2].details",
+        "content": [
+          "R13"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [
+              1
+            ],
+            "heading": "SKILLS",
+            "text": "Domain: Oracle Fusion Supply chain Management\nProgramming Languages: Oracle SQL\nOperating system / ERP Version: R13\nTools / DB / packages / Frame work: Oracle Fusion Applications, SQL Developer\n\nCORE COMPONENTS:\nIntegration: Hands on experience with Mulesoft for WMS integrations.\nLeadership: Proven track record in leading UAT and end-to-end functional delivery.\nTraining: Conducted extensive users training to accelerate business adoption."
+          },
+          {
+            "source_pages": [
+              1
+            ],
+            "heading": "PROFESSIONAL EXPERIENCE",
+            "text": "* Worked as a Senior Consultant - Package Implementation at LTM from Jan 2023 to July 2026\n* Worked as a Senior Medical Coder at ONQE India private Limited from Nov 2021 to Oct 2022\n* Worked as Senior Medical Coding Analyst at Global Solutions from Sep 2021 to Sep 2021"
+          },
+          {
+            "source_pages": [
+              1
+            ],
+            "heading": "EDUCATION",
+            "text": "B.Sc (Nursing) | Dr. NTR University of Health sciences | 2013\nIntermediate | Board of Intermediate Education, AP | 2009\n10th Grade | Board of Secondary Education, AP | 2007"
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
 }

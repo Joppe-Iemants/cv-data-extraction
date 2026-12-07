@@ -5,7 +5,9 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from statistics import mean
 
+import matplotlib.patheffects as path_effects
 import matplotlib.pyplot as plt
+from matplotlib.ticker import FormatStrFormatter, LogLocator
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -48,17 +50,26 @@ def _plot(rows, title, xlabel, upper_limit=None):
         ax.set_xlim(0, largest * 1.30)
 
 
-def _completed_reports(run):
+def _has_successful_repair(attempt):
+    repair = attempt / "repair"
+    report = repair / "report.json"
+    return (report.is_file() and (repair / "extraction.json").is_file()
+            and _read_json(report).get("status") == "repaired")
+
+
+def _usable_extraction_reports(run):
     folder = ROOT / "data" / run["path"]
     for path in (folder / "documents").glob("*/repeat_*/report.json"):
         report = _read_json(path)
         if report["status"] in {"completed", "success"}:
             yield path.parent.parent.name, report
+        elif report["status"] == "error" and _has_successful_repair(path.parent):
+            yield path.parent.parent.name, report
 
 
-def _completed_minutes(run):
+def _extraction_minutes(run):
     durations_by_cv = defaultdict(list)
-    for cv_id, report in _completed_reports(run):
+    for cv_id, report in _usable_extraction_reports(run):
         elapsed = report.get("metrics", {}).get("processing_seconds")
         if elapsed is not None:
             durations_by_cv[cv_id].append(elapsed / 60)
@@ -66,34 +77,65 @@ def _completed_minutes(run):
 
 
 def plot_average_speed():
-    """Show mean end-to-end processing time across successful attempts."""
+    """Show mean end-to-end processing time across attempts with original or repaired output."""
     rows = []
     for run_id, run in _archived_runs():
-        durations = [minutes for times in _completed_minutes(run).values() for minutes in times]
+        durations = [minutes for times in _extraction_minutes(run).values() for minutes in times]
         average = mean(durations) if durations else None
         planned = run["outcome"]["planned_attempts"]
         annotation = (f"{average:.2f} min ({len(durations)}/{planned} timed)"
-                      if average is not None else "No completed timings")
+                      if average is not None else "No usable extraction timings")
         rows.append((LABELS.get(run_id, run["title"]), average, annotation))
 
     _plot(rows, "Average end-to-end extraction time",
-          "Minutes per completed attempt (lower is better)")
+          "Minutes per attempt with original or repaired output")
     plt.show()
+
+
+CV_CATEGORY_COLORS = {
+    "text-based": "#286c8d",
+    "complex-layout": "#d47722",
+    "handwritten-scan": "#8856a7",
+    "image-based": "#b04363",
+    "searchable-scan": "#23836d",
+}
+
+
+def _scatter_cv_categories(ax, row, values, categories, legend_handles):
+    by_category = defaultdict(list)
+    for cv_id, value in values.items():
+        by_category[categories.get(cv_id, "uncategorized")].append(value)
+    for category, points in by_category.items():
+        dots = ax.scatter(points, [row] * len(points),
+                          color=CV_CATEGORY_COLORS.get(category, "#6b7280"),
+                          alpha=0.75, s=32)
+        legend_handles.setdefault(category, dots)
+
+
+def _add_cv_category_legend(ax, legend_handles):
+    if legend_handles:
+        order = [*CV_CATEGORY_COLORS, *(key for key in legend_handles if key not in CV_CATEGORY_COLORS)]
+        shown = [key for key in order if key in legend_handles]
+        ax.legend([legend_handles[key] for key in shown],
+                  [key.replace("-", " ").capitalize() for key in shown],
+                  loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=5, frameon=False)
 
 
 def plot_cv_extraction_times():
     """Show one timing dot per CV and archived configuration."""
-    runs = list(_archived_runs())
+    manifest = _read_json(ROOT / "data" / "manifest.json")
+    runs = list(manifest["archived_runs"].items())
+    categories = {document["id"]: document["category"] for document in manifest["documents"]}
+    legend_handles = {}
     _, ax = plt.subplots(figsize=(11, max(3, len(runs) * 0.48 + 1.4)),
                          layout="constrained")
     labels = []
     for row, (run_id, run) in enumerate(runs):
         labels.append(LABELS.get(run_id, run["title"]))
-        cv_times = {cv_id: mean(times) for cv_id, times in _completed_minutes(run).items()}
+        cv_times = {cv_id: mean(times) for cv_id, times in _extraction_minutes(run).items()}
         if not cv_times:
             continue
-        ax.scatter(list(cv_times.values()), [row] * len(cv_times),
-                   color="#286c8d", alpha=0.65, s=28)
+        _scatter_cv_categories(ax, row, cv_times, categories, legend_handles)
         slowest_cv = max(cv_times, key=cv_times.get)
         ax.annotate(slowest_cv, (cv_times[slowest_cv], row), xytext=(6, 0),
                     textcoords="offset points", va="center", fontsize=8)
@@ -101,15 +143,18 @@ def plot_cv_extraction_times():
     ax.set_yticks(range(len(labels)), labels)
     ax.invert_yaxis()
     ax.set(title="Extraction time per CV",
-           xlabel="Mean minutes per CV across completed attempts (log scale)",
+           xlabel="Mean extraction minutes per CV, including repaired outputs (log scale)",
            xscale="log")
+    ax.xaxis.set_major_locator(LogLocator(subs=(1, 2, 5)))
+    ax.xaxis.set_major_formatter(FormatStrFormatter("%g"))
     ax.margins(x=0.10)
     ax.grid(axis="x", alpha=0.25)
+    _add_cv_category_legend(ax, legend_handles)
     plt.show()
 
 
 def pipeline_stage_timing_table():
-    """Return mean stage durations across completed attempts with timing data."""
+    """Return mean stage durations across original and repaired outputs with timing data."""
     import pandas as pd
 
     stage_labels = {
@@ -126,7 +171,7 @@ def pipeline_stage_timing_table():
     for run_id, run in _archived_runs():
         stage_times = defaultdict(list)
         timed_attempts = 0
-        for _, report in _completed_reports(run):
+        for _, report in _usable_extraction_reports(run):
             stages = report.get("stages", [])
             durations = [stage.get("metrics", {}).get("duration_seconds") for stage in stages]
             if not durations or any(duration is None for duration in durations):
@@ -173,7 +218,10 @@ def plot_average_accuracy():
 
 def plot_cv_accuracy():
     """Show one pooled structured-fact F1 score per CV and configuration."""
-    runs = list(_archived_runs())
+    manifest = _read_json(ROOT / "data" / "manifest.json")
+    runs = list(manifest["archived_runs"].items())
+    categories = {document["id"]: document["category"] for document in manifest["documents"]}
+    legend_handles = {}
     _, ax = plt.subplots(figsize=(11, max(3, len(runs) * 0.48 + 1.4)),
                          layout="constrained")
     labels = []
@@ -198,8 +246,7 @@ def plot_cv_accuracy():
         if not scores:
             ax.annotate("No scored CVs", (2, row), va="center")
             continue
-        ax.scatter(list(scores.values()), [row] * len(scores),
-                   color="#286c8d", alpha=0.65, s=28)
+        _scatter_cv_categories(ax, row, scores, categories, legend_handles)
         lowest_cv = min(scores, key=scores.get)
         ax.annotate(lowest_cv, (scores[lowest_cv], row), xytext=(0, 7),
                     textcoords="offset points", ha="center", fontsize=8)
@@ -211,7 +258,17 @@ def plot_cv_accuracy():
            xlim=(-2, 102))
     ax.set_xticks(range(0, 101, 20))
     ax.grid(axis="x", alpha=0.25)
+    _add_cv_category_legend(ax, legend_handles)
     plt.show()
+
+
+EXECUTION_OUTCOMES = (
+    ("completed", "Completed", "#286c8d", "white"),
+    ("error", "Error", "#ae4545", "white"),
+    ("empty_text", "Empty text", "#e7b45a", "#222222"),
+    ("incomplete", "Incomplete", "#997ab9", "#222222"),
+    ("not_started", "Not started", "#cbd2d9", "#222222"),
+)
 
 
 def plot_execution_outcomes():
@@ -219,18 +276,12 @@ def plot_execution_outcomes():
     runs = list(_archived_runs())
     labels = [LABELS.get(run_id, run["title"]) for run_id, run in runs]
     positions = range(len(runs))
-    outcomes = (
-        ("completed", "Completed", "#286c8d", "white"),
-        ("error", "Error", "#ae4545", "white"),
-        ("empty_text", "Empty text", "#e7b45a", "#222222"),
-        ("incomplete", "Incomplete", "#997ab9", "#222222"),
-        ("not_started", "Not started", "#cbd2d9", "#222222"),
-    )
+
 
     fig, ax = plt.subplots(figsize=(11, max(3, len(runs) * 0.48 + 1.4)),
                            layout="constrained")
     offsets = [0] * len(runs)
-    for key, label, color, text_color in outcomes:
+    for key, label, color, text_color in EXECUTION_OUTCOMES:
         counts = [run["outcome"][key] for _, run in runs]
         bars = ax.barh(positions, counts, left=offsets, color=color, label=label)
         ax.bar_label(bars, labels=[str(count) if count >= 5 else "" for count in counts],
@@ -250,6 +301,57 @@ def plot_execution_outcomes():
            xlabel="Planned extraction attempts")
     ax.set_xlim(0, max(offsets, default=1) * 1.30)
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=5, frameon=False)
+    plt.show()
+
+
+def plot_cv_execution_outcomes():
+    """Show the outcome mix for each planned CV in each archived run."""
+    manifest = _read_json(ROOT / "data" / "manifest.json")
+    runs = list(manifest["archived_runs"].items())
+    categories = {document["id"]: document["category"] for document in manifest["documents"]}
+    initials = {
+        "text-based": "T",
+        "complex-layout": "C",
+        "handwritten-scan": "H",
+        "image-based": "I",
+        "searchable-scan": "S",
+    }
+    cv_ids = sorted({cv_id for _, run in runs for cv_id in run["document_attempts"]})
+    _, ax = plt.subplots(figsize=(max(11, len(cv_ids) * 0.34 + 3), 5.2),
+                         layout="constrained")
+    cells = []
+    for row, (_, run) in enumerate(runs):
+        for column, cv_id in enumerate(cv_ids):
+            counts = run["document_attempts"].get(cv_id, {})
+            total = sum(counts.values())
+            if total:
+                cells.append((row, column, counts, total))
+
+    offsets = [column - 0.43 for _, column, _, _ in cells]
+    rows = [row for row, _, _, _ in cells]
+    for key, label, color, _ in EXECUTION_OUTCOMES:
+        widths = [0.86 * counts.get(key, 0) / total for _, _, counts, total in cells]
+        ax.barh(rows, widths, height=0.76, left=offsets, color=color, label=label)
+        offsets = [left + width for left, width in zip(offsets, widths)]
+
+    category_axis = ax.secondary_xaxis("top")
+    category_axis.set_xticks(
+        range(len(cv_ids)),
+        [initials.get(categories.get(cv_id), "?") for cv_id in cv_ids],
+    )
+    category_axis.tick_params(length=0, labelsize=8)
+    category_axis.set_xlabel(
+        "T  Text-based   |   C  Complex layout   |   H  Handwritten scan   |   "
+        "I  Image-based   |   S  Searchable scan"
+    )
+
+    ax.set_xticks(range(len(cv_ids)), cv_ids, rotation=90)
+    ax.set_yticks(range(len(runs)), [LABELS.get(run_id, run["title"]) for run_id, run in runs])
+    ax.set(xlim=(-0.5, max(0.5, len(cv_ids) - 0.5)), xlabel="CV",
+           title="Execution outcomes per CV and configuration")
+    ax.set_ylim(len(runs) - 0.5, -0.5)
+    ax.legend(handles=ax.containers, loc="upper center",
+              bbox_to_anchor=(0.5, -0.22), ncol=5, frameon=False)
     plt.show()
 
 
@@ -282,19 +384,29 @@ def _error_type(error):
     return "Other or unrecorded"
 
 
+def _execution_errors_by_cv(run, *, include_repairs=False):
+    folder = ROOT / "data" / run["path"]
+    counts_by_cv = defaultdict(Counter)
+    for path in (folder / "documents").glob("*/repeat_*/report.json"):
+        report = _read_json(path)
+        if report["status"] == "error":
+            error = next((stage["error"] for stage in report.get("stages", [])
+                          if stage.get("error")), {})
+            label = _error_type(error)
+            if include_repairs and label == "Schema validation" and _has_successful_repair(path.parent):
+                label = "Repaired"
+            counts_by_cv[path.parent.parent.name][label] += 1
+    return counts_by_cv
+
+
 def plot_execution_errors():
     """Count one error cause per failed extraction attempt."""
     labels, counts_by_run = [], []
     for run_id, run in _archived_runs():
         labels.append(LABELS.get(run_id, run["title"]))
-        folder = ROOT / "data" / run["path"]
         counts = Counter()
-        for path in (folder / "documents").glob("*/repeat_*/report.json"):
-            report = _read_json(path)
-            if report["status"] == "error":
-                error = next((stage["error"] for stage in report.get("stages", [])
-                              if stage.get("error")), {})
-                counts[_error_type(error)] += 1
+        for cv_counts in _execution_errors_by_cv(run).values():
+            counts.update(cv_counts)
         counts_by_run.append(counts)
 
     positions = range(len(labels))
@@ -325,3 +437,78 @@ def plot_execution_errors():
     if any(offsets):
         ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=3, frameon=False)
     plt.show()
+
+
+def plot_cv_execution_errors(*, include_repairs=False):
+    """Show recorded error types and PDF page counts for each CV and configuration."""
+    manifest = _read_json(ROOT / "data" / "manifest.json")
+    runs = list(manifest["archived_runs"].items())
+    pages = {doc["id"]: doc["page_count"] for doc in manifest["documents"]}
+    cv_ids = sorted({cv_id for _, run in runs for cv_id in run["document_attempts"]})
+    _, ax = plt.subplots(figsize=(max(11, len(cv_ids) * 0.34 + 3), 5.6),
+                         layout="constrained")
+    cells = []
+    for row, (_, run) in enumerate(runs):
+        errors = _execution_errors_by_cv(run, include_repairs=include_repairs)
+        for column, cv_id in enumerate(cv_ids):
+            if cv_id in run["document_attempts"]:
+                counts = errors.get(cv_id, Counter()).copy()
+                planned = sum(run["document_attempts"][cv_id].values())
+                counts["No recorded errors"] = planned - sum(counts.values())
+                cells.append((row, column, counts, planned))
+
+    offsets = [column - 0.43 for _, column, _, _ in cells]
+    rows = [row for row, _, _, _ in cells]
+    for label, color in (*ERROR_TYPES, ("Repaired", "#5a9e33"), ("No recorded errors", "#d9dde2")):
+        widths = [0.86 * counts.get(label, 0) / planned
+                  for _, _, counts, planned in cells]
+        if any(widths):
+            ax.barh(rows, widths, height=0.76, left=offsets, color=color, label=label)
+        offsets = [left + width for left, width in zip(offsets, widths)]
+
+    for row, column, counts, planned in cells:
+        has_color = counts["No recorded errors"] < planned
+        ax.text(column, row, str(pages[cv_ids[column]]), ha="center", va="center", fontsize=8,
+                fontweight="bold", color="white" if has_color else "#333333",
+                path_effects=[path_effects.withStroke(linewidth=2, foreground="#333333")] if has_color else [])
+    ax.set_xticks(range(len(cv_ids)), cv_ids, rotation=90)
+    ax.set_yticks(range(len(runs)), [LABELS.get(run_id, run["title"]) for run_id, run in runs])
+    ax.set(xlim=(-0.5, max(0.5, len(cv_ids) - 0.5)), ylim=(len(runs) - 0.5, -0.5),
+           title="Execution errors and repairs per CV" if include_repairs
+           else "Execution errors per CV and configuration")
+    if ax.containers:
+        ax.legend(handles=ax.containers, loc="upper center", bbox_to_anchor=(0.5, -0.30),
+                  ncol=4, frameon=False)
+    plt.show()
+
+
+def show_cv_json(run_id, cv_id, repetition=1):
+    """Print the complete saved structured extraction for one archived attempt."""
+    runs = dict(_archived_runs())
+    if run_id not in runs:
+        raise ValueError(f"Unknown archived run ID: {run_id}")
+
+    run = runs[run_id]
+    cv_id = cv_id.strip().upper()
+    if cv_id not in run["document_attempts"]:
+        raise ValueError(f"{cv_id} was not planned for run {run_id}.")
+    if not 1 <= repetition <= run["repetitions_per_document"]:
+        raise ValueError(f"Choose a repetition from 1 to {run['repetitions_per_document']}.")
+
+    folder = ROOT / "data" / run["path"]
+    config = _read_json(folder / "config.json")
+    stage = next((stage["name"] for stage in reversed(config["stages"])
+                  if stage["method"] in {"llm_structuring", "vlm_structuring"}), None)
+    if stage is None:
+        print(f"Run {run_id} has no CV structuring stage.")
+        return
+
+    attempt = folder / "documents" / cv_id / f"repeat_{repetition:03d}"
+    output = attempt / stage / "extraction.json"
+    if not output.is_file():
+        report = attempt / "report.json"
+        status = _read_json(report)["status"] if report.is_file() else "no final attempt report"
+        print(f"No saved extraction JSON for {cv_id}, repetition {repetition} ({status}).")
+        return
+
+    print(output.read_text(encoding="utf-8-sig"))

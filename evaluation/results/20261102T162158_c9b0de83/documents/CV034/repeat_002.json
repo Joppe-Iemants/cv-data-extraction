@@ -1,7 +1,614 @@
 {
   "document_id": "CV034",
   "repetition": 2,
-  "overall": null,
+  "overall": {
+    "correct": 33,
+    "missing": 5,
+    "incorrect": 5,
+    "unexpected": 21,
+    "expected_facts": 43,
+    "predicted_facts": 59,
+    "precision": 0.559322033898305,
+    "recall": 0.7674418604651163,
+    "f1": 0.6470588235294118
+  },
   "extraction_status": "error",
-  "status": "extraction_failed"
+  "prediction_source": "repair",
+  "prediction_path": "data/archived_runs/20261102T162158_c9b0de83/documents/CV034/repeat_002/repair/extraction.json",
+  "prediction_sha256": "923a99e68da7ecdf9dcc8305a2b9d0e5f96478cc027c500d22124234722f05a0",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 2,
+      "missing": 0,
+      "incorrect": 2,
+      "unexpected": 0,
+      "expected_facts": 4,
+      "predicted_facts": 4,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5
+    },
+    "work_experience": {
+      "correct": 14,
+      "missing": 0,
+      "incorrect": 1,
+      "unexpected": 9,
+      "expected_facts": 15,
+      "predicted_facts": 24,
+      "precision": 0.5833333333333334,
+      "recall": 0.9333333333333333,
+      "f1": 0.717948717948718
+    },
+    "projects": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "education": {
+      "correct": 4,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 4,
+      "expected_facts": 4,
+      "predicted_facts": 8,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666
+    },
+    "skills": {
+      "correct": 9,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 9,
+      "predicted_facts": 9,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "languages": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "certifications": {
+      "correct": 4,
+      "missing": 5,
+      "incorrect": 2,
+      "unexpected": 0,
+      "expected_facts": 11,
+      "predicted_facts": 6,
+      "precision": 0.6666666666666666,
+      "recall": 0.36363636363636365,
+      "f1": 0.47058823529411764
+    },
+    "training": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 8,
+      "expected_facts": 0,
+      "predicted_facts": 8,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0
+    }
+  },
+  "differences": [
+    {
+      "path": "personal_information.full_name",
+      "result": "incorrect",
+      "expected": "John Doe ESQ",
+      "actual": "JOHN DOE"
+    },
+    {
+      "path": "personal_information.headline",
+      "result": "incorrect",
+      "expected": "CRIMINAL DEFENSE COUNSEL - WHITE COLLAR & REGULATORY ENFORCEMENT",
+      "actual": "CRIMINAL DEFENSE COUNSEL-WHITE COLLAR & REGULATORY ENFORCEMENT."
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Federal Grand Jury Representation"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:1]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "SEC and DOJ Investigations"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:2]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Healthcare Fraud Defense (False Claims Act)"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:3]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Internal Corporate Investigations"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:4]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Trial Advocacy"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:5]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Plea Negotiation"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:6]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Public Corruption Defense"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:7]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Voluntary Disclosure Strategy"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:8]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Parallel Proceedings Coordination (Civil and Criminal)"
+    },
+    {
+      "path": "work_experience[2->2].employer",
+      "result": "incorrect",
+      "expected": "U.S. Attorney's Office, Nothern District of Illinois",
+      "actual": "U.S. Attorney's Office, Northern District of Illinois"
+    },
+    {
+      "path": "education[0->0].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2014"
+    },
+    {
+      "path": "education[0->0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2011"
+    },
+    {
+      "path": "education[1->1].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2011"
+    },
+    {
+      "path": "education[1->1].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2007"
+    },
+    {
+      "path": "certifications[2->0].name",
+      "result": "incorrect",
+      "expected": "Certificate, White collar crime Institute",
+      "actual": "White Collar Crime Institute"
+    },
+    {
+      "path": "certifications[0->1].name",
+      "result": "incorrect",
+      "expected": "Certificate in corporate internal investigations",
+      "actual": "Corporate Internal Investigations"
+    },
+    {
+      "path": "certifications[reference:1].date",
+      "result": "missing",
+      "expected": "2011",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:1].issuer",
+      "result": "missing",
+      "expected": "State of Illinois",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:1].name",
+      "result": "missing",
+      "expected": "Licensed to practice",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:3].issuer",
+      "result": "missing",
+      "expected": "U.S. District Court, Nothern District of Illinois",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:3].name",
+      "result": "missing",
+      "expected": "Admitted to practice",
+      "actual": null
+    },
+    {
+      "path": "training[prediction:0].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2021"
+    },
+    {
+      "path": "training[prediction:0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2021"
+    },
+    {
+      "path": "training[prediction:0].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "White Collar Crime Institute program"
+    },
+    {
+      "path": "training[prediction:0].provider",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Georgetown Law"
+    },
+    {
+      "path": "training[prediction:1].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2023"
+    },
+    {
+      "path": "training[prediction:1].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2023"
+    },
+    {
+      "path": "training[prediction:1].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Corporate Internal Investigations"
+    },
+    {
+      "path": "training[prediction:1].provider",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "American Bar Association"
+    }
+  ],
+  "matching_review_required": true,
+  "matching_warnings": [
+    {
+      "path": "work_experience",
+      "reference_index": 2,
+      "prediction_index": 2,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "certifications",
+      "reference_index": 2,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "certifications",
+      "reference_index": 0,
+      "prediction_index": 1,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    }
+  ],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 17,
+    "expected_facts": 0,
+    "predicted_facts": 17,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "work_experience[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[0->0].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "work_experience[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[2->2].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "education[0->0].source_pages",
+        "result": "unexpected",
+        "page": 3,
+        "count": 1
+      },
+      {
+        "path": "education[1->1].source_pages",
+        "result": "unexpected",
+        "page": 3,
+        "count": 1
+      },
+      {
+        "path": "certifications[2->0].source_pages",
+        "result": "unexpected",
+        "page": 3,
+        "count": 1
+      },
+      {
+        "path": "certifications[0->1].source_pages",
+        "result": "unexpected",
+        "page": 3,
+        "count": 1
+      },
+      {
+        "path": "training[prediction:0].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "training[prediction:1].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[0].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[1].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[2].source_pages",
+        "result": "unexpected",
+        "page": 3,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[3].source_pages",
+        "result": "unexpected",
+        "page": 3,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[4].source_pages",
+        "result": "unexpected",
+        "page": 3,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[5].source_pages",
+        "result": "unexpected",
+        "page": 3,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[6].source_pages",
+        "result": "unexpected",
+        "page": 3,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "summary",
+        "content": "White collar criminal defense attorney with 11 years representing individuals and corporations in federal securities fraud, healthcare fraud, and public corruption investigations. Former Assistant United States Attorney with trial experience now applied to defense-side representation before federal grand juries, the SEC, and DOJ. Known within the local bar, somewhat informally, as \"the closer\" for a track record of pre-indictment resolutions, a reputation that has become as much a source of referrals as any formal marketing the practice has done."
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Represent corporate and individual clients in federal white collar investigations, achieving pre-indictment resolution or declination in the majority of matters handled since founding practice.",
+          "Lead counsel in a significant healthcare fraud investigation involving a regional hospital system, negotiating a civil resolution that avoided criminal charges against 3 individual physician clients.",
+          "Conduct internal investigations for corporate boards facing regulatory inquiry, typically engaged within days of an initial subpoena or investigative demand.",
+          "Built the firm's voluntary self-disclosure protocol, used to advise 4 corporate clients on the risk tradeoffs of proactive disclosure to DOJ ahead of an anticipated inquiry.",
+          "Grew the practice from a solo founding to 3 partners and 4 associates over five years, while maintaining personal involvement as lead or co-lead counsel on every matter above a defined exposure threshold.",
+          "Coordinated parallel civil and criminal proceedings for 5 corporate clients simultaneously facing SEC civil enforcement and a related DOJ criminal inquiry, managing a unified defense strategy across both tracks.",
+          "Represented an individual corporate officer client in a whistleblower-triggered SEC investigation, negotiation a resolution that avoided any admission of wrongdoing.",
+          "Built out the practice's document-review protocol for large-scale internal investigations, now standard procedure for any engagement involving more than 50,000 responsive documents."
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Represented individual and corporate clients in SEC enforcement matters and parallel criminal investigations.",
+          "First-chaired 4 federal jury trials during this period, obtaining acquittal or favorable verdict in 3.",
+          "Built relationships with 3 forensic accounting firms regularly retained as testifying experts in securities fraud matters handled by the practice group."
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Prosecuted federal securities fraud and public corruption cases, first chairing 2 federal jury trials and managing grand jury investigations.",
+          "Supervised 2 case agents on a multi-year public corruption investigation resulting in indictment of 3 defendants.",
+          "Presented complex financial evidence to grand juries in 6 separate securities fraud investigations, working closely with SEC enforcement staff on parallel civil referrals."
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "AWARDS AND RECOGNITION.",
+            "text": "Recognized by a Chicago business journal as one of the city's notable young defense attorneys\nNamed to a regional legal publication's list of leading white collar defense attorneys"
+          },
+          {
+            "source_pages": [],
+            "heading": "NOTABLE MATTERS",
+            "text": "Healthcare fraud investigation referenced above remains the highest-exposure matter resolved by the practice to date, avoiding criminal charges for 3 individual physicians through a negotiated civil resolution following an 11-month investigation. Coordinated parallel SEC and DOJ proceedings for a corporate client facing simultaneous civil and criminal exposure, resulting in a negotiated non-prosecution agreement after extensive cooperation credit negotiations with both agencies. Represented an individual client in a federal securities fraud grand jury investigation that concluded in a declination without indictment after an 8-month engagement, a result the client’s subsequent civil litigation counsel described as having materially strengthened their negotiating position in a related shareholder suit."
+          },
+          {
+            "source_pages": [],
+            "heading": "PROFESSIONAL AFFILIATIONS",
+            "text": "National Association of Criminal Defense Lawyers, member since 2016. Federal Bar Association, Chicago Chapter. Occasional CLE presenter, Illinois State Bar Association white collar practice section, 2020 to present."
+          },
+          {
+            "source_pages": [],
+            "heading": "SPEAKING ENGAGEMENTS & COMMUNITY INVOLVEMENT",
+            "text": "Presented on voluntary self-disclosure risk tradeoffs at the Illinois State Bar Association’s White Collar practice CLE series, most recently 2023. Guest panelist, a regional corporate compliance officers’ association annual conference, invited 2022, speaking on parallel civil-criminal proceedings strategy. Provides pro bono consultation, informally and on an as-needed basis, to a nonprofit legal clinic serving small business owners facing regulatory inquiry."
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "Attorney Work Product-CONFIDENTIAL DRAFT",
+          "Doe walked our board through an SEC inquiry like he already knew how it would end. He didn't, of course, but I've never seen a client this calm during a subpoena response. - Senior partner, a chicago regulatory Compliance firm."
+        ]
+      },
+      {
+        "path": "summary",
+        "content": "White collar criminal defense attorney with 11 years representing individuals and corporations in federal securities fraud, healthcare fraud, and public corruption investigations. Former Assistant United States Attorney with trial experience now applied to defense-side representation before federal grand juries, the SEC, and DOJ. Known within the local bar, somewhat informally, as \"the closer\" for a track record of pre-indictment resolutions, a reputation that has become as much a source of referrals as any formal marketing the practice has done."
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Represent corporate and individual clients in federal white collar investigations achieving pre-indictment resolution or declination in the majority of matters handled since founding practice.",
+          "Lead counsel in a significant healthcare fraud investigation involving a regional hospital system, negotiating a civil resolution that avoided criminal charges against 3 individual physician clients.",
+          "Conduct internal investigations for corporate boards facing regulatory inquiry, typically engaged within days of an initial subpoena or investigative demand.",
+          "Built the firm's voluntary self-disclosure protocol, used to advise 4 corporate clients on the risk tradeoffs of proactive disclosure to DOJ ahead of an anticipated inquiry.",
+          "Grew the practice from a solo founding to 3 partners and 4 associates over five years, while maintaining personal involvement as lead or co-lead counsel on every matter above a defined exposure threshold.",
+          "Coordinated parallel civil and criminal proceedings for 5 corporate clients simultaneously facing SEC civil enforcement and a related DOJ criminal inquiry, managing a unified defense strategy across both tracks.",
+          "Represented an individual corporate officer client in a whistleblower-triggered SEC investigation, negotiation a resolution that avoided any admission of wrongdoing.",
+          "Built out the practice's document-review protocol for large-scale internal investigations, now standard procedure for any engagement involving more than 50,000 responsive documents."
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Represented individual and corporate clients in SEC enforcement matters and parallel criminal investigations.",
+          "First-chaired 4 federal jury trials during this period, obtaining acquittal or favorable verdict in 3.",
+          "Built relationships with 3 forensic accounting firms regularly retained as testifying experts in securities fraud matters handled by the practice group."
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Prosecuted federal securities fraud and public corruption cases, first chairing 2 federal jury trials and managing grand jury investigations.",
+          "Supervised 2 case agents on a multi-year public corruption investigation resulting in indictment of 3 defendants.",
+          "Presented complex financial evidence to grand juries in 6 separate securities fraud investigations, working closely with SEC enforcement staff on parallel civil referrals."
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [
+              2
+            ],
+            "heading": "NOTABLE MATTERS",
+            "text": "Healthcare fraud investigation referenced above remains the highest-exposure matter resolved by the practice to date, avoiding criminal charges for 3 individual physicians through a negotiated civil resolution following an 11-month investigation. Coordinated parallel SEC and DOJ proceedings for a corporate client facing simultaneous civil and criminal exposure, resulting in a negotiated non-prosecution agreement after extensive cooperation credit negotiations with both agencies. Represented an individual client in a federal securities fraud grand jury investigation that concluded in declination without indictment after an 8-month engagement, a result the client's subsequent civil litigation counsel described as having materially strengthened their negotiation position in a related shareholder suit."
+          },
+          {
+            "source_pages": [
+              2
+            ],
+            "heading": "PROFESSIONAL DEVELOPMENT & CONTINUING EDUCATION",
+            "text": "Completed the White Collar Crime Institute program at Georgetown Law, 2021, and a separate certificate in Corporate Internal Investigations through the American Bar Association, 2023. Presents annually at the Illinois State Bar Association's White Collar practice section CLE Series. Since 2020, most recently on voluntary self-disclosure risk tradeoffs. Maintains a standing relationship with 3 forensic accounting firms for ongoing case-specific training on financial fraud detection methodology relevant to current casework."
+          },
+          {
+            "source_pages": [
+              3
+            ],
+            "heading": "EDUCATION",
+            "text": "J.D., Northwestern Pritzker School of Law\nB.S., Accounting, University of Illinois at Urbana-Champaign"
+          },
+          {
+            "source_pages": [
+              3
+            ],
+            "heading": "BAR ADMISSIONS & CERTIFICATIONS",
+            "text": "Licensed to practice, State of Illinois, admitted 2011 (prior to matters listed above); earlier private practice years omitted per current resume scope). Admitted to practice, U.S. District Court, Northern District of Illinois, and U.S. Court of Appeals, Seventh Circuit. Certificate, White Collar Crime Institute, Georgetown Law, completed 2021. Certificate, Corporate Internal Investigations, American Bar Association, completed 2023."
+          },
+          {
+            "source_pages": [
+              3
+            ],
+            "heading": "PROFESSIONAL AFFILIATIONS",
+            "text": "National Association of Criminal Defense Lawyers, member since 2016. Federal Bar Association, Chicago chapter. Occasional CLE presenter, Illinois State Bar Association white collar practice section, 2020 to present."
+          },
+          {
+            "source_pages": [
+              3
+            ],
+            "heading": "AWARDS AND RECOGNITION",
+            "text": "Named to a regional legal publication's list of leading white collar defense attorneys, 3 consecutive years, 2022-2024. Recognized by a Chicago business journal as one of the city's notable young defense attorneys, 2019, shortly after founding the current practice."
+          },
+          {
+            "source_pages": [
+              3
+            ],
+            "heading": "SPEAKING ENGAGEMENTS & COMMUNITY INVOLVEMENT",
+            "text": "Presented on voluntary self-disclosure risk tradeoffs at the Illinois State Bar Association's White collar practice CLE Series, most recently 2023. Guest panelist, a regional corporate compliance officers' association annual conference, invited 2023, speaking on parallel civil-criminal proceedings strategy. Provides pro bono consultation, informally and on an as-needed basis, to a nonprofit legal clinic serving small business owners facing regulatory inquiries."
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
 }

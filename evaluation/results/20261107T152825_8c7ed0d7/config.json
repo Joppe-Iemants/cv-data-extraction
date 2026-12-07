@@ -2,15 +2,15 @@
   "source_run_id": "20261107T152825_8c7ed0d7",
   "source_path": "data\\archived_runs\\20261107T152825_8c7ed0d7",
   "source_config_sha256": "fb36106d7b8b5fc2d6a0a1977d12dcba6f941a808b753f7b653a4e6b18199442",
-  "evaluator_version": "1.2",
+  "evaluator_version": "1.3",
   "evaluator_files_sha256": {
-    "runner.py": "e0261cc7257818b83c414a21016359a961dc5f580cbf53e08464608b9d45a201",
+    "runner.py": "d5d79ba66f83d932e4a10f49688e6e6e095f2a185f967e4b48634c6e519fd222",
     "scoring.py": "01a6ca2ff326ee2aabfb0765d8e199038941c24c19a72ed65fb1d35358406966",
     "matching.py": "e55c6004bf3ffebc386d5ff393537bf130f0a24a884b953c481ea7670e25cac0",
     "normalization.py": "381b3a610d3563fd314346d7045ef34b8f3644f1dc8bbe029d916fd306a75df1"
   },
   "schema_sha256": "6d6c66afab90cf96b4d77788748ece8eaf81d014278932272cacf1756e0f1cf3",
-  "evaluated_at_utc": "2026-12-07T11:28:55.139494+00:00",
+  "evaluated_at_utc": "2026-12-07T14:07:00.665033+00:00",
   "provenance_policy": "empty",
   "references": {
     "CV001": {

@@ -1,0 +1,345 @@
+{
+  "personal_information": {
+    "source_pages": [],
+    "full_name": "ACHRAF NAJMI",
+    "headline": "ÉLECTRO INFO PHYSICIEN",
+    "emails": [
+      "najmi.achraf@gmail.com"
+    ],
+    "phones": [
+      "+212 6 22 90 22 21"
+    ],
+    "location": "Casablanca, Maroc",
+    "weblinks": [
+      {
+        "url": "github.com/NajmiAchraf",
+        "platform": "github"
+      },
+      {
+        "url": "stackoverflow.com/users/12854948",
+        "platform": "stack overflow"
+      },
+      {
+        "url": "linkedin.com/in/najmiachraf",
+        "platform": "linkedin"
+      }
+    ],
+    "details": [
+      "Né le: 24/07/1994",
+      "Permis: B"
+    ]
+  },
+  "summary": "Je suis diplômé en Physique Électronique avec une expérience de travail dans des projets de recherche. Je suis toujours à la recherche de nouveaux projets interdisciplinaires passionnants liés à la physique.",
+  "work_experience": [],
+  "projects": [
+    {
+      "source_pages": [],
+      "name": "Hydrogéologie",
+      "organization": "NajmiAchraf",
+      "client": "PROJET PRIVÉ",
+      "role": "Début du Projet Hydrogéologie",
+      "dates": {
+        "start": "2/2021",
+        "end": null,
+        "duration": null
+      },
+      "details": [
+        "Hydrologie des eaux souterraines"
+      ],
+      "skills": []
+    },
+    {
+      "source_pages": [],
+      "name": "Gmail",
+      "organization": "NajmiAchraf",
+      "client": "PROJET PRIVÉ",
+      "role": "Début du Projet Gmail",
+      "dates": {
+        "start": "9/2020",
+        "end": null,
+        "duration": null
+      },
+      "details": [
+        "Expéditeur CSV de Google messagerie"
+      ],
+      "skills": []
+    },
+    {
+      "source_pages": [],
+      "name": "MathPy",
+      "organization": "NajmiAchraf",
+      "client": "PROJET PRIVÉ",
+      "role": "Début du Projet MathPy",
+      "dates": {
+        "start": "12/2019",
+        "end": null,
+        "duration": null
+      },
+      "details": [
+        "Calculatrice Scientifique Moderne"
+      ],
+      "skills": []
+    }
+  ],
+  "education": [
+    {
+      "source_pages": [],
+      "institution": "Université Hassan II de Casablanca",
+      "qualification": "Faculté des Sciences Ben M'sik",
+      "dates": {
+        "start": "6/2019",
+        "end": null,
+        "duration": null
+      },
+      "details": [
+        "Licence d'Études Fondamentales (LEF)",
+        "Filière : Science Matière Physique",
+        "Parcours : Électronique"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "source_pages": [],
+      "name": "Python 3",
+      "proficiency": {
+        "text": null,
+        "type": "bars",
+        "value": 1.0,
+        "maximum": 5.0
+      },
+      "details": []
+    },
+    {
+      "source_pages": [],
+      "name": "C",
+      "proficiency": {
+        "text": null,
+        "type": "bars",
+        "value": 1.0,
+        "maximum": 5.0
+      },
+      "details": []
+    },
+    {
+      "source_pages": [],
+      "name": "Syntaxe",
+      "proficiency": {
+        "text": null,
+        "type": "bars",
+        "value": 1.0,
+        "maximum": 5.0
+      },
+      "details": []
+    },
+    {
+      "source_pages": [],
+      "name": "Bibliothèques",
+      "proficiency": {
+        "text": null,
+        "type": "bars",
+        "value": 1.0,
+        "maximum": 5.0
+      },
+      "details": []
+    },
+    {
+      "source_pages": [],
+      "name": "Data Science",
+      "proficiency": {
+        "text": null,
+        "type": "bars",
+        "value": 1.0,
+        "maximum": 5.0
+      },
+      "details": []
+    },
+    {
+      "source_pages": [],
+      "name": "GUI",
+      "proficiency": {
+        "text": null,
+        "type": "bars",
+        "value": 1.0,
+        "maximum": 5.0
+      },
+      "details": []
+    },
+    {
+      "source_pages": [],
+      "name": "Data Analyse",
+      "proficiency": {
+        "text": null,
+        "type": "bars",
+        "value": 1.0,
+        "maximum": 5.0
+      },
+      "details": []
+    },
+    {
+      "source_pages": [],
+      "name": "intégré",
+      "proficiency": {
+        "text": null,
+        "type": "bars",
+        "value": 1.0,
+        "maximum": 5.0
+      },
+      "details": []
+    },
+    {
+      "source_pages": [],
+      "name": "pyinstaller",
+      "proficiency": {
+        "text": null,
+        "type": "bars",
+        "value": 1.0,
+        "maximum": 5.0
+      },
+      "details": []
+    },
+    {
+      "source_pages": [],
+      "name": "matplotlib",
+      "proficiency": {
+        "text": null,
+        "type": "bars",
+        "value": 1.0,
+        "maximum": 5.0
+      },
+      "details": []
+    },
+    {
+      "source_pages": [],
+      "name": "sympy",
+      "proficiency": {
+        "text": null,
+        "type": "bars",
+        "value": 1.0,
+        "maximum": 5.0
+      },
+      "details": []
+    },
+    {
+      "source_pages": [],
+      "name": "tkinter",
+      "proficiency": {
+        "text": null,
+        "type": "bars",
+        "value": 1.0,
+        "maximum": 5.0
+      },
+      "details": []
+    },
+    {
+      "source_pages": [],
+      "name": "numpy",
+      "proficiency": {
+        "text": null,
+        "type": "bars",
+        "value": 1.0,
+        "maximum": 5.0
+      },
+      "details": []
+    },
+    {
+      "source_pages": [],
+      "name": "pandas",
+      "proficiency": {
+        "text": null,
+        "type": "bars",
+        "value": 1.0,
+        "maximum": 5.0
+      },
+      "details": []
+    }
+  ],
+  "languages": [
+    {
+      "source_pages": [],
+      "name": "Français",
+      "proficiency": {
+        "text": "B2",
+        "type": null,
+        "value": null,
+        "maximum": null
+      },
+      "details": []
+    },
+    {
+      "source_pages": [],
+      "name": "Anglais",
+      "proficiency": {
+        "text": "A2",
+        "type": null,
+        "value": null,
+        "maximum": null
+      },
+      "details": []
+    }
+  ],
+  "certifications": [
+    {
+      "source_pages": [],
+      "name": "Scientific Computing with Python Developer Certification",
+      "issuer": "freecodecamp.org",
+      "date": "3/2021",
+      "details": [
+        "najmiachraf/scientific-computing-with-python-v7"
+      ]
+    }
+  ],
+  "training": [
+    {
+      "source_pages": [],
+      "name": "Un mois intensif dans UM6P Piscine d'école 1337 42 network",
+      "provider": null,
+      "dates": {
+        "start": "7/2021",
+        "end": null,
+        "duration": null
+      },
+      "details": [
+        "github.com/NajmiAchraf/1337_Piscine"
+      ]
+    },
+    {
+      "source_pages": [],
+      "name": "Débutter à apprendre Python",
+      "provider": null,
+      "dates": {
+        "start": "9/2019",
+        "end": null,
+        "duration": null
+      },
+      "details": []
+    }
+  ],
+  "additional_sections": [
+    {
+      "source_pages": [],
+      "heading": "COMPETENCES",
+      "text": "La plus grande partie de ma contribution à mon travail se situe dans le domaine du développement et maintenance informatique."
+    },
+    {
+      "source_pages": [],
+      "heading": "SOFTWARE PROGRAMS",
+      "text": "PyCharm\nMD\nCLion\nTerminal\nProteus\ngit"
+    },
+    {
+      "source_pages": [],
+      "heading": "OS",
+      "text": "Windows\nmacOS"
+    },
+    {
+      "source_pages": [],
+      "heading": "DEVELOPPEMENT INFORMATIQUE",
+      "text": "J'utilise régulièrement pour mes projets de développement PyCharm et CLion comme IDE, et j'utilise pour la capture schématique et la simulation Proteus CAD.\nActuellement, je développe des applications en temps réel avec Python, et crée une interface graphique avec tkinter, et extrait du script 'file.py' un fichier exécutable par pyinstaller en utilisant auto py to exe."
+    },
+    {
+      "source_pages": [],
+      "heading": "ACTIVITES",
+      "text": "Tutoriels\nActualités Tech\nJeux Cérébrale\nSport\nParfois les dominantes activités que je pratique est de naviguer sur internet à la recherche de nouvelles sur le monde d'informatique et entraine sur tous les tutoriels qui m'intéresse.\n8 repos publique dans mon Compte GitHub"
+    }
+  ]
+}

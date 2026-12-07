@@ -1,7 +1,553 @@
 {
   "document_id": "CV026",
   "repetition": 1,
-  "overall": null,
+  "overall": {
+    "correct": 58,
+    "missing": 11,
+    "incorrect": 4,
+    "unexpected": 22,
+    "expected_facts": 73,
+    "predicted_facts": 84,
+    "precision": 0.6904761904761905,
+    "recall": 0.7945205479452054,
+    "f1": 0.7388535031847133
+  },
   "extraction_status": "error",
-  "status": "extraction_failed"
+  "prediction_source": "repair",
+  "prediction_path": "data/archived_runs/20261102T162158_c9b0de83/documents/CV026/repeat_001/repair/extraction.json",
+  "prediction_sha256": "9ad8cc35ab396b36f81e02edcbf7dfa4d99793cd93b118afc5302892e1bdc324",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 4,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 3,
+      "expected_facts": 4,
+      "predicted_facts": 7,
+      "precision": 0.5714285714285714,
+      "recall": 1.0,
+      "f1": 0.7272727272727273
+    },
+    "work_experience": {
+      "correct": 19,
+      "missing": 4,
+      "incorrect": 1,
+      "unexpected": 16,
+      "expected_facts": 24,
+      "predicted_facts": 36,
+      "precision": 0.5277777777777778,
+      "recall": 0.7916666666666666,
+      "f1": 0.6333333333333333
+    },
+    "projects": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "education": {
+      "correct": 6,
+      "missing": 3,
+      "incorrect": 0,
+      "unexpected": 3,
+      "expected_facts": 9,
+      "predicted_facts": 9,
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1": 0.6666666666666666
+    },
+    "skills": {
+      "correct": 22,
+      "missing": 3,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 25,
+      "predicted_facts": 22,
+      "precision": 1.0,
+      "recall": 0.88,
+      "f1": 0.9361702127659575
+    },
+    "languages": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "certifications": {
+      "correct": 7,
+      "missing": 1,
+      "incorrect": 3,
+      "unexpected": 0,
+      "expected_facts": 11,
+      "predicted_facts": 10,
+      "precision": 0.7,
+      "recall": 0.6363636363636364,
+      "f1": 0.6666666666666666
+    },
+    "training": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  },
+  "differences": [
+    {
+      "path": "personal_information.headline",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Supply chain leader with 23 years across strategy, operations planning, sourcing, budgeting, and program/project delivery."
+    },
+    {
+      "path": "personal_information.weblinks[prediction:0].platform",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "LinkedIn"
+    },
+    {
+      "path": "personal_information.weblinks[prediction:0].url",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "https://linkedin.com/in/johnking315"
+    },
+    {
+      "path": "work_experience[0->0].skills[reference:0]",
+      "result": "missing",
+      "expected": "GATES",
+      "actual": null
+    },
+    {
+      "path": "work_experience[0->0].skills[reference:1]",
+      "result": "missing",
+      "expected": "ICODES",
+      "actual": null
+    },
+    {
+      "path": "work_experience[0->0].skills[reference:2]",
+      "result": "missing",
+      "expected": "SAP",
+      "actual": null
+    },
+    {
+      "path": "work_experience[0->0].skills[reference:3]",
+      "result": "missing",
+      "expected": "GCSS",
+      "actual": null
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Program Delivery"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:1]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Operations Leadership"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:2]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Resilience Planning"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:3]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Strategic Roadmapping"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:4]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Vendor Negotiations"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:5]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "budget control"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:6]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Risk Reduction"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:7]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Materials Planning"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:8]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Quality Assurance"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:9]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "People Leadership"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:10]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Supply Chain Operations"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:11]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Cross-team Coordination"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:12]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Team Relationship Building"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:13]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Learning & Development"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:14]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Account Management & Client Relations"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:15]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Business Software"
+    },
+    {
+      "path": "work_experience[3->3].role",
+      "result": "incorrect",
+      "expected": "Company Staff/Logistics Manager/Captain (O-3)",
+      "actual": "Staff/Logistics Manager/Captain (O-3)"
+    },
+    {
+      "path": "education[0->0].dates.end",
+      "result": "missing",
+      "expected": "2020",
+      "actual": null
+    },
+    {
+      "path": "education[0->0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2020"
+    },
+    {
+      "path": "education[1->1].dates.end",
+      "result": "missing",
+      "expected": "2019",
+      "actual": null
+    },
+    {
+      "path": "education[1->1].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2019"
+    },
+    {
+      "path": "education[2->2].dates.end",
+      "result": "missing",
+      "expected": "2010",
+      "actual": null
+    },
+    {
+      "path": "education[2->2].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2010"
+    },
+    {
+      "path": "skills[reference:20].name",
+      "result": "missing",
+      "expected": "Google Workspace",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:21].name",
+      "result": "missing",
+      "expected": "Confluence",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:22].name",
+      "result": "missing",
+      "expected": "SAP ERP",
+      "actual": null
+    },
+    {
+      "path": "certifications[0->0].issuer",
+      "result": "missing",
+      "expected": "ASQ",
+      "actual": null
+    },
+    {
+      "path": "certifications[0->0].name",
+      "result": "incorrect",
+      "expected": "LSSGB, Lean Six Sigma Green Belt",
+      "actual": "LS5GB, Lean Six Sigma Green Belt, ASQ"
+    },
+    {
+      "path": "certifications[1->1].issuer",
+      "result": "incorrect",
+      "expected": "PMI",
+      "actual": "Project Management Institute"
+    },
+    {
+      "path": "certifications[1->1].name",
+      "result": "incorrect",
+      "expected": "PMI-ACP, Agile Certified Practitioner",
+      "actual": "PMI-ACP, Agile Certified Practitioner, PMI"
+    }
+  ],
+  "matching_review_required": true,
+  "matching_warnings": [
+    {
+      "path": "work_experience",
+      "reference_index": 3,
+      "prediction_index": 3,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "certifications",
+      "reference_index": 0,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "certifications",
+      "reference_index": 1,
+      "prediction_index": 1,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    }
+  ],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 12,
+    "expected_facts": 0,
+    "predicted_facts": 12,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "work_experience[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[2->2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[3->3].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[2->2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "certifications[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "certifications[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "certifications[2->2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "certifications[3->3].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "summary",
+        "content": "Supply chain leader with 23 years across strategy, operations planning, sourcing, budgeting, and program/project delivery. Served in the U.S. Army as a Logistics Officer. Proven people manager driving admin and org change, meeting targets, applying best practice, and improving processes. Skilled communicator with strong organization and presenting skills, focused on client experience. Background includes an MS in Supply Chain Management and a PMI-ACP, now working toward the PMP. Holds active Top Secret clearance."
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Directed end-to-end logistics for a Special Operations unit of 2,260 across five elements, sustaining global readiness without supply-driven delays.",
+          "Ran day-to-day logistics with 7 program leads overseeing compliance (ITAR/EAR), sourcing and purchasing, logistics moves, vehicle upkeep, inventory control, and asset management. Oversaw reviews that assigned financial liability for more than $4.4M in lost or damaged government assets over two years.",
+          "Orchestrated multimode freight using internal, strategic, and 3PL providers across road, maritime, and air networks. Used TMS tools (GATES, ICODES) and an SAP-backed logistics ERP (GCSS).",
+          "Reviewed OKRs each day to steer operations, ensure regulatory compliance, and deliver reliable, agile logistics support. Drove operational excellence that cut overhead, raised customer satisfaction, and simplified workflows, boosting scores 17% and saving $1M+ per year.",
+          "Engaged partners and vendors every day to meet targets and uphold customer satisfaction. Worked with the comptroller on deploying the $13.0M annual budget, aligning funding sources, methods, and controls.",
+          "Served as a direct report to the Commander. Cultivated strong stakeholder ties to advance the Commander’s vision, rolling out systems that aligned teams to enterprise goals. Also led Commander-sponsored initiatives and handled leadership communications.",
+          "Lead Program Manager for a 20-program portfolio advancing strategic goals with a $2.0M annual budget.",
+          "Coached, evaluated, and guided 9 cross-functional PMs, with all advancing to higher-responsibility roles. Advised eight units that went on to win multiple enterprise and defense logistics awards in recent fiscal years.",
+          "Planned and ran joint training across six directorates and 444+ staff over 580 square miles, stress-testing systems in conflict scenarios and raising critical task proficiency by 27% with zero injuries or losses."
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "Directed a 172-person, five-specialty team delivering parachutes to six organizations serving 7,504+ personnel within the 82nd Airborne Division. Accountable for workforce discipline, well-being, morale, and professional growth.",
+          "Counseled senior leaders on $1.1M in parachute ops, innovation, safety, output, and use while sustaining 97% readiness, 79% safety, and delivering 20,042+ defect-free canopies.",
+          "Converted stakeholder feedback into programs that met goals, lifted morale, boosted output by 27%, and cut misconduct by 38% over 15 months.",
+          "Drove org redesign to minimize customer impact over six months and advised executives on disposing $667,236+ in excess assets, avoiding large recurring maintenance costs."
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "HONORS & RECOGNITIONS",
+            "text": "Bronze Star Medal\nMeritorious Service Medal\nArmy Commendation Medal\nArmy Achievement Medal"
+          },
+          {
+            "source_pages": [],
+            "heading": "TECHNICAL STRENGTHS",
+            "text": "Google Workspace\nConfluence\nSAP ERP"
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "Served in the U.S. Army as a Logistics Officer. Proven people manager driving admin and org change, meeting targets, applying best practice, and improving processes. Skilled communicator with strong organization and presenting skills, focused on client experience. Background includes an MS in Supply Chain Management and a PMI-ACP, now working toward the PMP. Holds active Top Secret clearance."
+        ]
+      },
+      {
+        "path": "summary",
+        "content": "Supply chain leader with 23 years across strategy, operations planning, sourcing, budgeting, and program/project delivery. Served in the U.S. Army as a Logistics Officer. Proven people manager driving admin and org change, meeting targets, applying best practice, and improving processes. Skilled communicator with strong organization and presenting skills, focused on client experience. Background includes an MS in Supply Chain Management and a PMI-ACP, now working toward the PMP. Holds active Top Secret clearance."
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Directed end-to-end logistics for a Special Operations unit of 2,260 across five elements, sustaining global readiness without supply-driven delays.",
+          "Ran day-to-day logistics with 7 program leads overseeing compliance (ITAR/EAR), sourcing and purchasing, logistics moves, vehicle upkeep, inventory control, and asset management. Oversaw reviews that assigned financial liability for more than $4.4M in lost or damaged government assets over two years.",
+          "Orchestrated multimodal freight using internal, strategic, and 3PL providers across road, maritime, and air networks. Used TMS tools (GATES, ICODES) and an SAP-backed logistics ERP (GCSS).",
+          "Reviewed OKRs each day to steer operations, ensure regulatory compliance, and deliver reliable, agile logistics support. Drove operational excellence that cut overhead, raised customer satisfaction, and simplified workflows, boosting scores 17% and saving $1M+ per year.",
+          "Engaged partners and vendors every day to meet targets and uphold customer satisfaction. Worked with the comptroller on deploying the $13.0M annual budget, aligning funding sources, methods, and controls.",
+          "Served as a direct report to the Commander. Cultivated strong stakeholder ties to advance the Commander’s vision, rolling out systems that aligned teams to enterprise goals. Also led Commander-sponsored initiatives and handled leadership communications.",
+          "Lead Program Manager for a 20-program portfolio advancing strategic goals with a $2.0M annual budget.",
+          "Coached, evaluated, and guided 9 cross-functional PMs, with all advancing to higher-responsibility roles. Advised eight units that went on to win multiple enterprise and defense logistics awards in recent fiscal years.",
+          "Planned and ran joint training across six directorates and 444+ staff over 580 square miles, stress-testing systems in conflict scenarios and raising critical task proficiency by 27% with zero injuries or losses."
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [
+              1
+            ],
+            "heading": "TECHNICAL STRENGTHS",
+            "text": "Google Workspace | Confluence | SAP ERP"
+          },
+          {
+            "source_pages": [
+              1
+            ],
+            "heading": "HONORS & RECOGNITIONS",
+            "text": "Bronze Star Medal, 2004, 2009\nMeritorious Service Medal, 2017, 2019, 2023\nArmy Commendation Medal, 2005, 2007, 2008, 2009, 2014\nArmy Achievement Medal, 2001, 2002, 2003, 2004, 2005, 2006"
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
 }

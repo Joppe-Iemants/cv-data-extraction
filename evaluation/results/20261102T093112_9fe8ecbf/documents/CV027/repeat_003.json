@@ -1,7 +1,701 @@
 {
   "document_id": "CV027",
   "repetition": 3,
-  "overall": null,
+  "overall": {
+    "correct": 29,
+    "missing": 23,
+    "incorrect": 4,
+    "unexpected": 21,
+    "expected_facts": 56,
+    "predicted_facts": 54,
+    "precision": 0.5370370370370371,
+    "recall": 0.5178571428571429,
+    "f1": 0.5272727272727272
+  },
   "extraction_status": "error",
-  "status": "extraction_failed"
+  "prediction_source": "repair",
+  "prediction_path": "data/archived_runs/20261102T093112_9fe8ecbf/documents/CV027/repeat_003/repair/extraction.json",
+  "prediction_sha256": "142bff695fbb3f83d564ae94b66ca26b2375408a601bd5bf27939a6f0b1863ed",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 7,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 7,
+      "predicted_facts": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "work_experience": {
+      "correct": 13,
+      "missing": 1,
+      "incorrect": 3,
+      "unexpected": 16,
+      "expected_facts": 17,
+      "predicted_facts": 32,
+      "precision": 0.40625,
+      "recall": 0.7647058823529411,
+      "f1": 0.5306122448979592
+    },
+    "projects": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "education": {
+      "correct": 2,
+      "missing": 0,
+      "incorrect": 1,
+      "unexpected": 1,
+      "expected_facts": 3,
+      "predicted_facts": 4,
+      "precision": 0.5,
+      "recall": 0.6666666666666666,
+      "f1": 0.5714285714285714
+    },
+    "skills": {
+      "correct": 0,
+      "missing": 22,
+      "incorrect": 0,
+      "unexpected": 4,
+      "expected_facts": 22,
+      "predicted_facts": 4,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "languages": {
+      "correct": 4,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 4,
+      "predicted_facts": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "certifications": {
+      "correct": 3,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 3,
+      "predicted_facts": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "training": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  },
+  "differences": [
+    {
+      "path": "work_experience[0->0].client",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "US state health-agency"
+    },
+    {
+      "path": "work_experience[0->0].employer",
+      "result": "incorrect",
+      "expected": "Cognizant Technology Solutions India Pvt. Ltd.",
+      "actual": "Cognizant Technology Solutions India Pvt. Ltd., Hyderabad"
+    },
+    {
+      "path": "work_experience[0->0].skills[reference:0]",
+      "result": "missing",
+      "expected": "Pegasystems",
+      "actual": null
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Digital Ops & Case Handling"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:1]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Process Automation"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:2]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Compliance Systems"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:3]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Business Architecture & Ops Models"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:4]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "next-best-action design"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:5]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Priority Queuing"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:6]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Oracle RTD"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:7]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Pega Platform"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:8]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "IBM BPM"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:9]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Pega App Studio"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:10]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Visio, Confluence, Jira Align"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:11]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Executive stakeholder liaison"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:12]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Lean / XP, JAD"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:13]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Bids, RFX, MVPs"
+    },
+    {
+      "path": "work_experience[0->0].skills[prediction:14]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Coaching & BA Maturity"
+    },
+    {
+      "path": "work_experience[1->1].employer",
+      "result": "incorrect",
+      "expected": "Infosys Limited",
+      "actual": "Infosys Limited, Bangalore"
+    },
+    {
+      "path": "work_experience[2->2].employer",
+      "result": "incorrect",
+      "expected": "Kakatiya Infosolutions Pvt. Ltd.",
+      "actual": "Kakatiya Infosolutions Pvt. Ltd., Secunderabad"
+    },
+    {
+      "path": "education[0->0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2011"
+    },
+    {
+      "path": "education[0->0].institution",
+      "result": "incorrect",
+      "expected": "VNR VJIET, affiliated to JNTU Hyderabad",
+      "actual": "VNR VJIT, affiliated to JNTU Hyderabad"
+    },
+    {
+      "path": "skills[reference:0].name",
+      "result": "missing",
+      "expected": "Digital Ops & Case Handling",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:1].name",
+      "result": "missing",
+      "expected": "Process Automation",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:2].name",
+      "result": "missing",
+      "expected": "Compliance Systems",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:3].name",
+      "result": "missing",
+      "expected": "Business Architecture & Ops Models",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:4].name",
+      "result": "missing",
+      "expected": "next-best-action design",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:5].name",
+      "result": "missing",
+      "expected": "Priority Queuing",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:6].name",
+      "result": "missing",
+      "expected": "Oracle RTD",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:7].name",
+      "result": "missing",
+      "expected": "Pega GenAI",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:8].name",
+      "result": "missing",
+      "expected": "Pega Platform",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:9].name",
+      "result": "missing",
+      "expected": "IBM BPM",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:10].name",
+      "result": "missing",
+      "expected": "Pega App Studio",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:11].name",
+      "result": "missing",
+      "expected": "Visio",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:12].name",
+      "result": "missing",
+      "expected": "Confluence",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:13].name",
+      "result": "missing",
+      "expected": "Jira Align",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:14].name",
+      "result": "missing",
+      "expected": "Executive stakeholder liaison",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:15].name",
+      "result": "missing",
+      "expected": "Lean",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:16].name",
+      "result": "missing",
+      "expected": "XP",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:17].name",
+      "result": "missing",
+      "expected": "JAD",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:18].name",
+      "result": "missing",
+      "expected": "Bids",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:19].name",
+      "result": "missing",
+      "expected": "RFX",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:20].name",
+      "result": "missing",
+      "expected": "MVPs",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:21].name",
+      "result": "missing",
+      "expected": "Coaching & BA Maturity",
+      "actual": null
+    },
+    {
+      "path": "skills[prediction:0].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Platform and Design"
+    },
+    {
+      "path": "skills[prediction:1].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Decisions and ML"
+    },
+    {
+      "path": "skills[prediction:2].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Tools and systems"
+    },
+    {
+      "path": "skills[prediction:3].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Management"
+    }
+  ],
+  "matching_review_required": true,
+  "matching_warnings": [
+    {
+      "path": "work_experience",
+      "reference_index": 0,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "work_experience",
+      "reference_index": 1,
+      "prediction_index": 1,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "work_experience",
+      "reference_index": 2,
+      "prediction_index": 2,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "education",
+      "reference_index": 0,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    }
+  ],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 13,
+    "expected_facts": 0,
+    "predicted_facts": 13,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "work_experience[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[2->2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "languages[0->0].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "languages[1->1].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "languages[2->2].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "languages[3->3].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "certifications[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "certifications[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "certifications[2->2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[1].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "summary",
+        "content": "Pega Lead Business Architect bringing 15+ yrs rolling out large-scale solutions for US public-sector, healthcare and BFSI clients from Indian delivery centres. Adept at converting policy plus market goals toward robust Pegasystems workflows, record handling, and rules engines to raise intake pace, adherence, and productivity.\n\nDeep hands-on knowledge of Pegasystems design tooling, Direct Capture practices, envisioning, process automation, decision engines, plus responsible machine intelligence with human review gates. Seasoned at executive partner management, coaching analyst groups, change control, plus bid-phase solutioning."
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Owned full lifecycle results on Pegasystems solutions for a US state health-agency client under strict compliance norms.",
+          "Directed rollout of intake and vetting processes onto unified Pegasystems records and rules hubs, cutting turnaround by 27–40% with complete audit trails.",
+          "Facilitated Pegasystems envisioning and Direct Capture sessions with partners from operations, risk, compliance, and line units.",
+          "Established performance measures covering throughput, compliance conformance, and defect rework minimisation.",
+          "Implemented priority queuing and role-tailored process flows.",
+          "Leveraged Pegasystems design maps to secure upfront partner consensus.",
+          "Enabled responsible ML and Pega GenAI usage with governance controls.",
+          "Framed product objectives, theme groups, capabilities, and narratives mapped to compliance and rollout priorities.",
+          "Coached BA squads in Hyderabad and Bengaluru; supported RFP/bid-stage work."
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Facilitated Direct Capture workshops and refined scope details.",
+          "Managed product queue ordering and effort sizing.",
+          "Ran scrum events and served as domain expert.",
+          "Assisted user acceptance testing and QA.",
+          "Developed strong familiarity with Pegasystems methods, release norms, and large-scale solution patterns."
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Collected and assessed functional needs of co-operative bank users.",
+          "Converted needs into backlog narratives.",
+          "Assisted releases and QA for co-op bank clients (₹2,400 crore deposits)."
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "74.2%"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "AWARDS & RECOGNITION",
+            "text": "Rising Star Recognition\nKey Contributor"
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "Pega Lead Business Architect bringing 15+ yrs rolling out large-scale solutions for US public-sector, healthcare and BFSI clients from Indian delivery centres."
+        ]
+      },
+      {
+        "path": "summary",
+        "content": "Pega Lead Business Architect bringing 15+ yrs rolling out large-scale solutions for US public-sector, healthcare and BFSI clients from Indian delivery centres. Adept at converting policy plus market goals toward robust Pegasystems workflows, record handling, and rules engines to raise intake pace, adherence, and productivity. Deep hands-on knowledge of Pegasystems design tooling, Direct Capture practices, envisioning, process automation, decision engines, plus responsible machine intelligence with human review gates. Seasoned at executive partner management, coaching analyst groups, change control, plus bid-phase solutioning."
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Owned full lifecycle results on Pegasystems solutions for a US state health-agency client under strict compliance norms.",
+          "Directed rollout of intake and vetting processes onto unified Pegasystems records and rules hubs, cutting turnaround by 27–40% with complete audit trails.",
+          "Facilitated Pegasystems envisioning and Direct Capture sessions with partners from operations, risk, compliance, and line units.",
+          "Established performance measures covering throughput, compliance conformance, and defect rework minimisation.",
+          "Implemented priority queuing and role-tailored process flows.",
+          "Leveraged Pegasystems design maps to secure upfront partner consensus.",
+          "Enabled responsible ML and Pega GenAI usage with governance controls.",
+          "Framed product objectives, theme groups, capabilities, and narratives mapped to compliance and rollout priorities.",
+          "Coached BA squads in Hyderabad and Bengaluru; supported RFP/bid-stage work."
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Facilitated Direct Capture workshops and refined scope details.",
+          "Managed product queue ordering and effort sizing.",
+          "Ran scrum events and served as domain expert.",
+          "Assisted user acceptance testing and QA.",
+          "Developed strong familiarity with Pegasystems methods, release norms, and large-scale solution patterns."
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Collected and assessed functional needs of co-operative bank users.",
+          "Converted needs into backlog narratives.",
+          "Assisted releases and QA for co-op bank clients (₹2,400 crore deposits)."
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "74.2%"
+        ]
+      },
+      {
+        "path": "skills[0].details",
+        "content": [
+          "Digital Ops & Case Handling",
+          "Process Automation",
+          "Compliance Systems",
+          "Business Architecture & Ops Models"
+        ]
+      },
+      {
+        "path": "skills[1].details",
+        "content": [
+          "next-best-action design",
+          "Priority Queuing",
+          "Oracle RTD",
+          "Pega GenAI"
+        ]
+      },
+      {
+        "path": "skills[2].details",
+        "content": [
+          "Pega Platform",
+          "IBM BPM",
+          "Pega App Studio",
+          "Visio, Confluence, Jira Align"
+        ]
+      },
+      {
+        "path": "skills[3].details",
+        "content": [
+          "Executive stakeholder liaison",
+          "Lean / XP, JAD",
+          "Bids, RFX, MVPs",
+          "Coaching & BA Maturity"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [
+              1
+            ],
+            "heading": "AWARDS & RECOGNITION",
+            "text": "Rising Star Recognition – Infosys\nKey Contributor – Cognizant"
+          },
+          {
+            "source_pages": [
+              2
+            ],
+            "heading": "LANGUAGES",
+            "text": "English | Telugu | Hindi | Kannada"
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
 }

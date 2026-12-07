@@ -1,0 +1,522 @@
+{
+  "personal_information": {
+    "source_pages": [],
+    "full_name": "QUINTOUS EARL CREWS, JR., M.D.",
+    "headline": null,
+    "emails": [],
+    "phones": [],
+    "location": null,
+    "weblinks": [],
+    "details": [
+      "Date of Birth: 19 September 1929",
+      "Place of Birth: Port Arthur, Texas",
+      "Marital Status: Married 19 December 1954",
+      "Wife: Maybelle",
+      "Children: Quintous, III (3 Oct 55), Cynthia (6 Nov 57), Patricia (17 Mar 60), Victoria (2 Dec 68)"
+    ]
+  },
+  "summary": null,
+  "work_experience": [
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "Naval Dispensary, Long Beach, California",
+      "role": "Medical Officer",
+      "client": null,
+      "dates": {
+        "start": "1956-1958",
+        "end": "1958-1958",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "Naval Hospital, Oakland, California",
+      "role": "Medical Officer, Duty Instruction",
+      "client": null,
+      "dates": {
+        "start": "1958-1960",
+        "end": "1960-1960",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "Los Angeles Tumor Institute, Los Angeles, California",
+      "role": "Duty Instruction",
+      "client": null,
+      "dates": {
+        "start": "1960-1961",
+        "end": "1961-1961",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "Naval Hospital, Great Lakes, Illinois",
+      "role": "Assistant Chief, Radiology",
+      "client": null,
+      "dates": {
+        "start": "1961-1964",
+        "end": "1964-1964",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "Naval Hospital, Guam, Marianas Islands",
+      "role": "Chief, Radiology",
+      "client": null,
+      "dates": {
+        "start": "1964-1968",
+        "end": "1968-1968",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "M.D. Anderson Hospital, Houston, Texas",
+      "role": "Senior Fellow Radiotherapy, Duty Instruction",
+      "client": null,
+      "dates": {
+        "start": "1968-1969",
+        "end": "1969-1969",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "Naval Hospital, San Diego, California",
+      "role": "Assistant Chief, Radiology",
+      "client": null,
+      "dates": {
+        "start": "1969-1970",
+        "end": "1970-1970",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "Naval Regional Medical Center, San Diego, California",
+      "role": "Chief, Radiology",
+      "client": null,
+      "dates": {
+        "start": "1970-1976",
+        "end": "1976-1976",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "National Naval Medical Center, Bethesda, Maryland",
+      "role": "Director of Clinical Services",
+      "client": null,
+      "dates": {
+        "start": "1976-1978",
+        "end": "1978-1978",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "Naval Regional Medical Center, Long Beach, California",
+      "role": "Commanding Officer",
+      "client": null,
+      "dates": {
+        "start": "1978-Present",
+        "end": "1978-Present",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "Guam Memorial Hospital, Guam, Marianas Islands",
+      "role": "Consultant Radiologist",
+      "client": null,
+      "dates": {
+        "start": "1964-1968",
+        "end": "1968-1968",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "U. S. Trust Territories of Pacific, HQ Saipan, Marianas Islands",
+      "role": "Consultant Radiologist",
+      "client": null,
+      "dates": {
+        "start": "1964-1968",
+        "end": "1968-1968",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "Andersen Air Force Base, Guam, Marianas Islands",
+      "role": "Consultant Radiologist",
+      "client": null,
+      "dates": {
+        "start": "1964-1968",
+        "end": "1968-1968",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "Hospital Corps School, San Diego, California",
+      "role": "Professional Director of X-Ray Technique School",
+      "client": null,
+      "dates": {
+        "start": "1969-1976",
+        "end": "1976-1976",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "University of California, San Diego, California",
+      "role": "Associate Clinical Professor, Department of Radiology",
+      "client": null,
+      "dates": {
+        "start": "1970-1976",
+        "end": "1976-1976",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "University of Southern California School of Medicine, Los Angeles, California",
+      "role": "Assistant Clinical Professor of Radiology",
+      "client": null,
+      "dates": {
+        "start": "1970-1976",
+        "end": "1976-1976",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "American College of Radiology",
+      "role": "Naval Alternate Counselor",
+      "client": null,
+      "dates": {
+        "start": "1971-1973",
+        "end": "1973-1973",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "George Washington University, Washington, D. C.",
+      "role": "Clinical Professor of Radiology",
+      "client": null,
+      "dates": {
+        "start": "1973-1976",
+        "end": "1976-1976",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "Bureau of Medicine and Surgery, Department of the Navy",
+      "role": "Radiological Advisor to the Surgeon General",
+      "client": null,
+      "dates": {
+        "start": "1973-1978",
+        "end": "1978-1978",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "American College of Radiology",
+      "role": "Navy Counselor",
+      "client": null,
+      "dates": {
+        "start": "1974-Present",
+        "end": "1974-Present",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "American College of Radiology",
+      "role": "Fellow",
+      "client": null,
+      "dates": {
+        "start": "1974-Present",
+        "end": "1974-Present",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "Joint Review Committee on Education in Radiologic Technology",
+      "role": "Member",
+      "client": null,
+      "dates": {
+        "start": "1975-1980",
+        "end": "1980-1980",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "employer": "Uniformed Services University of the Health Sciences",
+      "role": "Associate Dean for Academic Affairs",
+      "client": null,
+      "dates": {
+        "start": "1977-1978",
+        "end": "1978-1978",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "employer": "Radiological Society of North America",
+      "role": "Navy Counselor",
+      "client": null,
+      "dates": {
+        "start": "1977-Present",
+        "end": "1977-Present",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "employer": "University of Southern California School of Medicine, Los Angeles, California",
+      "role": "Associate Clinical Professor of Radiology",
+      "client": null,
+      "dates": {
+        "start": "1979-Present",
+        "end": "1979-Present",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "employer": "Memorial Hospital Medical Center/UC, Irvine",
+      "role": "Attending Physician, Department of Health Services",
+      "client": null,
+      "dates": {
+        "start": "1979-Present",
+        "end": "1979-Present",
+        "duration": null
+      },
+      "location": null,
+      "details": [],
+      "skills": []
+    }
+  ],
+  "projects": [],
+  "education": [
+    {
+      "source_pages": [],
+      "institution": "Lamar Junior College, Beaumont, Texas",
+      "qualification": null,
+      "dates": {
+        "start": "1948",
+        "end": "1950",
+        "duration": null
+      },
+      "details": []
+    },
+    {
+      "source_pages": [],
+      "institution": "University of Texas, Austin, Texas",
+      "qualification": null,
+      "dates": {
+        "start": "1950",
+        "end": "1951",
+        "duration": null
+      },
+      "details": []
+    },
+    {
+      "source_pages": [],
+      "institution": "University of Texas School of Medicine, Galveston, Texas",
+      "qualification": "M.D. Degree",
+      "dates": {
+        "start": "1951",
+        "end": "1955",
+        "duration": null
+      },
+      "details": []
+    }
+  ],
+  "skills": [],
+  "languages": [],
+  "certifications": [
+    {
+      "source_pages": [],
+      "name": "Diplomate, American Board of Radiology",
+      "issuer": null,
+      "date": "1963",
+      "details": []
+    },
+    {
+      "source_pages": [],
+      "name": "Fellow, American College of Radiology",
+      "issuer": null,
+      "date": "1973",
+      "details": []
+    }
+  ],
+  "training": [],
+  "additional_sections": [
+    {
+      "source_pages": [
+        1
+      ],
+      "heading": "Appointments",
+      "text": "1964-1968 Consultant Radiologist, Guam Memorial Hospital, Guam, Marianas Islands\n1964-1968 Consultant Radiologist, U. S. Trust Territories of Pacific, HQ Saipan, Marianas Islands\n1964-1968 Consultant Radiologist, Andersen Air Force Base, Guam, Marianas Islands\n1969-1976 Professional Director of X-Ray Technique School, Hospital Corps School, San Diego, California\n1970-1976 Associate Clinical Professor, Department of Radiology, University of California, San Diego, California\n1970-1976 Assistant Clinical Professor of Radiology, University of Southern California School of Medicine, Los Angeles, California\n1971-1973 Naval Alternate Counselor, American College of Radiology\n1973-1976 Surveyor on Joint Review Committee on Education in Radiologic Technology\n1973-1976 Clinical Professor of Radiology, George Washington University, Washington, D. C.\n1973-1978 Radiological Advisor to the Surgeon General, Bureau of Medicine and Surgery, Department of the Navy\n1974-Present Navy Counselor, Radiological Society of North America\n1974-Present Fellow, American College of Radiology\n1975-1980 Member, Joint Review Committee on Education in Radiologic Technology"
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "heading": "Bibliography",
+      "text": "1. Crews, Q.E.: Observations on the Combined Use of 5-Fluorouracil and 2 MEV Radiation in Advanced Solid Tumors in Man. Cancer Chemotherapy Reports, No. 14, October 1961.\n2. Hare, H.F., and Crews, Q.E.: Nasopharyngeal Tumors: Three to Five Year Survivals. The American Journal of Roentgenology, Radium Therapy and Nuclear Medicine. Vol. 89, No. 1, January 1963.\n3. Rosenzweig, A.L., Crews, Q.E., and Hopwood, H.G.: Vinbalstine Sulfate in Hodgkins' Disease in Pregnancy. Annals of Internal Medicine. Vol. 61, No. 1 1964.\n4. Crews, Q.E., and Fletcher, G.H.: Comparative Evaluation of the Sequential Use of Radiation and Surgery in Primary Tumors of the Oral Cavity, Oropharynx, Larynx and Hypopharynx. The American Journal of Roentgenology, Radium Therapy and Nuclear Medicine. Vol. III:73, No. 1, January 1971.\n5. Schroeder, A.F., Crews, Q.E., and Rotmer, M.B.: Combined Treatment of Non-Seminaoma Testicular Cancer. Frontiers of Radiation Therapy and Oncology. Vol. 5, pp 240-250, 1970.\n6. Asher, W.M., and Crews, Q.E.: Radiation Therapy Applications of Diagnostic Ultrasound. Abstract published in the proceedings of the Third International Conference on Medical Physics, Goteborg, Sweden, 1972.\n7. Hill, D.R., Crews, Q.E., and Walsh, P.D.: Prostate Carcinoma: Radiation Therapy of Primary and Regional Lymphatics. Cancer, 34:156-60, July 1974.\n8. Safer, M.L., Green, J.P., Crews, Q.E., and Hill, D.R.: Lymphangiogram Accuracy in the Staging of Testicular Tumors. Cancer Journal, Vol. 35, pp 160-163, June 1975.\n9. Williams, D.M., Wilcox, J.R., Asher, W.M., Crews, Q.E.: A Non-Invasive Technique for Estimating Renal Volume in Vivo. \"Work in Progress,\" RSNA, Dec 1975."
+    },
+    {
+      "source_pages": [
+        3
+      ],
+      "heading": "Bibliography (Continued)",
+      "text": "10. Green, N., Kurohara, S.S., George, F.W., Crews, Q.E.: Postresection Irradiation for Primary Lung Cancer. Radiology. Vol. 116, No. 2, pp 405-407, August 1975.\n11. Green, J.P., Marriott, J.D., Halpern, S.E., Crews, Q.E.: Thyroid Uptake of 131 - I: Furtger Comparisons of Capsules and Liquid Preparation. Journal of Nuclear Medicine. Vol. 17, No. 4, pp 310-312, April 1976.\n12. Stolz, Jonathan L., Rominger, C. Jules, Crews, Q.E.: Radiologic Technology and Education: The Role of the Radiologist. Radiology. Vol. 134, No. 3, pp 787-788, March, 1980."
+    },
+    {
+      "source_pages": [
+        3
+      ],
+      "heading": "Lectures",
+      "text": "1. \"Radium and Interstitial Therapy Techniques.\" Radiation Oncology Lecture Series - Naval Regional Medical Center, San Diego, California, 1973-1976.\n2. \"Early Detection of Breast Cancer.\" Ambulatory Health Care Symposium, 1975, Hilton Hotel, San Diego, California.\n3. \"History of Radioactivity - How, When and Why It All Began.\" Nuclear Accident Symposium, 7 April 1979, Naval Support Activity, Long Beach, California.\n4. \"Overview Radiation Oncology,\" 28 April 1980, Loma Linda University School of Medicine, Loma Linda, California."
+    }
+  ]
+}

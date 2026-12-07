@@ -1,0 +1,326 @@
+{
+  "personal_information": {
+    "source_pages": [],
+    "full_name": "Jane Doe",
+    "headline": "Genetic Counsellor",
+    "emails": [
+      "jane.doe@example.com"
+    ],
+    "phones": [
+      "0412 345 789"
+    ],
+    "location": "Victoria, Australia",
+    "weblinks": [
+      {
+        "url": "linkedin.com/in/jane.doe",
+        "platform": "linkedin"
+      }
+    ],
+    "details": [
+      "Genetic Counsellor\nVictoria, Australia"
+    ]
+  },
+  "summary": "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals. Skilled in patient-centred care, assessment, complex pedigree analysis, genomic test interpretation, and psychosocial support for individuals and families navigating hereditary conditions. Proven track record leading multidisciplinary care conference, mentoring genetic counselling students, and contributing to service redesign that improved patient throughput by over 30%. Deep expertise in NATA-accredited laboratory liaison, Medicare Benefits Schedule (MBS) genetic testing item numbers, and the NSW VIC public health genomics landscape. Committed to evidence-based, culturally safe care in alignment with the Human Genetics Society of Australia (HGSA) and Australasian Society of Genetic Counsellors (ASGC) standards.",
+  "work_experience": [
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "Familial Cancer Centre, Peter MacCallum Cancer Centre",
+      "role": "Senior Genetic Counsellor",
+      "client": null,
+      "dates": {
+        "start": "March 2019",
+        "end": "Present",
+        "duration": null
+      },
+      "location": "Melbourne, VIC",
+      "details": [
+        "Led genetic counsellor for the hereditary breast and ovarian cancer (HBOC) Clinic, managing a caseload of approximately 20-30 new patient consultations per month across BRCA1/2, PALB2 and Lynch syndrome referrals.",
+        "Coordinated care for over 450 active familial cancer families, ensuring cascade testing uptake among at-risk relatives increased from 42% to 68% over three years through structured family letter protocols and follow-up all procedures.",
+        "Supervised a team of four genetic counsellors and two genetic counselling registrars, conducting monthly case review seminars and competency assessments.",
+        "Served as the primary liaison with the Peter MacCallum Molecular Pathology Laboratory.",
+        "Redesigned the pretest counselling pathway to incorporate a group education session model.",
+        "Developed and delivered GP education sessions across four Victorian Primary Health Networks (PHNs) on appropriate genetic testing referral pathways, reaching over 200 general practitioners."
+      ],
+      "skills": [
+        "Pre and post-test genetic counselling",
+        "Patient psychological support and crisis counselling",
+        "Genetic counselling student supervision and clinical placement"
+      ]
+    },
+    {
+      "source_pages": [
+        1
+      ],
+      "employer": "Victorian Clinical Genetics Services (VCGS), Royal Children's Hospital",
+      "role": "Genetic Counsellor",
+      "client": null,
+      "dates": {
+        "start": "July 2014",
+        "end": "February 2019",
+        "duration": null
+      },
+      "location": "Melbourne, VIC",
+      "details": [
+        "Provided genetic counselling to paediatric patients and families across neurodevelopmental, metabolic and rare disease clinics, managing on average caseload of 20 families per week.",
+        "Delivered pre and post test counselling for whole exome and whole genome sequencing as part of the Melbourne Genomics Health Alliance flagship program, one of the first public genomic sequencing initiatives in Australia.",
+        "Coordinated results disclosure for over 200 genome sequencing cases, including delivery of complex and incidental findings in line with HASAGuidelines.",
+        "Collaborated closely with paediatricians, clinical geneticists and allied health teams in fortnightly undiagnosed disease (MDD) meetings, contributing case summaries and psychosocial impact assessments.",
+        "Established a peer support group for parents of children with newly-diagnosed rare genetic conditions, which ran continuously for four years and supported over 50 families.",
+        "Contributed data and case summaries to two published case series on novel variant phenotype correlations in paediatric neurodevelopmental disorders."
+      ],
+      "skills": [
+        "Pre and post-test genetic counselling",
+        "Patient psychological support and crisis counselling",
+        "Genetic counselling student supervision and clinical placement"
+      ]
+    },
+    {
+      "source_pages": [
+        2
+      ],
+      "employer": "Prenatal Genetics Unit, Royal Hospital for Women",
+      "role": "Genetic Counsellor",
+      "client": null,
+      "dates": {
+        "start": "February 2011",
+        "end": "June 2014",
+        "duration": null
+      },
+      "location": "Sydney, NSW",
+      "details": [
+        "Provided prenatal genetic counselling to a caseload of approximately 10-18 patients per week following abnormal first trimester screening, NIPT and ultrasound findings.",
+        "Counseled patients on invasive testing options, including risk-benefit discussions and informed consent processes.",
+        "Supported patients and partners through decision-making following diagnosis of chromosomal abnormalities and structural anomalies, including options counselling and referral to termination of pregnancy services where relevant.",
+        "Worked closely with maternal-fetal medicine specialists and sonographers in a weekly high-risk pregnancy NIPT clinic, contributing to management plans for over 200 complex pregnancies annually.",
+        "Introduced a standardised NIPT pre-test counselling checklist that was adopted hospital-wide, improving consistency of informed consent documentation.",
+        "Participated in the NSW Genetics Education program, delivering training sessions to midwives and obstetric surgeons on genetic screening pathways."
+      ],
+      "skills": [
+        "Pre and post-test genetic counselling",
+        "Patient psychological support and crisis counselling",
+        "Genetic counselling student supervision and clinical placement"
+      ]
+    },
+    {
+      "source_pages": [
+        3
+      ],
+      "employer": "Clinical Genetics Service, Women's and Children's Hospital",
+      "role": "Genetic Counsellor (Rotational)",
+      "client": null,
+      "dates": {
+        "start": "January 2013",
+        "end": "January 2014",
+        "duration": null
+      },
+      "location": "Adelaide, SA",
+      "details": [
+        "Completed a 12 month rotational secondment supporting general genetics, cardiac genetics and prenatal clinics during a service capacity shortfall.",
+        "Managed a mixed caseload including adult-onset neurogenetic conditions and inherited cardiac conditions.",
+        "Delivered predictive testing counselling for Huntington disease in accordance with international predictive testing protocols, including multi-session pre-test counselling and long-term follow-up planning."
+      ],
+      "skills": [
+        "Pre and post-test genetic counselling",
+        "Patient psychological support and crisis counselling",
+        "Genetic counselling student supervision and clinical placement"
+      ]
+    },
+    {
+      "source_pages": [
+        4
+      ],
+      "employer": "General Genetics Services, Westmead Hospital",
+      "role": "Genetic Counsellor",
+      "client": null,
+      "dates": {
+        "start": "February 2011",
+        "end": "January 2013",
+        "duration": null
+      },
+      "location": "Sydney, NSW",
+      "details": [
+        "Provided general genetic counselling across adult and paediatric referrals, including skeletal dysplasia, connective tissue disorders and undiagnosed syndromic presentations.",
+        "Conducted detailed three-generation pedigree analyses and coordinated targeted single-gene and panel testing through CEDS and NSW Health Pathology."
+      ],
+      "skills": [
+        "Pre and post-test genetic counselling",
+        "Patient psychological support and crisis counselling",
+        "Genetic counselling student supervision and clinical placement"
+      ]
+    }
+  ],
+  "projects": [],
+  "education": [
+    {
+      "source_pages": [
+        4
+      ],
+      "institution": "University of Melbourne, Melbourne, VIC",
+      "qualification": "Master of Genetic Counselling",
+      "dates": null,
+      "details": [
+        "Honours thesis: 'Variant penetrance in Hereditary Cardiomyopathy Cohorts: A Retrospective Analysis'"
+      ]
+    },
+    {
+      "source_pages": [
+        4
+      ],
+      "institution": "University of Sydney, Sydney, NSW",
+      "qualification": "Bachelor of Science (Honours), Genetics",
+      "dates": null,
+      "details": [
+        "Honours thesis: 'Variant penetrance in Hereditary Cardiomyopathy Cohorts: A Retrospective Analysis'"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "source_pages": [],
+      "name": "Prenatal, paediatric, adult-onset and cancer genetic counselling",
+      "proficiency": null,
+      "details": [
+        "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals."
+      ]
+    },
+    {
+      "source_pages": [],
+      "name": "Pedigree construction and hereditary risk assessment",
+      "proficiency": null,
+      "details": [
+        "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals."
+      ]
+    },
+    {
+      "source_pages": [],
+      "name": "Pre and post-test genetic counselling",
+      "proficiency": null,
+      "details": [
+        "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals."
+      ]
+    },
+    {
+      "source_pages": [],
+      "name": "Non-invasive prenatal testing (NIPT). Counselling",
+      "proficiency": null,
+      "details": [
+        "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals."
+      ]
+    },
+    {
+      "source_pages": [],
+      "name": "Multidisciplinary team (MDT) case management",
+      "proficiency": null,
+      "details": [
+        "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals."
+      ]
+    },
+    {
+      "source_pages": [],
+      "name": "Patient psychological support and crisis counselling",
+      "proficiency": null,
+      "details": [
+        "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals."
+      ]
+    },
+    {
+      "source_pages": [],
+      "name": "Genetic counselling student supervision and clinical placement",
+      "proficiency": null,
+      "details": [
+        "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals."
+      ]
+    },
+    {
+      "source_pages": [],
+      "name": "Clinical documentation",
+      "proficiency": null,
+      "details": [
+        "Accomplished Genetic Counsellor with over 12 years of clinical experience across prenatal, paediatric, and cancer genetics services within major Australian tertiary hospitals."
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "source_pages": [
+        5
+      ],
+      "name": "English",
+      "proficiency": null,
+      "details": [
+        "English"
+      ]
+    },
+    {
+      "source_pages": [
+        5
+      ],
+      "name": "Spanish",
+      "proficiency": null,
+      "details": [
+        "Spanish"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "source_pages": [
+        4
+      ],
+      "name": "Certified Genetic Counsellor, Human Genetics Society of Australia (HGSA)",
+      "issuer": "Human Genetics Society of Australia (HGSA)",
+      "date": "Certified 2011, Recertified 2016, 2021",
+      "details": [
+        "Certified Genetic Counsellor, Human Genetics Society of Australia (HGSA) - Certified 2011, Recertified 2016, 2021"
+      ]
+    },
+    {
+      "source_pages": [
+        4
+      ],
+      "name": "Full member, Australasian Society of Genetic Counsellors (ASGC)",
+      "issuer": "Australasian Society of Genetic Counsellors (ASGC)",
+      "date": null,
+      "details": [
+        "Full member, Australasian Society of Genetic Counsellors (ASGC)"
+      ]
+    },
+    {
+      "source_pages": [
+        4
+      ],
+      "name": "Cardiopulmonary Resuscitation (CPR) Certification",
+      "issuer": "Cardiopulmonary Resuscitation (CPR) Certification",
+      "date": null,
+      "details": [
+        "Cardiopulmonary Resuscitation (CPR) Certification"
+      ]
+    }
+  ],
+  "training": [],
+  "additional_sections": [
+    {
+      "source_pages": [
+        5
+      ],
+      "heading": "PROFESSIONAL MEMBERSHIPS",
+      "text": "• Australasian Society of Genetic Counsellors (ASGC)\n• Human Genetics Society of Australia (HGSA)\n• Familial Cancer Special Interest Group; HGSA"
+    },
+    {
+      "source_pages": [
+        5
+      ],
+      "heading": "LANGUAGES",
+      "text": "• English\n• Spanish"
+    },
+    {
+      "source_pages": [
+        5
+      ],
+      "heading": "REFEREES",
+      "text": "Available upon request."
+    }
+  ]
+}
