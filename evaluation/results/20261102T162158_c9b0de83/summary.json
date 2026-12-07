@@ -1,0 +1,112 @@
+{
+  "run_id": "20261102T162158_c9b0de83",
+  "attempt_count": 102,
+  "status_counts": {
+    "evaluated": 18,
+    "extraction_failed": 79,
+    "incomplete_attempt": 5
+  },
+  "evaluated_attempts": 18,
+  "scope": "structured_facts_only; free text requires manual review",
+  "overall": {
+    "correct": 819,
+    "missing": 210,
+    "incorrect": 75,
+    "unexpected": 390,
+    "expected_facts": 1104,
+    "predicted_facts": 1284,
+    "precision": 0.6378504672897196,
+    "recall": 0.7418478260869565,
+    "f1": 0.6859296482412061
+  },
+  "categories": {
+    "personal_information": {
+      "correct": 117,
+      "missing": 54,
+      "incorrect": 9,
+      "unexpected": 27,
+      "expected_facts": 180,
+      "predicted_facts": 153,
+      "precision": 0.7647058823529411,
+      "recall": 0.65,
+      "f1": 0.7027027027027027
+    },
+    "work_experience": {
+      "correct": 273,
+      "missing": 57,
+      "incorrect": 42,
+      "unexpected": 60,
+      "expected_facts": 372,
+      "predicted_facts": 375,
+      "precision": 0.728,
+      "recall": 0.7338709677419355,
+      "f1": 0.7309236947791165
+    },
+    "projects": {
+      "correct": 12,
+      "missing": 63,
+      "incorrect": 0,
+      "unexpected": 3,
+      "expected_facts": 75,
+      "predicted_facts": 15,
+      "precision": 0.8,
+      "recall": 0.16,
+      "f1": 0.26666666666666666
+    },
+    "education": {
+      "correct": 186,
+      "missing": 15,
+      "incorrect": 12,
+      "unexpected": 54,
+      "expected_facts": 213,
+      "predicted_facts": 252,
+      "precision": 0.7380952380952381,
+      "recall": 0.8732394366197183,
+      "f1": 0.8
+    },
+    "skills": {
+      "correct": 183,
+      "missing": 21,
+      "incorrect": 6,
+      "unexpected": 216,
+      "expected_facts": 210,
+      "predicted_facts": 405,
+      "precision": 0.45185185185185184,
+      "recall": 0.8714285714285714,
+      "f1": 0.5951219512195122
+    },
+    "languages": {
+      "correct": 45,
+      "missing": 0,
+      "incorrect": 3,
+      "unexpected": 0,
+      "expected_facts": 48,
+      "predicted_facts": 48,
+      "precision": 0.9375,
+      "recall": 0.9375,
+      "f1": 0.9375
+    },
+    "certifications": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "training": {
+      "correct": 3,
+      "missing": 0,
+      "incorrect": 3,
+      "unexpected": 30,
+      "expected_facts": 6,
+      "predicted_facts": 36,
+      "precision": 0.08333333333333333,
+      "recall": 0.5,
+      "f1": 0.14285714285714285
+    }
+  }
+}

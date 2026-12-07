@@ -1,0 +1,694 @@
+{
+  "document_id": "CV030",
+  "repetition": 5,
+  "overall": {
+    "correct": 17,
+    "missing": 46,
+    "incorrect": 4,
+    "unexpected": 4,
+    "expected_facts": 67,
+    "predicted_facts": 25,
+    "precision": 0.68,
+    "recall": 0.2537313432835821,
+    "f1": 0.3695652173913043
+  },
+  "extraction_status": "completed",
+  "prediction_sha256": "6bb9c03bc1554ed0ef17284164a88f93a491d36de399787526969749861d75a5",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 1,
+      "missing": 2,
+      "incorrect": 2,
+      "unexpected": 0,
+      "expected_facts": 5,
+      "predicted_facts": 3,
+      "precision": 0.3333333333333333,
+      "recall": 0.2,
+      "f1": 0.25
+    },
+    "work_experience": {
+      "correct": 0,
+      "missing": 24,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 24,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "projects": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "education": {
+      "correct": 0,
+      "missing": 8,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 8,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "skills": {
+      "correct": 7,
+      "missing": 2,
+      "incorrect": 2,
+      "unexpected": 4,
+      "expected_facts": 11,
+      "predicted_facts": 13,
+      "precision": 0.5384615384615384,
+      "recall": 0.6363636363636364,
+      "f1": 0.5833333333333334
+    },
+    "languages": {
+      "correct": 0,
+      "missing": 10,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 10,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "certifications": {
+      "correct": 9,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 9,
+      "predicted_facts": 9,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "training": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  },
+  "differences": [
+    {
+      "path": "personal_information.emails[reference:0]",
+      "result": "missing",
+      "expected": "chauhandhruv864@yahoo.com",
+      "actual": null
+    },
+    {
+      "path": "personal_information.headline",
+      "result": "incorrect",
+      "expected": "Treasury Analyst",
+      "actual": "ury Analyst"
+    },
+    {
+      "path": "personal_information.location",
+      "result": "incorrect",
+      "expected": "Ahmedabad, Gujarat, India",
+      "actual": "Gujarat"
+    },
+    {
+      "path": "personal_information.phones[reference:0]",
+      "result": "missing",
+      "expected": "+91 99689 0172",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:0].dates.end",
+      "result": "missing",
+      "expected": "Present",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:0].dates.start",
+      "result": "missing",
+      "expected": "04.2022",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:0].employer",
+      "result": "missing",
+      "expected": "Nirma Limited",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:0].location",
+      "result": "missing",
+      "expected": "Ahmedabad, Gujarat, India",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:0].role",
+      "result": "missing",
+      "expected": "Senior Treasury Analyst",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:1].dates.end",
+      "result": "missing",
+      "expected": "03.2022",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:1].dates.start",
+      "result": "missing",
+      "expected": "06.2019",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:1].employer",
+      "result": "missing",
+      "expected": "Nirma Limited",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:1].location",
+      "result": "missing",
+      "expected": "Ahmedabad, Gujarat, India",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:1].role",
+      "result": "missing",
+      "expected": "Treasury Analyst",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:2].dates.end",
+      "result": "missing",
+      "expected": "05.2019",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:2].dates.start",
+      "result": "missing",
+      "expected": "08.2016",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:2].employer",
+      "result": "missing",
+      "expected": "Arvind Limited",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:2].location",
+      "result": "missing",
+      "expected": "Ahmedabad, Gujarat, India",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:2].role",
+      "result": "missing",
+      "expected": "Treasury Executive",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:3].dates.end",
+      "result": "missing",
+      "expected": "07.2016",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:3].dates.start",
+      "result": "missing",
+      "expected": "07.2015",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:3].employer",
+      "result": "missing",
+      "expected": "Surat Weavers Exports",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:3].role",
+      "result": "missing",
+      "expected": "Treasury Consultant",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:4].dates.end",
+      "result": "missing",
+      "expected": "06.2015",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:4].dates.start",
+      "result": "missing",
+      "expected": "07.2013",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:4].employer",
+      "result": "missing",
+      "expected": "Kalupur Commercial Co-operative Bank",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:4].location",
+      "result": "missing",
+      "expected": "Ahmedabad, Gujarat, India",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:4].role",
+      "result": "missing",
+      "expected": "Forex Dealing Assistant",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].dates.end",
+      "result": "missing",
+      "expected": "05.2012",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].dates.start",
+      "result": "missing",
+      "expected": "06.2009",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].institution",
+      "result": "missing",
+      "expected": "Gujarat University",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].qualification",
+      "result": "missing",
+      "expected": "Bachelor of Commerce in Accounting and Finance",
+      "actual": null
+    },
+    {
+      "path": "education[reference:1].dates.end",
+      "result": "missing",
+      "expected": "04.2013",
+      "actual": null
+    },
+    {
+      "path": "education[reference:1].dates.start",
+      "result": "missing",
+      "expected": "06.2012",
+      "actual": null
+    },
+    {
+      "path": "education[reference:1].institution",
+      "result": "missing",
+      "expected": "H.L. College of Commerce",
+      "actual": null
+    },
+    {
+      "path": "education[reference:1].qualification",
+      "result": "missing",
+      "expected": "Postgraduate Diploma in Banking and Finance",
+      "actual": null
+    },
+    {
+      "path": "skills[0->2].name",
+      "result": "incorrect",
+      "expected": "Cash Flow Forecasting",
+      "actual": "Gash Flow Forecasting"
+    },
+    {
+      "path": "skills[9->11].name",
+      "result": "incorrect",
+      "expected": "Ind AS 109 Hedge Accounting",
+      "actual": "AS 109 Hedge Accounting"
+    },
+    {
+      "path": "skills[reference:1].name",
+      "result": "missing",
+      "expected": "Forex Hedging With Forwards",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:2].name",
+      "result": "missing",
+      "expected": "Bank Limit Management",
+      "actual": null
+    },
+    {
+      "path": "skills[prediction:0].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Cash Management"
+    },
+    {
+      "path": "skills[prediction:1].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Foreign-Exchange"
+    },
+    {
+      "path": "skills[prediction:3].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "hedging"
+    },
+    {
+      "path": "skills[prediction:4].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Bank-limit monitoring"
+    },
+    {
+      "path": "languages[reference:0].name",
+      "result": "missing",
+      "expected": "Hindi",
+      "actual": null
+    },
+    {
+      "path": "languages[reference:0].proficiency.text",
+      "result": "missing",
+      "expected": "Native",
+      "actual": null
+    },
+    {
+      "path": "languages[reference:1].name",
+      "result": "missing",
+      "expected": "Gujarati",
+      "actual": null
+    },
+    {
+      "path": "languages[reference:1].proficiency.text",
+      "result": "missing",
+      "expected": "Native",
+      "actual": null
+    },
+    {
+      "path": "languages[reference:2].name",
+      "result": "missing",
+      "expected": "English",
+      "actual": null
+    },
+    {
+      "path": "languages[reference:2].proficiency.text",
+      "result": "missing",
+      "expected": "Fluent",
+      "actual": null
+    },
+    {
+      "path": "languages[reference:3].name",
+      "result": "missing",
+      "expected": "Marathi",
+      "actual": null
+    },
+    {
+      "path": "languages[reference:3].proficiency.text",
+      "result": "missing",
+      "expected": "Conversational",
+      "actual": null
+    },
+    {
+      "path": "languages[reference:4].name",
+      "result": "missing",
+      "expected": "Sanskrit",
+      "actual": null
+    },
+    {
+      "path": "languages[reference:4].proficiency.text",
+      "result": "missing",
+      "expected": "Basic",
+      "actual": null
+    }
+  ],
+  "matching_review_required": true,
+  "matching_warnings": [
+    {
+      "path": "skills",
+      "reference_index": 0,
+      "prediction_index": 2,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "skills",
+      "reference_index": 9,
+      "prediction_index": 11,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    }
+  ],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 20,
+    "expected_facts": 0,
+    "predicted_facts": 20,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "personal_information.source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[0->2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[3->5].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[4->6].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[5->7].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[6->8].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[7->9].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[8->10].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[9->11].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[10->12].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[prediction:0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[prediction:1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[prediction:3].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "skills[prediction:4].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "certifications[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "certifications[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "certifications[2->2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "additional_sections[2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "summary",
+        "content": "Treasury analyst with 9 years in cash management, foreign-exchange hedging and bank-limit monitoring for Gujarat manufacturers. Runs daily liquidity forecasts, negotiates working-capital lines with banks and keeps hedge documentation audit-ready."
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Forecast daily cash positions accross 14 bank accounts with a 3-day variance ≤ 2.5%",
+          "Stood in for the Head of Treasury at monthly bank review meetings and recieved the lenders' covenant queries",
+          "Moved surplus cash into overnight TREPS and liquid funds within the board-approved counterparty limits"
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Executed foward contracts worth USD 48 million to hedge soda ash import exposure within ± 15 paise of the budget rate",
+          "Cut bank charges by 11% after renegotiating cash managment fees with 3 banks"
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Managed export bill discounting and packing credit lines of INR 210 crore for denim mills at Santej and Khatraj",
+          "Prepared the monthly interest-cost MIS for the CFO and the audit comittee",
+          "Tracked LIBOR-to-SOFR transition clauses across 6 foreign-currency term loans"
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "Built a 13-week cash-flow model for two textile exporters in Ichalkaranji and Bhiwandi and acheived a weekly variance under 4%",
+          "Set up a weekly bank-balance dashboard for the two promoters in Google Sheets"
+        ]
+      },
+      {
+        "path": "work_experience[4].details",
+        "content": [
+          "Processed 40 outward remittances a day under FEMA guidlines",
+          "Reconciled the USD, GBP and EUR nostro accounts every morning before the 10:30 dealing window",
+          "Quoted daily card rates to 9 branches in Maninagar, Naroda and Vatva",
+          "Filed the daily forex postion report to the bank's head office before 5 pm"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "Awards",
+            "text": "Treasury Excellence Award"
+          },
+          {
+            "source_pages": [],
+            "heading": "Speaking Engagements",
+            "text": "Hedging INR exposure for mid-size importers, ICAI Ahmedabad Branch seminar, March 2022\nRolling 13-week cash forecasts, Gujarat Chamber of Commerce workshop, October 2023"
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [
+              1
+            ],
+            "heading": "AWARDS",
+            "text": "AWARDS\n\n+ Treasury Excellence Award - Nirma Limited (2023)"
+          },
+          {
+            "source_pages": [
+              1
+            ],
+            "heading": "LANGUAGES",
+            "text": "LANGUAGES\n\nHindi (Native) » Gujarati (Native) - English (Fluent) Marathi (Conversational) - Sanskrit (Basic)"
+          },
+          {
+            "source_pages": [
+              1
+            ],
+            "heading": "CAREER HISTORY",
+            "text": "CAREER HISTORY\n\nNirma Limited 04.2022 — Present\n\nSenior Treasury Analyst\n\nAhmedabad, Gujarat, India\n\n~ Forecast daily cash positions accross 14 bank accounts with a 3-day variance < 2.5%\n\n— Stood in for the Head of Treasury at monthly bank review meetings and recieved the lenders’ covenant queries\n\n— Moved surplus cash into overnight TREPS and liquid funds within the board-approved counterparty limits\n\n06.2019 — 03.2022\n\nAhmedabad, Gujarat, India\n\nNirma Limited\n\nTreasury Analyst\n\n— Executed foward contracts worth USD 48 million to hedge soda ash import exposure within + 15 paise of the budget rate\n\n— Cut bank charges by 11% after renegotiating cash managment fees with 3 banks\n\n08.2016 — 05.2019\n\nAhmedabad, Gujarat, India\n\nArvind Limited\n\nTreasury Executive\n\n— Managed export bill discounting and packing credit lines of INR 210 crore for denim mills at Santej and Khatraj\n\n— Prepared the monthly interest-cost MIS for the CFO and the audit comittee\n\n— Tracked LIBOR-to-SOFR transition clauses across 6 foreign-currency term loans\n\nSurat Weavers Exports 07.2015 — 07.2016\n\nTreasury Consultant Remote\n\n— Built a 13-week cash-flow model for two textile exporters in Ichalkaranji and Bhiwandi and acheived a weekly variance under 4%"
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
+}

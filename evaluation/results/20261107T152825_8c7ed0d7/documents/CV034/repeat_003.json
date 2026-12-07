@@ -1,0 +1,485 @@
+{
+  "document_id": "CV034",
+  "repetition": 3,
+  "overall": {
+    "correct": 0,
+    "missing": 41,
+    "incorrect": 2,
+    "unexpected": 1,
+    "expected_facts": 43,
+    "predicted_facts": 3,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "extraction_status": "completed",
+  "prediction_sha256": "e08b9dbe7e4362b095705457d10f3cb708fc6fc30cfac923a69a995255c0fedc",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 0,
+      "missing": 2,
+      "incorrect": 2,
+      "unexpected": 1,
+      "expected_facts": 4,
+      "predicted_facts": 3,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "work_experience": {
+      "correct": 0,
+      "missing": 15,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 15,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "projects": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "education": {
+      "correct": 0,
+      "missing": 4,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 4,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "skills": {
+      "correct": 0,
+      "missing": 9,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 9,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "languages": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "certifications": {
+      "correct": 0,
+      "missing": 11,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 11,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "training": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  },
+  "differences": [
+    {
+      "path": "personal_information.emails[reference:0]",
+      "result": "missing",
+      "expected": "john.doe@doedefensegroup.com",
+      "actual": null
+    },
+    {
+      "path": "personal_information.emails[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "john .doe @ doedegensegroup .com"
+    },
+    {
+      "path": "personal_information.full_name",
+      "result": "incorrect",
+      "expected": "John Doe ESQ",
+      "actual": "JOHN DOE, ESQ."
+    },
+    {
+      "path": "personal_information.headline",
+      "result": "missing",
+      "expected": "CRIMINAL DEFENSE COUNSEL - WHITE COLLAR & REGULATORY ENFORCEMENT",
+      "actual": null
+    },
+    {
+      "path": "personal_information.location",
+      "result": "incorrect",
+      "expected": "Chicago, IL",
+      "actual": "Chicago ,IL1"
+    },
+    {
+      "path": "work_experience[reference:0].dates.end",
+      "result": "missing",
+      "expected": "Present",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:0].dates.start",
+      "result": "missing",
+      "expected": "2019",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:0].employer",
+      "result": "missing",
+      "expected": "Doe Defense Group",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:0].location",
+      "result": "missing",
+      "expected": "Chicago, IL",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:0].role",
+      "result": "missing",
+      "expected": "Founding Partner",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:1].dates.end",
+      "result": "missing",
+      "expected": "2019",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:1].dates.start",
+      "result": "missing",
+      "expected": "2016",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:1].employer",
+      "result": "missing",
+      "expected": "Halvorsen Reyes LLP",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:1].location",
+      "result": "missing",
+      "expected": "Chicago, IL",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:1].role",
+      "result": "missing",
+      "expected": "Partner",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:2].dates.end",
+      "result": "missing",
+      "expected": "2016",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:2].dates.start",
+      "result": "missing",
+      "expected": "2014",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:2].employer",
+      "result": "missing",
+      "expected": "U.S. Attorney's Office, Nothern District of Illinois",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:2].location",
+      "result": "missing",
+      "expected": "Chicago, IL",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:2].role",
+      "result": "missing",
+      "expected": "Assistant United States Attorney",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].institution",
+      "result": "missing",
+      "expected": "Northwestern Pritzker School of Law",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].qualification",
+      "result": "missing",
+      "expected": "J.D.",
+      "actual": null
+    },
+    {
+      "path": "education[reference:1].institution",
+      "result": "missing",
+      "expected": "University of Illinois at Urbana-Champaign",
+      "actual": null
+    },
+    {
+      "path": "education[reference:1].qualification",
+      "result": "missing",
+      "expected": "B.S., Accounting",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:0].name",
+      "result": "missing",
+      "expected": "Federal Grand Jury Representation",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:1].name",
+      "result": "missing",
+      "expected": "SEC and DOJ Investigations",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:2].name",
+      "result": "missing",
+      "expected": "Healthcare Fraud Defense (False Claims Act)",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:3].name",
+      "result": "missing",
+      "expected": "Internal Corporate Investigations",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:4].name",
+      "result": "missing",
+      "expected": "Trial Advocacy",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:5].name",
+      "result": "missing",
+      "expected": "Plea Negotiation",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:6].name",
+      "result": "missing",
+      "expected": "Public Corruption Defense",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:7].name",
+      "result": "missing",
+      "expected": "Voluntary Disclosure Strategy",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:8].name",
+      "result": "missing",
+      "expected": "Parallel Proceedings Coordination (civil and criminal)",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:0].date",
+      "result": "missing",
+      "expected": "2023",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:0].issuer",
+      "result": "missing",
+      "expected": "American Bar Association",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:0].name",
+      "result": "missing",
+      "expected": "Certificate in corporate internal investigations",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:1].date",
+      "result": "missing",
+      "expected": "2011",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:1].issuer",
+      "result": "missing",
+      "expected": "State of Illinois",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:1].name",
+      "result": "missing",
+      "expected": "Licensed to practice",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:2].date",
+      "result": "missing",
+      "expected": "2021",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:2].issuer",
+      "result": "missing",
+      "expected": "Georgetown Law",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:2].name",
+      "result": "missing",
+      "expected": "Certificate, White collar crime Institute",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:3].issuer",
+      "result": "missing",
+      "expected": "U.S. District Court, Nothern District of Illinois",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:3].name",
+      "result": "missing",
+      "expected": "Admitted to practice",
+      "actual": null
+    }
+  ],
+  "matching_review_required": false,
+  "matching_warnings": [],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 1,
+    "expected_facts": 0,
+    "predicted_facts": 1,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "personal_information.source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "summary",
+        "content": "White collar criminal defense attorney with 11 years representing individuals and corporations in federal securities fraud, healthcare fraud, and public corruption investigations. Former Assistant United States Attorney with trial experience now applied to defense-side representation before federal grand juries, the SEC, and DOJ. Known within the local bar, somewhat informally, as \"the closer\" for a track record of pre-indictment resolutions, a reputation that has become as much a source of referrals as any formal marketing the practice has done."
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Represent corporate and individual clients in federal white collar investigations, achieving pre-indictment resolution or declination in the majority of matters handled since founding practice.",
+          "Lead counsel in a significant healthcare fraud investigation involving a regional hospital system, negotiating a civil resolution that avoided criminal charges against 3 individual physician clients.",
+          "Conduct internal investigations for corporate boards facing regulatory inquiry, typically engaged within days of an initial subpoena or investigative demand.",
+          "Built the firm's voluntary self-disclosure protocol, used to advise 4 corporate clients on the risk tradeoffs of proactive disclosure to DOJ ahead of an anticipated inquiry.",
+          "Grew the practice from a solo founding to 3 partners and 4 associates over five years, while maintaining personal involvement as lead or co-lead counsel on every matter above a defined exposure threshold.",
+          "Coordinated parallel civil and criminal proceedings for 5 corporate clients simultaneously facing SEC civil enforcement and a related DOJ criminal inquiry, managing a unified defense strategy across both tracks.",
+          "Represented an individual corporate officer client in a whistleblower-triggered SEC investigation, negotiation a resolution that avoided any admission of wrongdoing.",
+          "Built out the practice's document-review protocol for large-scale internal investigations, now standard procedure for any engagement involving more than 50,000 responsive documents."
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Represented individual and corporate clients in SEC enforcement matters and parallel criminal investigations.",
+          "First-chaired 4 federal jury trials during this period, obtaining acquittal or favorable verdict in 3.",
+          "Built relationships with 3 forensic accounting firms regularly retained as testifying experts in securities fraud matters handled by the practice group."
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Prosecuted federal securities fraud and public corruption cases, first chairing 2 federal jury trials and managing grand jury investigations.",
+          "Supervised 2 case agents on a multi-year public corruption investigation resulting in indictment of 3 defendants.",
+          "Presented complex financial evidence to grand juries in 6 separate securities fraud investigations, working closely with SEC enforcement staff on parallel civil referrals."
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "AWARDS AND RECOGNITION.",
+            "text": "Recognized by a Chicago business journal as one of the city's notable young defense attorneys\nNamed to a regional legal publication's list of leading white collar defense attorneys"
+          },
+          {
+            "source_pages": [],
+            "heading": "NOTABLE MATTERS",
+            "text": "Healthcare fraud investigation referenced above remains the highest-exposure matter resolved by the practice to date, avoiding criminal charges for 3 individual physicians through a negotiated civil resolution following an 11-month investigation. Coordinated parallel SEC and DOJ proceedings for a corporate client facing simultaneous civil and criminal exposure, resulting in a negotiated non-prosecution agreement after extensive cooperation credit negotiations with both agencies. Represented an individual client in a federal securities fraud grand jury investigation that concluded in a declination without indictment after an 8-month engagement, a result the client’s subsequent civil litigation counsel described as having materially strengthened their negotiating position in a related shareholder suit."
+          },
+          {
+            "source_pages": [],
+            "heading": "PROFESSIONAL AFFILIATIONS",
+            "text": "National Association of Criminal Defense Lawyers, member since 2016. Federal Bar Association, Chicago Chapter. Occasional CLE presenter, Illinois State Bar Association white collar practice section, 2020 to present."
+          },
+          {
+            "source_pages": [],
+            "heading": "SPEAKING ENGAGEMENTS & COMMUNITY INVOLVEMENT",
+            "text": "Presented on voluntary self-disclosure risk tradeoffs at the Illinois State Bar Association’s White Collar practice CLE series, most recently 2023. Guest panelist, a regional corporate compliance officers’ association annual conference, invited 2022, speaking on parallel civil-criminal proceedings strategy. Provides pro bono consultation, informally and on an as-needed basis, to a nonprofit legal clinic serving small business owners facing regulatory inquiry."
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "summary",
+        "content": "White collar Criminal defense attorney with 1 years Fe presenting ‘indi viduals and corporations in federal Securities groud healthcare Fraud ; ‘and public corruption investigations. Former Assistant United States Mrorney wit trial experfence now applied to degense -Side re presentation before | “federal grand jurres , the SEC , and bod. Wnowe within the \nocal ar, | Somewhat informally yas the closer"
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
+}

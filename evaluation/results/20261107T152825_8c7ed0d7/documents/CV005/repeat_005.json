@@ -1,0 +1,578 @@
+{
+  "document_id": "CV005",
+  "repetition": 5,
+  "overall": {
+    "correct": 45,
+    "missing": 16,
+    "incorrect": 6,
+    "unexpected": 5,
+    "expected_facts": 67,
+    "predicted_facts": 56,
+    "precision": 0.8035714285714286,
+    "recall": 0.6716417910447762,
+    "f1": 0.7317073170731707
+  },
+  "extraction_status": "completed",
+  "prediction_sha256": "6097a18e309433a17648a11ea8daca8597da16a05ffdb597b8b263be8d47acca",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 5,
+      "missing": 4,
+      "incorrect": 1,
+      "unexpected": 0,
+      "expected_facts": 10,
+      "predicted_facts": 6,
+      "precision": 0.8333333333333334,
+      "recall": 0.5,
+      "f1": 0.625
+    },
+    "work_experience": {
+      "correct": 16,
+      "missing": 7,
+      "incorrect": 3,
+      "unexpected": 0,
+      "expected_facts": 26,
+      "predicted_facts": 19,
+      "precision": 0.8421052631578947,
+      "recall": 0.6153846153846154,
+      "f1": 0.7111111111111111
+    },
+    "projects": {
+      "correct": 4,
+      "missing": 2,
+      "incorrect": 0,
+      "unexpected": 4,
+      "expected_facts": 6,
+      "predicted_facts": 8,
+      "precision": 0.5,
+      "recall": 0.6666666666666666,
+      "f1": 0.5714285714285714
+    },
+    "education": {
+      "correct": 9,
+      "missing": 0,
+      "incorrect": 2,
+      "unexpected": 1,
+      "expected_facts": 11,
+      "predicted_facts": 12,
+      "precision": 0.75,
+      "recall": 0.8181818181818182,
+      "f1": 0.782608695652174
+    },
+    "skills": {
+      "correct": 11,
+      "missing": 3,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 14,
+      "predicted_facts": 11,
+      "precision": 1.0,
+      "recall": 0.7857142857142857,
+      "f1": 0.88
+    },
+    "languages": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "certifications": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "training": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  },
+  "differences": [
+    {
+      "path": "personal_information.full_name",
+      "result": "incorrect",
+      "expected": "Jan Küster",
+      "actual": "JAN KUSTER"
+    },
+    {
+      "path": "personal_information.headline",
+      "result": "missing",
+      "expected": "Consultant and Software Engineer",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[1->1].platform",
+      "result": "missing",
+      "expected": "Twitter",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:2].platform",
+      "result": "missing",
+      "expected": "GitHub",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:2].url",
+      "result": "missing",
+      "expected": "github.com/jankapunkt",
+      "actual": null
+    },
+    {
+      "path": "work_experience[0->0].skills[reference:0]",
+      "result": "missing",
+      "expected": "Meteor",
+      "actual": null
+    },
+    {
+      "path": "work_experience[0->0].skills[reference:1]",
+      "result": "missing",
+      "expected": "React",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].employer",
+      "result": "incorrect",
+      "expected": "We4IT GmbH Bremen",
+      "actual": "e4!T GmbH Bremen"
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:0]",
+      "result": "missing",
+      "expected": "IBM XPages",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:1]",
+      "result": "missing",
+      "expected": "Notes Domino",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:2]",
+      "result": "missing",
+      "expected": "We4IT Aveedo",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:3]",
+      "result": "missing",
+      "expected": "Camunda BPMN",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:4]",
+      "result": "missing",
+      "expected": "BPMN.IO",
+      "actual": null
+    },
+    {
+      "path": "work_experience[3->3].employer",
+      "result": "incorrect",
+      "expected": "Getoq Consulting",
+      "actual": "Getog Consulting"
+    },
+    {
+      "path": "work_experience[4->4].role",
+      "result": "incorrect",
+      "expected": "Student Assistant / Programmer",
+      "actual": "Student Assistant 7 Programmer"
+    },
+    {
+      "path": "projects[0->0].skills[reference:0]",
+      "result": "missing",
+      "expected": "Java",
+      "actual": null
+    },
+    {
+      "path": "projects[0->0].skills[reference:1]",
+      "result": "missing",
+      "expected": "Debian",
+      "actual": null
+    },
+    {
+      "path": "projects[prediction:1].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "O7"
+    },
+    {
+      "path": "projects[prediction:1].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2015"
+    },
+    {
+      "path": "projects[prediction:1].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Master Thesis"
+    },
+    {
+      "path": "projects[prediction:1].organization",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "University of Bremen"
+    },
+    {
+      "path": "education[0->0].dates.end",
+      "result": "incorrect",
+      "expected": "2015 / 07",
+      "actual": "O7"
+    },
+    {
+      "path": "education[0->0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2015"
+    },
+    {
+      "path": "education[0->0].qualification",
+      "result": "incorrect",
+      "expected": "Graduated as M.Sc. Digital Media",
+      "actual": "M.Sc. Digital Media"
+    },
+    {
+      "path": "skills[reference:0].name",
+      "result": "missing",
+      "expected": "Software Development",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:1].name",
+      "result": "missing",
+      "expected": "Consulting",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:2].name",
+      "result": "missing",
+      "expected": "Education",
+      "actual": null
+    }
+  ],
+  "matching_review_required": true,
+  "matching_warnings": [
+    {
+      "path": "work_experience",
+      "reference_index": 1,
+      "prediction_index": 1,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "work_experience",
+      "reference_index": 3,
+      "prediction_index": 3,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "work_experience",
+      "reference_index": 4,
+      "prediction_index": 4,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "education",
+      "reference_index": 0,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    }
+  ],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 11,
+    "expected_facts": 0,
+    "predicted_facts": 11,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "personal_information.source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[2->2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[3->3].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[4->4].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "projects[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "projects[prediction:1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[2->2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "Status: PhD student, M.Sc. Digital Media, Fullstack JS Engineer"
+        ]
+      },
+      {
+        "path": "summary",
+        "content": "I create awesome resume templates in LaTeX for everyone."
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Invent a realtime classroom management using Meteor and React",
+          "Design software architecture and leading development"
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Realize projects in XPages and We4IT Aveedo, monitor project status, conduct reports",
+          "Integrated Camunda BPMN engine and BPMN.IO modeler in We4IT Aveedo"
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Invented a flexible assessment framework, targeting industrial trainees",
+          "Supervised software development lifecycle, Recruited team members"
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "Performed a two-day project simulation from management perspective",
+          "Topics included customer contracts, change management, controlling, operational tasks"
+        ]
+      },
+      {
+        "path": "work_experience[4].details",
+        "content": [
+          "Realized an online diagnosis platform for workforce literacy development (Flex)",
+          "Modeled software design, implemented various prototypes, conducted usability tests"
+        ]
+      },
+      {
+        "path": "projects[0].details",
+        "content": [
+          "Co-Invented a touch table application for medical support, co-developed software (Java)",
+          "Formed a scrum team, mainted project dev server (Debian), surveyed target audience"
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "Master Thesis: Semi Automated Scoring in Technology Based Assessment",
+          "Developed and evaluated an algorithm for semi automated scoring of spreadsheet data"
+        ]
+      },
+      {
+        "path": "education[1].details",
+        "content": [
+          "Inter-cultural classes in English, covering special topics in computer science and design",
+          "Professionalized in research methods, software development and e-assessment"
+        ]
+      },
+      {
+        "path": "education[2].details",
+        "content": [
+          "Mastered six months of study and trans-cultural experience in Melbourne, Australia",
+          "Finished machine programming, information visualization, professional essay writing"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "Activities",
+            "text": "Global Game Jam, Sound Engineering, Blender, Martial Arts"
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "summary",
+        "content": "create awesome resume templates in LaTeX for everyone."
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Invent a realtime classroom management using Meteor and React",
+          "Design software architecture and leading development"
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Realize projects in XPages and We4IT Aveedo, monitor project status, conduct reports",
+          "Integrated Camunda BPMN engine and BPMN.IO modeler in We4IT Aveedo"
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Invented a flexible assessment framework, targeting industrial trainees",
+          "Supervised software development lifecycle, Recruited team members"
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "Performed a two-day project simulation from management perspective",
+          "Topics included customer contracts, change management, controlling, operational tasks"
+        ]
+      },
+      {
+        "path": "work_experience[4].details",
+        "content": [
+          "Realized an online diagnosis platform for workforce literacy development (Flex)",
+          "Modeled software design, implemented various prototypes, conducted usability tests"
+        ]
+      },
+      {
+        "path": "projects[0].details",
+        "content": [
+          "Co-Invented a touch table application for medical support, co-developed software (Java)",
+          "Formed ascrum team, mainted project dev server (Debian), surveyed target audience"
+        ]
+      },
+      {
+        "path": "projects[1].details",
+        "content": [
+          "Master Thesis: Semi Automated Scoring in Technology Based Assessment",
+          "Developed and evaluated an algorithm for semi automated scoring of spreadsheet data"
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "Master Thesis: Semi Automated Scoring in Technology Based Assessment",
+          "Developed and evaluated an algorithm for semi automated scoring of spreadsheet data"
+        ]
+      },
+      {
+        "path": "education[1].details",
+        "content": [
+          "Inter-cultural classes in English, covering special topics in computer science and design",
+          "Professionalized in research methods, software development and e-assessment"
+        ]
+      },
+      {
+        "path": "education[2].details",
+        "content": [
+          "Mastered six months of study and trans-cultural experience in Melbourne, Australia",
+          "Finished machine programming, information visualization, professional essay writing"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "AONAldsdxKS>» Performed a two-day project simulation from management perspective» Topics included customer contracts, change management, controlling, operational tasks"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "NolLvondaSemester Abroad (University of Melbourne) 2009 - 2010» Mastered six months of study and trans-cultural experience in Melbourne, Australia» Finished machine programming, information visualization, professional essay writing"
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
+}

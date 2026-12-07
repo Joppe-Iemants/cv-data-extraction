@@ -1,0 +1,771 @@
+{
+  "document_id": "CV004",
+  "repetition": 1,
+  "overall": {
+    "correct": 45,
+    "missing": 13,
+    "incorrect": 1,
+    "unexpected": 49,
+    "expected_facts": 59,
+    "predicted_facts": 95,
+    "precision": 0.47368421052631576,
+    "recall": 0.7627118644067796,
+    "f1": 0.5844155844155844
+  },
+  "extraction_status": "completed",
+  "prediction_sha256": "b79f7f9e0d883ede50b0076b9848d01a54fb71671c2b04bb706b71e11bf78b69",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 5,
+      "missing": 1,
+      "incorrect": 1,
+      "unexpected": 3,
+      "expected_facts": 7,
+      "predicted_facts": 9,
+      "precision": 0.5555555555555556,
+      "recall": 0.7142857142857143,
+      "f1": 0.625
+    },
+    "work_experience": {
+      "correct": 20,
+      "missing": 5,
+      "incorrect": 0,
+      "unexpected": 5,
+      "expected_facts": 25,
+      "predicted_facts": 25,
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8
+    },
+    "projects": {
+      "correct": 0,
+      "missing": 6,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 6,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "education": {
+      "correct": 10,
+      "missing": 1,
+      "incorrect": 0,
+      "unexpected": 5,
+      "expected_facts": 11,
+      "predicted_facts": 15,
+      "precision": 0.6666666666666666,
+      "recall": 0.9090909090909091,
+      "f1": 0.7692307692307693
+    },
+    "skills": {
+      "correct": 10,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 33,
+      "expected_facts": 10,
+      "predicted_facts": 43,
+      "precision": 0.23255813953488372,
+      "recall": 1.0,
+      "f1": 0.37735849056603776
+    },
+    "languages": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "certifications": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "training": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 3,
+      "expected_facts": 0,
+      "predicted_facts": 3,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0
+    }
+  },
+  "differences": [
+    {
+      "path": "personal_information.headline",
+      "result": "incorrect",
+      "expected": "Consultant and Software Engineer",
+      "actual": "Consultant and Software Engineer - Bremen, Germany"
+    },
+    {
+      "path": "personal_information.phones[reference:0]",
+      "result": "missing",
+      "expected": "+49 176 *** *** **",
+      "actual": null
+    },
+    {
+      "path": "personal_information.phones[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "+49 176"
+    },
+    {
+      "path": "personal_information.weblinks[0->0].platform",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "website"
+    },
+    {
+      "path": "personal_information.weblinks[1->1].platform",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "github"
+    },
+    {
+      "path": "work_experience[0->0].location",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "University of Bremen"
+    },
+    {
+      "path": "work_experience[1->1].location",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "We4IT GmbH Bremen"
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:0]",
+      "result": "missing",
+      "expected": "IBM XPages",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:1]",
+      "result": "missing",
+      "expected": "Notes Domino",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:2]",
+      "result": "missing",
+      "expected": "We4IT Aveedo",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:3]",
+      "result": "missing",
+      "expected": "Camunda BPMN",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:4]",
+      "result": "missing",
+      "expected": "BPMN.IO",
+      "actual": null
+    },
+    {
+      "path": "work_experience[2->2].location",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "University of Bremen"
+    },
+    {
+      "path": "work_experience[3->3].location",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Getoq Consulting"
+    },
+    {
+      "path": "work_experience[4->4].location",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "otulea.uni-bremen.de"
+    },
+    {
+      "path": "projects[reference:0].dates.end",
+      "result": "missing",
+      "expected": "2013",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:0].dates.start",
+      "result": "missing",
+      "expected": "2012",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:0].name",
+      "result": "missing",
+      "expected": "Master Project - PrIMA",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:0].organization",
+      "result": "missing",
+      "expected": "University of Bremen",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:0].skills[reference:0]",
+      "result": "missing",
+      "expected": "Java",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:0].skills[reference:1]",
+      "result": "missing",
+      "expected": "Debian",
+      "actual": null
+    },
+    {
+      "path": "education[0->0].dates.end",
+      "result": "missing",
+      "expected": "2015 / 07",
+      "actual": null
+    },
+    {
+      "path": "education[0->0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2015 / 07"
+    },
+    {
+      "path": "education[prediction:1].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2013"
+    },
+    {
+      "path": "education[prediction:1].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2012"
+    },
+    {
+      "path": "education[prediction:1].institution",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "University of Bremen"
+    },
+    {
+      "path": "education[prediction:1].qualification",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Master Project - PrIMA"
+    },
+    {
+      "path": "skills[prediction:10].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Fullstack JS Engineer"
+    },
+    {
+      "path": "skills[prediction:11].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Digital Media"
+    },
+    {
+      "path": "skills[prediction:12].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "XPages"
+    },
+    {
+      "path": "skills[prediction:13].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Notes Domino"
+    },
+    {
+      "path": "skills[prediction:14].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Camunda BPMN engine"
+    },
+    {
+      "path": "skills[prediction:15].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "BPMN.IO modeler"
+    },
+    {
+      "path": "skills[prediction:16].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Java"
+    },
+    {
+      "path": "skills[prediction:17].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Debian"
+    },
+    {
+      "path": "skills[prediction:18].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Flex"
+    },
+    {
+      "path": "skills[prediction:19].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "e-assessment"
+    },
+    {
+      "path": "skills[prediction:20].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Machine programming"
+    },
+    {
+      "path": "skills[prediction:21].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Information visualization"
+    },
+    {
+      "path": "skills[prediction:22].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Professional essay writing"
+    },
+    {
+      "path": "skills[prediction:23].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Customer contracts"
+    },
+    {
+      "path": "skills[prediction:24].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Change management"
+    },
+    {
+      "path": "skills[prediction:25].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Controlling"
+    },
+    {
+      "path": "skills[prediction:26].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Operational tasks"
+    },
+    {
+      "path": "skills[prediction:27].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Realtime classroom management"
+    },
+    {
+      "path": "skills[prediction:28].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Software architecture"
+    },
+    {
+      "path": "skills[prediction:29].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Software development lifecycle"
+    },
+    {
+      "path": "skills[prediction:30].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Scrum team"
+    },
+    {
+      "path": "skills[prediction:31].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Touch table application"
+    },
+    {
+      "path": "skills[prediction:32].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Semi automated scoring"
+    },
+    {
+      "path": "skills[prediction:33].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Spreadsheet data"
+    },
+    {
+      "path": "skills[prediction:34].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Assessment framework"
+    },
+    {
+      "path": "skills[prediction:35].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Industrial trainees"
+    },
+    {
+      "path": "skills[prediction:36].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Workforce literacy development"
+    },
+    {
+      "path": "skills[prediction:37].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Usability tests"
+    },
+    {
+      "path": "skills[prediction:38].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Project simulation"
+    },
+    {
+      "path": "skills[prediction:39].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Management perspective"
+    },
+    {
+      "path": "skills[prediction:40].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Inter-cultural classes"
+    },
+    {
+      "path": "skills[prediction:41].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Research methods"
+    },
+    {
+      "path": "skills[prediction:42].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Trans-cultural experience"
+    },
+    {
+      "path": "training[prediction:0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2011 / 11"
+    },
+    {
+      "path": "training[prediction:0].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Project Management Simulation Training"
+    },
+    {
+      "path": "training[prediction:0].provider",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Getoq Consulting"
+    }
+  ],
+  "matching_review_required": false,
+  "matching_warnings": [],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 10,
+    "expected_facts": 0,
+    "predicted_facts": 10,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "work_experience[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[2->2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[3->3].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[4->4].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[1->2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[2->3].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[prediction:1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "training[prediction:0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "Status: M.Sc. Digital Media, Fullstack JS Engineer"
+        ]
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Invent a realtime classroom management using Meteor and React",
+          "Design software architecture and leading development"
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Realize projects in XPages and We4IT Aveedo, monitor project status, conduct reports",
+          "Integrated Camunda BPMN engine and BPMN.IO modeler in We4IT Aveedo"
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Invented a flexible assessment framework, targeting industrial trainees",
+          "Supervised software development lifecycle, Recruited team members"
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "Performed a two-day project simulation from management perspective",
+          "Topics included customer contracts, change management, controlling, operational tasks"
+        ]
+      },
+      {
+        "path": "work_experience[4].details",
+        "content": [
+          "Realized an online diagnosis platform for workforce literacy development (Flex)",
+          "Modeled software design, implemented various prototypes, conducted usability tests"
+        ]
+      },
+      {
+        "path": "projects[0].details",
+        "content": [
+          "Co-Invented a touch table application for medical support, co-developed software (Java)",
+          "Formed a scrum team, mainted project dev server (Debian), surveyed target audience"
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "Master Thesis: Semi Automated Scoring in Technology Based Assessment",
+          "Developed and evaluated an algorithm for semi automated scoring of spreadsheet data"
+        ]
+      },
+      {
+        "path": "education[1].details",
+        "content": [
+          "Inter-cultural classes in English, covering special topics in computer science and design",
+          "Professionalized in research methods, software development and e-assessment"
+        ]
+      },
+      {
+        "path": "education[2].details",
+        "content": [
+          "Mastered six months of study and trans-cultural experience in Melbourne, Australia",
+          "Finished machine programming, information visualization, professional essay writing"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "Loves",
+            "text": "Global Game Jam, Sci-Fi series, Stackoverflow, Fitness and Martial Arts"
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "Jan Küster - Consultant and Software Engineer - Bremen, Germany - info@jankuester.com - +49 176"
+        ]
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Invent a realtime classroom management using Meteor and React",
+          "Design software architecture and leading development"
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Realize projects in XPages and We4IT Avedeo, monitor project status, conduct reports",
+          "Integrated Camunda BPMN engine and BPMN.IO modeler in We4IT Avedeo"
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Invented a flexible assessment framework, targeting industrial trainees",
+          "Supervised software development lifecycle, Recruited team members"
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "Performed a two-day project simulation from management perspective",
+          "Topics included customer contracts, change management, controlling, operational tasks"
+        ]
+      },
+      {
+        "path": "work_experience[4].details",
+        "content": [
+          "Realized an online diagnosis platform for workforce literacy development (Flex)",
+          "Modeled software design, implemented various prototypes, conducted usability tests"
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "Master Thesis: Semi Automated Scoring in Technology Based Assessment",
+          "Developed and evaluated an algorithm for semi automated scoring of spreadsheet data"
+        ]
+      },
+      {
+        "path": "education[1].details",
+        "content": [
+          "Co-Invented a touch table application for medical support, co-developed software (Java)",
+          "Formed a scrum team, maintained project dev server (Debian), surveyed target audience"
+        ]
+      },
+      {
+        "path": "education[2].details",
+        "content": [
+          "Inter-cultural classes in English, covering special topics in computer science and design",
+          "Professionalized in research methods, software development and e-assessment"
+        ]
+      },
+      {
+        "path": "education[3].details",
+        "content": [
+          "Mastered six months of study and trans-cultural experience in Melbourne, Australia",
+          "Finished machine programming, information visualization, professional essay writing"
+        ]
+      },
+      {
+        "path": "training[0].details",
+        "content": [
+          "Performed a two-day project simulation from management perspective",
+          "Topics included customer contracts, change management, controlling, operational tasks"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "Status",
+            "text": "M.Sc. Digital Media, Fullstack JS Engineer"
+          },
+          {
+            "source_pages": [],
+            "heading": "Fields",
+            "text": "Project Management, Software Development, Consulting"
+          },
+          {
+            "source_pages": [],
+            "heading": "Tech",
+            "text": "Meteor, Javascript, Bootstrap, MongoDB, Git, Webstorm, Sourcetree"
+          },
+          {
+            "source_pages": [],
+            "heading": "Loves",
+            "text": "Global Game Jam, Sci-Fi series, Stackoverflow, Fitness and Martial Arts"
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
+}

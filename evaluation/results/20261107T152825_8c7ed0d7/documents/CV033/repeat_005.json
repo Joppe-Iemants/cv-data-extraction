@@ -1,0 +1,1051 @@
+{
+  "document_id": "CV033",
+  "repetition": 5,
+  "overall": {
+    "correct": 4,
+    "missing": 17,
+    "incorrect": 18,
+    "unexpected": 73,
+    "expected_facts": 39,
+    "predicted_facts": 95,
+    "precision": 0.042105263157894736,
+    "recall": 0.10256410256410256,
+    "f1": 0.05970149253731343
+  },
+  "extraction_status": "completed",
+  "prediction_sha256": "ed405a9447bbfc47f3f423ac94aa6dfc3155779ca3b5750ed6b7b7f12a3fef5c",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 0,
+      "missing": 2,
+      "incorrect": 2,
+      "unexpected": 2,
+      "expected_facts": 4,
+      "predicted_facts": 4,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "work_experience": {
+      "correct": 1,
+      "missing": 0,
+      "incorrect": 11,
+      "unexpected": 28,
+      "expected_facts": 12,
+      "predicted_facts": 40,
+      "precision": 0.025,
+      "recall": 0.08333333333333333,
+      "f1": 0.038461538461538464
+    },
+    "projects": {
+      "correct": 1,
+      "missing": 6,
+      "incorrect": 2,
+      "unexpected": 25,
+      "expected_facts": 9,
+      "predicted_facts": 28,
+      "precision": 0.03571428571428571,
+      "recall": 0.1111111111111111,
+      "f1": 0.05405405405405406
+    },
+    "education": {
+      "correct": 0,
+      "missing": 7,
+      "incorrect": 2,
+      "unexpected": 7,
+      "expected_facts": 9,
+      "predicted_facts": 9,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "skills": {
+      "correct": 2,
+      "missing": 2,
+      "incorrect": 1,
+      "unexpected": 11,
+      "expected_facts": 5,
+      "predicted_facts": 14,
+      "precision": 0.14285714285714285,
+      "recall": 0.4,
+      "f1": 0.21052631578947367
+    },
+    "languages": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "certifications": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "training": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  },
+  "differences": [
+    {
+      "path": "personal_information.emails[reference:0]",
+      "result": "missing",
+      "expected": "Mkumari@example.com",
+      "actual": null
+    },
+    {
+      "path": "personal_information.emails[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Mkurrari @ excarnple :corm"
+    },
+    {
+      "path": "personal_information.full_name",
+      "result": "incorrect",
+      "expected": "MOHANA KUMARI",
+      "actual": "Monana Kosmar"
+    },
+    {
+      "path": "personal_information.location",
+      "result": "incorrect",
+      "expected": "Hyderabad, India",
+      "actual": "Hyderabad ; In dia"
+    },
+    {
+      "path": "personal_information.phones[reference:0]",
+      "result": "missing",
+      "expected": "7208762147",
+      "actual": null
+    },
+    {
+      "path": "personal_information.phones[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "TLOSTIGAIYT"
+    },
+    {
+      "path": "work_experience[0->0].dates.end",
+      "result": "incorrect",
+      "expected": "July 2026",
+      "actual": "Teil 2QOAGO"
+    },
+    {
+      "path": "work_experience[0->0].dates.start",
+      "result": "incorrect",
+      "expected": "Jan 2023",
+      "actual": "Jar 2083"
+    },
+    {
+      "path": "work_experience[0->0].role",
+      "result": "incorrect",
+      "expected": "senior Consultant - package Implementation",
+      "actual": "Senior Consultant Pa traplereentation"
+    },
+    {
+      "path": "work_experience[1->1].dates.end",
+      "result": "incorrect",
+      "expected": "Oct 2022",
+      "actual": "oct g0ag"
+    },
+    {
+      "path": "work_experience[1->1].dates.start",
+      "result": "incorrect",
+      "expected": "Nov 2021",
+      "actual": "Now ap)"
+    },
+    {
+      "path": "work_experience[1->1].employer",
+      "result": "incorrect",
+      "expected": "ONGC India private Limited",
+      "actual": "ONGC India private Lirnited"
+    },
+    {
+      "path": "work_experience[1->1].role",
+      "result": "incorrect",
+      "expected": "senior Medical coder",
+      "actual": "Senios Medical coder"
+    },
+    {
+      "path": "work_experience[2->2].dates.end",
+      "result": "incorrect",
+      "expected": "Sep 2021",
+      "actual": "Sep 202)"
+    },
+    {
+      "path": "work_experience[2->2].dates.start",
+      "result": "incorrect",
+      "expected": "Sep 2021",
+      "actual": "Sep 202) "
+    },
+    {
+      "path": "work_experience[2->2].employer",
+      "result": "incorrect",
+      "expected": "Global solutions",
+      "actual": "Global hAolutron"
+    },
+    {
+      "path": "work_experience[2->2].role",
+      "result": "incorrect",
+      "expected": "senior Medical coding Analyst",
+      "actual": "Senior Medical codeing Analyt"
+    },
+    {
+      "path": "work_experience[prediction:3].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Feb 206"
+    },
+    {
+      "path": "work_experience[prediction:3].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Jan 2025"
+    },
+    {
+      "path": "work_experience[prediction:3].employer",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Company"
+    },
+    {
+      "path": "work_experience[prediction:3].role",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "ROLE 2 cy NTRIBOTiON"
+    },
+    {
+      "path": "work_experience[prediction:3].skills[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Oracle Fusion SCM"
+    },
+    {
+      "path": "work_experience[prediction:3].skills[prediction:1]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "IMS integration"
+    },
+    {
+      "path": "work_experience[prediction:3].skills[prediction:2]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Mulesort"
+    },
+    {
+      "path": "work_experience[prediction:3].skills[prediction:3]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "CRP"
+    },
+    {
+      "path": "work_experience[prediction:3].skills[prediction:4]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "SIT"
+    },
+    {
+      "path": "work_experience[prediction:3].skills[prediction:5]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "UAT"
+    },
+    {
+      "path": "work_experience[prediction:3].skills[prediction:6]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "SQL Developer"
+    },
+    {
+      "path": "work_experience[prediction:4].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Dec aoay"
+    },
+    {
+      "path": "work_experience[prediction:4].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "gun ROQ2Y"
+    },
+    {
+      "path": "work_experience[prediction:4].employer",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Company"
+    },
+    {
+      "path": "work_experience[prediction:4].role",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "ROLE xg CONTRIBUTION"
+    },
+    {
+      "path": "work_experience[prediction:4].skills[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Oracle Fusion SCM"
+    },
+    {
+      "path": "work_experience[prediction:4].skills[prediction:1]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Gap analysis"
+    },
+    {
+      "path": "work_experience[prediction:4].skills[prediction:2]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Procurement"
+    },
+    {
+      "path": "work_experience[prediction:4].skills[prediction:3]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "OM rmedutes"
+    },
+    {
+      "path": "work_experience[prediction:4].skills[prediction:4]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "SQL Developer"
+    },
+    {
+      "path": "work_experience[prediction:5].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "May 20ay"
+    },
+    {
+      "path": "work_experience[prediction:5].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Feb apag"
+    },
+    {
+      "path": "work_experience[prediction:5].employer",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Company"
+    },
+    {
+      "path": "work_experience[prediction:5].role",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "ROLE g CONTRIBUTION"
+    },
+    {
+      "path": "work_experience[prediction:5].skills[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Oracle Fusion SCM"
+    },
+    {
+      "path": "work_experience[prediction:5].skills[prediction:1]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "P2P"
+    },
+    {
+      "path": "work_experience[prediction:5].skills[prediction:2]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "O2¢"
+    },
+    {
+      "path": "work_experience[prediction:5].skills[prediction:3]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "SQL Developer"
+    },
+    {
+      "path": "projects[2->2].dates.end",
+      "result": "incorrect",
+      "expected": "May 2024",
+      "actual": "May 20ay"
+    },
+    {
+      "path": "projects[2->2].dates.start",
+      "result": "incorrect",
+      "expected": "Feb 2023",
+      "actual": "Feb apag"
+    },
+    {
+      "path": "projects[2->2].organization",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Company"
+    },
+    {
+      "path": "projects[2->2].skills[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Oracle Fusion SCM"
+    },
+    {
+      "path": "projects[2->2].skills[prediction:1]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "P2P"
+    },
+    {
+      "path": "projects[2->2].skills[prediction:2]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "O2¢"
+    },
+    {
+      "path": "projects[2->2].skills[prediction:3]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "SQL Developer"
+    },
+    {
+      "path": "projects[reference:0].dates.end",
+      "result": "missing",
+      "expected": "Feb 2026",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:0].dates.start",
+      "result": "missing",
+      "expected": "Jan 2025",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:0].name",
+      "result": "missing",
+      "expected": "NWC (National Water Company)",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:1].dates.end",
+      "result": "missing",
+      "expected": "Dec 2024",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:1].dates.start",
+      "result": "missing",
+      "expected": "Jun 2024",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:1].name",
+      "result": "missing",
+      "expected": "Onsemi",
+      "actual": null
+    },
+    {
+      "path": "projects[prediction:0].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Feb 206"
+    },
+    {
+      "path": "projects[prediction:0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Jan 2025"
+    },
+    {
+      "path": "projects[prediction:0].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "National Water"
+    },
+    {
+      "path": "projects[prediction:0].organization",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Company"
+    },
+    {
+      "path": "projects[prediction:0].skills[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Oracle Fusion SCM"
+    },
+    {
+      "path": "projects[prediction:0].skills[prediction:1]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "IMS integration"
+    },
+    {
+      "path": "projects[prediction:0].skills[prediction:2]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Mulesort"
+    },
+    {
+      "path": "projects[prediction:0].skills[prediction:3]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "CRP"
+    },
+    {
+      "path": "projects[prediction:0].skills[prediction:4]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "SIT"
+    },
+    {
+      "path": "projects[prediction:0].skills[prediction:5]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "UAT"
+    },
+    {
+      "path": "projects[prediction:0].skills[prediction:6]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "SQL Developer"
+    },
+    {
+      "path": "projects[prediction:1].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Dec aoay"
+    },
+    {
+      "path": "projects[prediction:1].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "gun ROQ2Y"
+    },
+    {
+      "path": "projects[prediction:1].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Onseri"
+    },
+    {
+      "path": "projects[prediction:1].organization",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Company"
+    },
+    {
+      "path": "projects[prediction:1].skills[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Oracle Fusion SCM"
+    },
+    {
+      "path": "projects[prediction:1].skills[prediction:1]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Gap analysis"
+    },
+    {
+      "path": "projects[prediction:1].skills[prediction:2]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Procurement"
+    },
+    {
+      "path": "projects[prediction:1].skills[prediction:3]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "OM rmedutes"
+    },
+    {
+      "path": "projects[prediction:1].skills[prediction:4]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "SQL Developer"
+    },
+    {
+      "path": "education[2->2].dates.end",
+      "result": "missing",
+      "expected": "2007",
+      "actual": null
+    },
+    {
+      "path": "education[2->2].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "ROOF"
+    },
+    {
+      "path": "education[2->2].institution",
+      "result": "incorrect",
+      "expected": "Board of Secondary Education, AP",
+      "actual": "Board of Secondoxy Educat'on, AP"
+    },
+    {
+      "path": "education[2->2].qualification",
+      "result": "incorrect",
+      "expected": "10th Grade",
+      "actual": "10 Grade"
+    },
+    {
+      "path": "education[reference:0].dates.end",
+      "result": "missing",
+      "expected": "2013",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].institution",
+      "result": "missing",
+      "expected": "Dr. NTR University of Health sciences",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].qualification",
+      "result": "missing",
+      "expected": "B.Sc (Nursing)",
+      "actual": null
+    },
+    {
+      "path": "education[reference:1].dates.end",
+      "result": "missing",
+      "expected": "2009",
+      "actual": null
+    },
+    {
+      "path": "education[reference:1].institution",
+      "result": "missing",
+      "expected": "Board of Intermediate Education, AP",
+      "actual": null
+    },
+    {
+      "path": "education[reference:1].qualification",
+      "result": "missing",
+      "expected": "Intermediate",
+      "actual": null
+    },
+    {
+      "path": "education[prediction:0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "QOI3"
+    },
+    {
+      "path": "education[prediction:0].institution",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Dv. NTI Centralia of Health sciences"
+    },
+    {
+      "path": "education[prediction:0].qualification",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "BSc (tussing)"
+    },
+    {
+      "path": "education[prediction:1].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2009"
+    },
+    {
+      "path": "education[prediction:1].institution",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "AP"
+    },
+    {
+      "path": "education[prediction:1].qualification",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Intewnediate | seed Of Intesrnediate Education"
+    },
+    {
+      "path": "skills[0->0].name",
+      "result": "incorrect",
+      "expected": "Oracle Fusion Supply chain Management",
+      "actual": "Oracle Fusion Supply chain Managernent"
+    },
+    {
+      "path": "skills[0->0].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "3+"
+    },
+    {
+      "path": "skills[3->5].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Core Components: Integration : Hands on excbesierce osith Mulesort for IMs nkeqvations, Leaders hi Pp: Proven tsack Herd tn eas UBT and end- to - end funchronal delivery, Heetaterg 5 Conclucted extensive User a to Oceelesake busine 4. adopion."
+    },
+    {
+      "path": "skills[4->6].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Core Components: Integration : Hands on excbesierce osith Mulesort for IMs nkeqvations, Leaders hi Pp: Proven tsack Herd tn eas UBT and end- to - end funchronal delivery, Heetaterg 5 Conclucted extensive User a to Oceelesake busine 4. adopion."
+    },
+    {
+      "path": "skills[reference:1].name",
+      "result": "missing",
+      "expected": "oracle SQL",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:2].name",
+      "result": "missing",
+      "expected": "R13",
+      "actual": null
+    },
+    {
+      "path": "skills[prediction:1].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Oracle se"
+    },
+    {
+      "path": "skills[prediction:1].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "System mn feep \nerAton 2: RI3"
+    },
+    {
+      "path": "skills[prediction:2].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "P¥OQsarornin"
+    },
+    {
+      "path": "skills[prediction:2].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "ei"
+    },
+    {
+      "path": "skills[prediction:3].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Tools [pp | packages | Feoree work ° Oxacle Fuston Applreahtona, SQL Denelopey"
+    },
+    {
+      "path": "skills[prediction:3].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Denelopey"
+    },
+    {
+      "path": "skills[prediction:4].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Oracle Fusion SCM"
+    },
+    {
+      "path": "skills[prediction:4].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Hands on excbesierce osith Mulesort for IMs nkeqvations, Leaders hi Pp: Proven tsack Herd tn eas UBT and end- to - end funchronal delivery, Heetaterg 5 Conclucted extensive User a to Oceelesake busine 4. adopion."
+    }
+  ],
+  "matching_review_required": true,
+  "matching_warnings": [
+    {
+      "path": "work_experience",
+      "reference_index": 0,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "work_experience",
+      "reference_index": 1,
+      "prediction_index": 1,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "work_experience",
+      "reference_index": 2,
+      "prediction_index": 2,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "education",
+      "reference_index": 2,
+      "prediction_index": 2,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "skills",
+      "reference_index": 0,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    }
+  ],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 13,
+    "expected_facts": 0,
+    "predicted_facts": 13,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "personal_information.source_pages",
+        "result": "unexpected",
+        "page": 5,
+        "count": 1
+      },
+      {
+        "path": "work_experience[0->0].source_pages",
+        "result": "unexpected",
+        "page": 5,
+        "count": 1
+      },
+      {
+        "path": "work_experience[1->1].source_pages",
+        "result": "unexpected",
+        "page": 5,
+        "count": 1
+      },
+      {
+        "path": "work_experience[2->2].source_pages",
+        "result": "unexpected",
+        "page": 5,
+        "count": 1
+      },
+      {
+        "path": "work_experience[prediction:3].source_pages",
+        "result": "unexpected",
+        "page": 5,
+        "count": 1
+      },
+      {
+        "path": "work_experience[prediction:4].source_pages",
+        "result": "unexpected",
+        "page": 5,
+        "count": 1
+      },
+      {
+        "path": "work_experience[prediction:5].source_pages",
+        "result": "unexpected",
+        "page": 5,
+        "count": 1
+      },
+      {
+        "path": "projects[2->2].source_pages",
+        "result": "unexpected",
+        "page": 5,
+        "count": 1
+      },
+      {
+        "path": "projects[prediction:0].source_pages",
+        "result": "unexpected",
+        "page": 5,
+        "count": 1
+      },
+      {
+        "path": "projects[prediction:1].source_pages",
+        "result": "unexpected",
+        "page": 5,
+        "count": 1
+      },
+      {
+        "path": "education[2->2].source_pages",
+        "result": "unexpected",
+        "page": 5,
+        "count": 1
+      },
+      {
+        "path": "education[prediction:0].source_pages",
+        "result": "unexpected",
+        "page": 5,
+        "count": 1
+      },
+      {
+        "path": "education[prediction:1].source_pages",
+        "result": "unexpected",
+        "page": 5,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "summary",
+        "content": "- Oracle Fusion SCM Functional Consultant with 3+ years of experience delivering end-to-end Oracle Fusion implementations, integrations, and production support.\n- Proven expertise across Order Management (OM), Inventory (INV), Procurement (P2P), DOO, Pricing, SSP, Supplier portal, and integrations, with hands on experience in data migration (FDBI, ADFDI), OTBI reporting, UAT leadership, and post go live stabilization.\n- Recognized for driving business outcomes, reducing operational issues, accelerating order cycles, and ensuring zero defect deployments through rigorous testing and stakeholder collaboration.\n- Detailed knowledge and Hands on experience of Oracle Fusion Supply chain Modules Procurement, Order Management, Inventory, Product Management.\n- Excellent written, oral, visual and communication skills.\n- Extensive experience in creating knowledge documents.\n- Productive in both team based and self managed projects.\n- Professional at managing priorities, learning new concepts quickly, and building strong relationships with colleagues and clients. Currently seeking roles in Consulting / Implementation role to leverage their expertise and problem solving skills."
+      },
+      {
+        "path": "projects[0].details",
+        "content": [
+          "Implemented Oracle Fusion SCM for aviation operations, covering P2P, O2C, Dropship, Back-to-Back, and RMA cycles",
+          "Designed and configured orchestration rules, including SSD pause logic when on-hand quality falls short.",
+          "Built and supported CRP, SIT, UAT, and production instances, ensuring controlled system progression",
+          "Supported Blue yonder WMS integration via Mulesoft, handling field mapping and data exchange validations",
+          "Conducted user training sessions, enabling fast adoption across business teams",
+          "Technology & tools: Oracle Fusion Applications, SQL Developer."
+        ]
+      },
+      {
+        "path": "projects[1].details",
+        "content": [
+          "Led end-to-end functional delivery for SCM modules, aligning Oracle Fusion capabilities with manufacturing business processes",
+          "Conducted Fit-gap analysis and designed future state processes, reduced manual interventions by 30%.",
+          "Configured inventory, Procurement, and OM modules to support Streamlined D2C & P2P flow",
+          "Supported UAT and go-live stabilization, ensuring zero business disruption during deployment.",
+          "Technology & Tools: Oracle Fusion Applications, SQL Developer"
+        ]
+      },
+      {
+        "path": "projects[2].details",
+        "content": [
+          "provided production support, resolving PO, requisition, supplier and OM issues within SLA.",
+          "Led enhancement initiatives, configuring workflows and business rules to meet evolving business needs.",
+          "Conducted functional and regression testing, improving release quality and reducing post-deployment defects.",
+          "Delivered P2P and O2C demos and training sessions for business and IT stakeholders.",
+          "Technology & tools: Oracle Fusion Applications, SQL Developer."
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "CORE COMPONENTS",
+            "text": "Integration: Hands on experience with Mulesoft for WMS integrations.\nLeadership: Proven track record in leading UAT and end-to-end functional delivery.\nTraining: Conducted extensive user training to accelerate business adoption."
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "summary",
+        "content": "PROFESSIONAL SUMMARY - ' a» Of Oracle Fusion 3cM Functional Consultant with 3+ — ' Proplerren tations, experience delivering end - to ~ end Oracle fusion ai integrations » ard precluction Support. Tnve bo Cina P vOven exberstrre AC S044 Orde, Management (om, fT n \"d iy Procurernent (Pop), Doo, paeine 5 SSP, Supphies Postal , and inteqvations, coith hands On exp esience in cata \"rigpation (Fogr »ADFDI), OTBI live Stabilization . - Rec ognized fox seising buai 4 Opesattonal (HAUeERs , iiss Ode Cacles , and ensurt sigosous beakr' 4 Zero defect cle ployment Hhrough \"4 and Stake holde, Delai led knowledge and Collabovalrga Hands on CxPelence of Oracle Supply ee Meclules Pro curerrent , Order Procluct Managenrent, Excellen} written, Oval , veAual Fuélon \"Pitney easel, FTonentory ) and Corereunicatty x Akula. \"9 knowledge do turments. bolt, - dunn based and Self Extensive Cxpbevience (creak a Productive to P8Fessipnal manaped ps0 ( ecls at eeninging Priowities , cainikiee | mew Concepts qaleety, q on | elation ships a | Bee kr and buildin oot tf Colleagues and Clients. i: HOlEA try coming I Zoo palerctenitsd leverage dPeiv ex perbine ana problems ete PAWS. wdle to"
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Worked as ai Senior Consultant Pa traplereentation ak LTM feo Jar 2083 to Teil 2QOAGO"
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Worked gs, a Senios Medical codeing at ONGC India private Lirnited From Now ap) to oct g0ag"
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Wlorved as Senior Medical codeing Analyt at Global hAolutron, frors Sep 202) to Sep 202)"
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "Project Name we (National Water Duvatton : Co pany ) Jan 2025 — Feb 206 ROLE 2 cy NTRIBOTiON 4 . 10m oO esattonas, Costexiirs m Trablernembed Osacle Fusion SCM for avrah P J Pop, O2c, Propship, Back - to - Back, and RMA cles x PESiGned and Conf qused Oschestvalton siules , inelaning SSD. Pweg loge When rote) - hand quality falls Bhoxt. *% Built and Aupported CRP, SIT, UAT, and psocluctton instances, cain Contsoltled pyplers poogression ye Supposted mlue yonder IMS integration via Mulesortt ’ harelling field \"ey and data exthange valrdatrons * Conducted taser ani | 244i one , enablin businean teeteny q Faat adoption ACwOKK Te chrology £400 ln: Oracle Fusipe Applcattons , SEAL Developer."
+        ]
+      },
+      {
+        "path": "work_experience[4].details",
+        "content": [
+          "Project Narné : Onseri Durakion. gun ROQ2Y - Dec aoay ROLE xg CONTRIBUTION: * fed end. and functional iy for Scm rnodules, ck | Oracle Fusion CaPabil; tres wottf, eats business Psocesasex ¥ Gnclucted ¢ i} . Gap analysis and dea gred future state Heduced manual Proceanres, tinkeruentiong by 30% . ¥ Conf oused mentor Procurement, and OM rmedutes to >UPport Streamlined pac && Pep flor.w ; ‘ . 0 buaimesar * Supported OAT and qo7 lve stabilization , Sotuneing Zes dissuption mii deployment. Technology & Tools: Oracle Fustoen Apphcaltons , SQL Developer."
+        ]
+      },
+      {
+        "path": "work_experience[5].details",
+        "content": [
+          "Pso ject Name: Quadien Duwsation: Feb apag- May 20ay ROLE g CONTRIBUTION : * Prourded Procluction A4pPort ‘ mers po, HEUUISitlon , Aupplier and 9m tAbUuer voilhin SLY. ¥ Led enhance rent rrittatives, Config un rs edoosk flows and busine as meet oxping business needs. = Conclucted funct onal spel and seduce; * De Bules by and veqveAAIon beatr \"a pees x€lease fl post - de ployment efecks. Meved P2P and O2¢ demos and ns SeAhHIignn foy business and (tT Stake holders. ei & tools: oOxacle FuAton Bpplications, SQL Derelores."
+        ]
+      },
+      {
+        "path": "projects[0].details",
+        "content": [
+          "Project Name we (National Water Duvatton : Co pany ) Jan 2025 — Feb 206 ROLE 2 cy NTRIBOTiON 4 . 10m oO esattonas, Costexiirs m Trablernembed Osacle Fusion SCM for avrah P J Pop, O2c, Propship, Back - to - Back, and RMA cles x PESiGned and Conf qused Oschestvalton siules , inelaning SSD. Pweg loge When rote) - hand quality falls Bhoxt. *% Built and Aupported CRP, SIT, UAT, and psocluctton instances, cain Contsoltled pyplers poogression ye Supposted mlue yonder IMS integration via Mulesortt ’ harelling field \"ey and data exthange valrdatrons * Conducted taser ani | 244i one , enablin businean teeteny q Faat adoption ACwOKK Te chrology £400 ln: Oracle Fusipe Applcattons , SEAL Developer."
+        ]
+      },
+      {
+        "path": "projects[1].details",
+        "content": [
+          "Project Narné : Onseri Durakion. gun ROQ2Y - Dec aoay ROLE xg CONTRIBUTION: * fed end. and functional iy for Scm rnodules, ck | Oracle Fusion CaPabil; tres wottf, eats business Psocesasex ¥ Gnclucted ¢ i} . Gap analysis and dea gred future state Heduced manual Proceanres, tinkeruentiong by 30% . ¥ Conf oused mentor Procurement, and OM rmedutes to >UPport Streamlined pac && Pep flor.w ; ‘ . 0 buaimesar * Supported OAT and qo7 lve stabilization , Sotuneing Zes dissuption mii deployment. Technology & Tools: Oracle Fustoen Apphcaltons , SQL Developer."
+        ]
+      },
+      {
+        "path": "projects[2].details",
+        "content": [
+          "Pso ject Name: Quadien Duwsation: Feb apag- May 20ay ROLE g CONTRIBUTION : * Prourded Procluction A4pPort ‘ mers po, HEUUISitlon , Aupplier and 9m tAbUuer voilhin SLY. ¥ Led enhance rent rrittatives, Config un rs edoosk flows and busine as meet oxping business needs. = Conclucted funct onal spel and seduce; * De Bules by and veqveAAIon beatr \"a pees x€lease fl post - de ployment efecks. Meved P2P and O2¢ demos and ns SeAhHIignn foy business and (tT Stake holders. ei & tools: oOxacle FuAton Bpplications, SQL Derelores."
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "BSc (tussing) | Dv. NTI Centralia of Health sciences | QOI3"
+        ]
+      },
+      {
+        "path": "education[1].details",
+        "content": [
+          "Intewnediate | seed Of Intesrnediate Education , AP | 2009"
+        ]
+      },
+      {
+        "path": "education[2].details",
+        "content": [
+          "10 Grade | Board of Secondoxy Educat'on, AP ROOF"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "CORE COMPONENTS: Integration : Hands on excbesierce osith Mulesort for IMs nkeqvations, Leaders hi Pp: Proven tsack Herd tn eas UBT and end- to - end funchronal delivery, Heetaterg 5 Conclucted extensive User a to Oceelesake busine 4. adopion."
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "TECHNOLOGY & TOOLS: Oracle Fustoen Apphcaltons , SQL Developer."
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "ei & tools: oOxacle FuAton Bpplications, SQL Derelores."
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
+}

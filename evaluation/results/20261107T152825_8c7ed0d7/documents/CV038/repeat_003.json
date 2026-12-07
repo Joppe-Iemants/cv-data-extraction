@@ -1,0 +1,1298 @@
+{
+  "document_id": "CV038",
+  "repetition": 3,
+  "overall": {
+    "correct": 9,
+    "missing": 146,
+    "incorrect": 6,
+    "unexpected": 13,
+    "expected_facts": 161,
+    "predicted_facts": 28,
+    "precision": 0.32142857142857145,
+    "recall": 0.055900621118012424,
+    "f1": 0.09523809523809523
+  },
+  "extraction_status": "completed",
+  "prediction_sha256": "fbf6763f74801e5e5723fee494d888e99d5c379258015eb20c632ef06652c4a2",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 1,
+      "unexpected": 1,
+      "expected_facts": 1,
+      "predicted_facts": 2,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "work_experience": {
+      "correct": 0,
+      "missing": 122,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 122,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "projects": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "education": {
+      "correct": 0,
+      "missing": 10,
+      "incorrect": 0,
+      "unexpected": 12,
+      "expected_facts": 10,
+      "predicted_facts": 12,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "skills": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "languages": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "certifications": {
+      "correct": 4,
+      "missing": 6,
+      "incorrect": 2,
+      "unexpected": 0,
+      "expected_facts": 12,
+      "predicted_facts": 6,
+      "precision": 0.6666666666666666,
+      "recall": 0.3333333333333333,
+      "f1": 0.4444444444444444
+    },
+    "training": {
+      "correct": 5,
+      "missing": 8,
+      "incorrect": 3,
+      "unexpected": 0,
+      "expected_facts": 16,
+      "predicted_facts": 8,
+      "precision": 0.625,
+      "recall": 0.3125,
+      "f1": 0.4166666666666667
+    }
+  },
+  "differences": [
+    {
+      "path": "personal_information.full_name",
+      "result": "incorrect",
+      "expected": "QUINTOUS EARL CREWS, JR., M. D.",
+      "actual": "QUINTOUS EARL GREWS, JR., M.D."
+    },
+    {
+      "path": "personal_information.location",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Port Arthur, Texas"
+    },
+    {
+      "path": "work_experience[reference:0].dates.end",
+      "result": "missing",
+      "expected": "1958",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:0].dates.start",
+      "result": "missing",
+      "expected": "1956",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:0].employer",
+      "result": "missing",
+      "expected": "Naval Dispensary",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:0].location",
+      "result": "missing",
+      "expected": "Long Beach, California",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:0].role",
+      "result": "missing",
+      "expected": "Medical Officer",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:1].dates.end",
+      "result": "missing",
+      "expected": "1960",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:1].dates.start",
+      "result": "missing",
+      "expected": "1958",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:1].employer",
+      "result": "missing",
+      "expected": "Naval Hospital",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:1].location",
+      "result": "missing",
+      "expected": "Oakland, California",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:1].role",
+      "result": "missing",
+      "expected": "Medical Officer, Duty Instruction",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:2].dates.end",
+      "result": "missing",
+      "expected": "1961",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:2].dates.start",
+      "result": "missing",
+      "expected": "1960",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:2].employer",
+      "result": "missing",
+      "expected": "Los Angeles Tumor Institute",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:2].location",
+      "result": "missing",
+      "expected": "Los Angeles, California",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:2].role",
+      "result": "missing",
+      "expected": "Duty Instruction",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:3].dates.end",
+      "result": "missing",
+      "expected": "1964",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:3].dates.start",
+      "result": "missing",
+      "expected": "1961",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:3].employer",
+      "result": "missing",
+      "expected": "Naval Hospital",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:3].location",
+      "result": "missing",
+      "expected": "Great Lakes, Illinois",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:3].role",
+      "result": "missing",
+      "expected": "Assistant Chief, Radiology",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:4].dates.end",
+      "result": "missing",
+      "expected": "1968",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:4].dates.start",
+      "result": "missing",
+      "expected": "1964",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:4].employer",
+      "result": "missing",
+      "expected": "Naval Hospital",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:4].location",
+      "result": "missing",
+      "expected": "Guam, Marianas Islands",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:4].role",
+      "result": "missing",
+      "expected": "Chief, Radiology",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:5].dates.end",
+      "result": "missing",
+      "expected": "1969",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:5].dates.start",
+      "result": "missing",
+      "expected": "1968",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:5].employer",
+      "result": "missing",
+      "expected": "M. D. Anderson Hospital",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:5].location",
+      "result": "missing",
+      "expected": "Houston, Texas",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:5].role",
+      "result": "missing",
+      "expected": "Senior Fellow Radiotherapy, Duty Instruction",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:6].dates.end",
+      "result": "missing",
+      "expected": "1970",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:6].dates.start",
+      "result": "missing",
+      "expected": "1969",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:6].employer",
+      "result": "missing",
+      "expected": "Naval Hospital",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:6].location",
+      "result": "missing",
+      "expected": "San Diego, California",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:6].role",
+      "result": "missing",
+      "expected": "Assistant Chief, Radiology",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:7].dates.end",
+      "result": "missing",
+      "expected": "1976",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:7].dates.start",
+      "result": "missing",
+      "expected": "1970",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:7].employer",
+      "result": "missing",
+      "expected": "Naval Regional Medical Center",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:7].location",
+      "result": "missing",
+      "expected": "San Diego, California",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:7].role",
+      "result": "missing",
+      "expected": "Chief, Radiology",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:8].dates.end",
+      "result": "missing",
+      "expected": "1978",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:8].dates.start",
+      "result": "missing",
+      "expected": "1976",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:8].employer",
+      "result": "missing",
+      "expected": "National Naval Medical Center",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:8].location",
+      "result": "missing",
+      "expected": "Bethesda, Maryland",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:8].role",
+      "result": "missing",
+      "expected": "Director of Clinical Services",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:9].dates.end",
+      "result": "missing",
+      "expected": "Present",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:9].dates.start",
+      "result": "missing",
+      "expected": "1978",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:9].employer",
+      "result": "missing",
+      "expected": "Naval Regional Medical Center",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:9].location",
+      "result": "missing",
+      "expected": "Long Beach, California",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:9].role",
+      "result": "missing",
+      "expected": "Commanding Officer",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:10].dates.end",
+      "result": "missing",
+      "expected": "1968",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:10].dates.start",
+      "result": "missing",
+      "expected": "1964",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:10].employer",
+      "result": "missing",
+      "expected": "Guam Memorial Hospital",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:10].location",
+      "result": "missing",
+      "expected": "Guam, Marianas Islands",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:10].role",
+      "result": "missing",
+      "expected": "Consultant Radiologist",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:11].dates.end",
+      "result": "missing",
+      "expected": "1968",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:11].dates.start",
+      "result": "missing",
+      "expected": "1964",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:11].employer",
+      "result": "missing",
+      "expected": "U. S. Trust Territories of Pacific",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:11].location",
+      "result": "missing",
+      "expected": "HQ Saipan, Marianas Islands",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:11].role",
+      "result": "missing",
+      "expected": "Consultant Radiologist",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:12].dates.end",
+      "result": "missing",
+      "expected": "1968",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:12].dates.start",
+      "result": "missing",
+      "expected": "1964",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:12].employer",
+      "result": "missing",
+      "expected": "Andersen Air Force Base",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:12].location",
+      "result": "missing",
+      "expected": "Guam, Marianas Islands",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:12].role",
+      "result": "missing",
+      "expected": "Consultant Radiologist",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:13].dates.end",
+      "result": "missing",
+      "expected": "1976",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:13].dates.start",
+      "result": "missing",
+      "expected": "1969",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:13].employer",
+      "result": "missing",
+      "expected": "Hospital Corps School",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:13].location",
+      "result": "missing",
+      "expected": "San Diego, California",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:13].role",
+      "result": "missing",
+      "expected": "Professional Director of X-Ray Technique School",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:14].dates.end",
+      "result": "missing",
+      "expected": "1976",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:14].dates.start",
+      "result": "missing",
+      "expected": "1970",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:14].employer",
+      "result": "missing",
+      "expected": "University of California",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:14].location",
+      "result": "missing",
+      "expected": "San Diego, California",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:14].role",
+      "result": "missing",
+      "expected": "Associate Clinical Professor, Department of Radiology",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:15].dates.end",
+      "result": "missing",
+      "expected": "1976",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:15].dates.start",
+      "result": "missing",
+      "expected": "1970",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:15].employer",
+      "result": "missing",
+      "expected": "University of Southern California School of Medicine",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:15].location",
+      "result": "missing",
+      "expected": "Los Angeles, California",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:15].role",
+      "result": "missing",
+      "expected": "Assistant Clinical Professor of Radiology",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:16].dates.end",
+      "result": "missing",
+      "expected": "1973",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:16].dates.start",
+      "result": "missing",
+      "expected": "1971",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:16].employer",
+      "result": "missing",
+      "expected": "American College of Radiology",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:16].role",
+      "result": "missing",
+      "expected": "Navy Alternate Counselor",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:17].dates.end",
+      "result": "missing",
+      "expected": "1976",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:17].dates.start",
+      "result": "missing",
+      "expected": "1973",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:17].employer",
+      "result": "missing",
+      "expected": "Joint Review Committee on Education in Radiologic Technology",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:17].role",
+      "result": "missing",
+      "expected": "Surveyor",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:18].dates.end",
+      "result": "missing",
+      "expected": "1976",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:18].dates.start",
+      "result": "missing",
+      "expected": "1973",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:18].employer",
+      "result": "missing",
+      "expected": "George Washington University",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:18].location",
+      "result": "missing",
+      "expected": "Washington, D. C.",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:18].role",
+      "result": "missing",
+      "expected": "Clinical Professor of Radiology",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:19].dates.end",
+      "result": "missing",
+      "expected": "1978",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:19].dates.start",
+      "result": "missing",
+      "expected": "1973",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:19].employer",
+      "result": "missing",
+      "expected": "Bureau of Medicine and Surgery, Department of the Navy",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:19].role",
+      "result": "missing",
+      "expected": "Radiological Advisor to the Surgeon General",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:20].dates.end",
+      "result": "missing",
+      "expected": "Present",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:20].dates.start",
+      "result": "missing",
+      "expected": "1974",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:20].employer",
+      "result": "missing",
+      "expected": "American College of Radiology",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:20].role",
+      "result": "missing",
+      "expected": "Navy Counselor",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:21].dates.end",
+      "result": "missing",
+      "expected": "1980",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:21].dates.start",
+      "result": "missing",
+      "expected": "1975",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:21].employer",
+      "result": "missing",
+      "expected": "Joint Review Committee on Education in Radiologic Technology",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:21].role",
+      "result": "missing",
+      "expected": "Member",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:22].dates.end",
+      "result": "missing",
+      "expected": "1978",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:22].dates.start",
+      "result": "missing",
+      "expected": "1977",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:22].employer",
+      "result": "missing",
+      "expected": "Uniformed Services University of the Health Sciences",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:22].role",
+      "result": "missing",
+      "expected": "Associate Dean for Academic Affairs",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:23].dates.end",
+      "result": "missing",
+      "expected": "Present",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:23].dates.start",
+      "result": "missing",
+      "expected": "1977",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:23].employer",
+      "result": "missing",
+      "expected": "Radiological Society of North America",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:23].role",
+      "result": "missing",
+      "expected": "Navy Counselor",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:24].dates.end",
+      "result": "missing",
+      "expected": "Present",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:24].dates.start",
+      "result": "missing",
+      "expected": "1979",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:24].employer",
+      "result": "missing",
+      "expected": "University of Southern California School of Medicine",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:24].location",
+      "result": "missing",
+      "expected": "Los Angeles, California",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:24].role",
+      "result": "missing",
+      "expected": "Associate Clinical Professor of Radiology",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:25].dates.end",
+      "result": "missing",
+      "expected": "Present",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:25].dates.start",
+      "result": "missing",
+      "expected": "1979",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:25].employer",
+      "result": "missing",
+      "expected": "Department of Health Services, Memorial Hospital Medical Center/UC, Irvine",
+      "actual": null
+    },
+    {
+      "path": "work_experience[reference:25].role",
+      "result": "missing",
+      "expected": "Attending Physician",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].dates.end",
+      "result": "missing",
+      "expected": "1950",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].dates.start",
+      "result": "missing",
+      "expected": "1948",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].institution",
+      "result": "missing",
+      "expected": "Lamar Junior College",
+      "actual": null
+    },
+    {
+      "path": "education[reference:1].dates.end",
+      "result": "missing",
+      "expected": "1951",
+      "actual": null
+    },
+    {
+      "path": "education[reference:1].dates.start",
+      "result": "missing",
+      "expected": "1950",
+      "actual": null
+    },
+    {
+      "path": "education[reference:1].institution",
+      "result": "missing",
+      "expected": "University of Texas",
+      "actual": null
+    },
+    {
+      "path": "education[reference:2].dates.end",
+      "result": "missing",
+      "expected": "1955",
+      "actual": null
+    },
+    {
+      "path": "education[reference:2].dates.start",
+      "result": "missing",
+      "expected": "1951",
+      "actual": null
+    },
+    {
+      "path": "education[reference:2].institution",
+      "result": "missing",
+      "expected": "University of Texas School of Medicine",
+      "actual": null
+    },
+    {
+      "path": "education[reference:2].qualification",
+      "result": "missing",
+      "expected": "M. D.",
+      "actual": null
+    },
+    {
+      "path": "education[prediction:0].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "1950"
+    },
+    {
+      "path": "education[prediction:0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "1948"
+    },
+    {
+      "path": "education[prediction:0].institution",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Lamar Junior College, Beaumont, Texas"
+    },
+    {
+      "path": "education[prediction:0].qualification",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "1948-1950"
+    },
+    {
+      "path": "education[prediction:1].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "1951"
+    },
+    {
+      "path": "education[prediction:1].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "1950"
+    },
+    {
+      "path": "education[prediction:1].institution",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "University of Texas, Austin, Texas"
+    },
+    {
+      "path": "education[prediction:1].qualification",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "1950-1951"
+    },
+    {
+      "path": "education[prediction:2].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "1955"
+    },
+    {
+      "path": "education[prediction:2].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "1951"
+    },
+    {
+      "path": "education[prediction:2].institution",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "University of Texas School of Medicine, Galveston, Texas"
+    },
+    {
+      "path": "education[prediction:2].qualification",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Medical School, 1951-1955, M.D. Degree 3 June 1955"
+    },
+    {
+      "path": "certifications[0->0].name",
+      "result": "incorrect",
+      "expected": "Diplomate",
+      "actual": "Diplomate, American Board of Radiology"
+    },
+    {
+      "path": "certifications[1->1].name",
+      "result": "incorrect",
+      "expected": "Fellow",
+      "actual": "Fellow, American College of Radiology"
+    },
+    {
+      "path": "certifications[reference:2].date",
+      "result": "missing",
+      "expected": "20 Aug 55",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:2].name",
+      "result": "missing",
+      "expected": "Professional License Texas #C-5017",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:3].date",
+      "result": "missing",
+      "expected": "8 Apr 57",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:3].name",
+      "result": "missing",
+      "expected": "Professional License California #18479",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:4].date",
+      "result": "missing",
+      "expected": "7 May 67",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:4].name",
+      "result": "missing",
+      "expected": "Professional License Guam, Marianas Islands #0000111",
+      "actual": null
+    },
+    {
+      "path": "training[2->0].name",
+      "result": "incorrect",
+      "expected": "Fellow Therapeutic Radiology",
+      "actual": "Fellow Therapeutic Radiology, Los Angeles Tumor Institute"
+    },
+    {
+      "path": "training[3->1].name",
+      "result": "incorrect",
+      "expected": "Fellow Therapeutic Radiology",
+      "actual": "Fellow Therapeutic Radiology, M.D. Anderson Hospital"
+    },
+    {
+      "path": "training[3->1].provider",
+      "result": "incorrect",
+      "expected": "M. D. Anderson Hospital",
+      "actual": "M.D. Anderson Hospital"
+    },
+    {
+      "path": "training[reference:0].dates.end",
+      "result": "missing",
+      "expected": "1956",
+      "actual": null
+    },
+    {
+      "path": "training[reference:0].dates.start",
+      "result": "missing",
+      "expected": "1955",
+      "actual": null
+    },
+    {
+      "path": "training[reference:0].name",
+      "result": "missing",
+      "expected": "Internship (Rotating)",
+      "actual": null
+    },
+    {
+      "path": "training[reference:0].provider",
+      "result": "missing",
+      "expected": "Good Samaritan Hospital",
+      "actual": null
+    },
+    {
+      "path": "training[reference:1].dates.end",
+      "result": "missing",
+      "expected": "1960",
+      "actual": null
+    },
+    {
+      "path": "training[reference:1].dates.start",
+      "result": "missing",
+      "expected": "1958",
+      "actual": null
+    },
+    {
+      "path": "training[reference:1].name",
+      "result": "missing",
+      "expected": "Radiology Residency",
+      "actual": null
+    },
+    {
+      "path": "training[reference:1].provider",
+      "result": "missing",
+      "expected": "Naval Hospital",
+      "actual": null
+    }
+  ],
+  "matching_review_required": true,
+  "matching_warnings": [
+    {
+      "path": "certifications",
+      "reference_index": 0,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "certifications",
+      "reference_index": 1,
+      "prediction_index": 1,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "training",
+      "reference_index": 2,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "training",
+      "reference_index": 3,
+      "prediction_index": 1,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    }
+  ],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 4,
+    "expected_facts": 0,
+    "predicted_facts": 4,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "personal_information.source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[prediction:0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[prediction:1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[prediction:2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "Date of Birth: 19 September 1929",
+          "Place of Birth: Port Arthur, Texas",
+          "Marital Status: Married 19 December 1954",
+          "Wife: Maybelle",
+          "Children: Quintous, III (3 Oct 55); Cynthia (6 Nov 57); Patricia (17 Mar 60); Victoria (2 Dec 68)"
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "Beaumont, Texas"
+        ]
+      },
+      {
+        "path": "education[1].details",
+        "content": [
+          "Austin, Texas"
+        ]
+      },
+      {
+        "path": "education[2].details",
+        "content": [
+          "Galveston, Texas",
+          "M. D. Degree 3 June 1955"
+        ]
+      },
+      {
+        "path": "training[0].details",
+        "content": [
+          "Phoenix, Arizona"
+        ]
+      },
+      {
+        "path": "training[1].details",
+        "content": [
+          "Oakland, California"
+        ]
+      },
+      {
+        "path": "training[2].details",
+        "content": [
+          "Los Angeles, California"
+        ]
+      },
+      {
+        "path": "training[3].details",
+        "content": [
+          "Houston, Texas"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "Professional Societies",
+            "text": "The American College of Radiology\nThe Radiological Society of North America\nThe Society of Nuclear Medicine\nAmerican Medical Association (Military)\nAmerican Society of Therapeutic Radiologists\nCalifornia Radiation Therapy Association\nSan Diego Radiological Society\nAssociation of Military Surgeons of the United States"
+          },
+          {
+            "source_pages": [],
+            "heading": "Bibliography",
+            "text": "1. Crews, Q.E.: Observations on the Combined Use of 5-Fluorouracil and 2 MEV\nRadiation in Advanced Solid Tumors in Man. Cancer Chemotherapy Reports, No.\n14, October 1961.\n2. Hare, H.F., and Crews, Q.E.: Nasopharyngeal Tumors: Three to Five Year\nSurvivals. The American Journal of Roentgenology, Radium Therapy and Nuclear\nMedicine. Vol. 89, No. 1, January 1963.\n3. Rosenzweig, A. L., Crews, Q. E., and Hopwood, H. G.: Vinblastine Sulfate\nin Hodgkins' Disease in Pregnancy. Annals of Internal Medicine, Vol. 61, No. 1\n1964.\n4. Crews, Q. E., and Fletcher, G. H.: Comparative Evaluation of the Sequential\nUse of Radiation and Surgery in Primary Tumors of the Oral Cavity, Oropharynx,\nLarynx and HyPopharynx. The American Journal of Roentgenology, Radium Therapy\nand Nuclear Medicine. Vol. III:73, No. 1, January 1971.\n5. Schroeder, A.F., Crews, Q.E., and Rotner, M.B.: Combined Treatment of Non-\nSeminoma Testicular Cancer. Frontiers of Radiation Therapy and Oncology. Vol. 5,\npp 240-250, 1970.\n6. Asher, W. M .• and Crews, Q. E.: Radiation Therapy Applications of Diagnostic\nUltrasound. Abstract published in the proceedings of the Third international Con-\nference on Medical Physics, Goteborg, Sweden, 1972.\n7. Hill, D.R., Crews, Q. E., and Walsh, P.D.: Prostate Carcinoma: Radiation\nTherapy of Primary and Regional Lymphatics. Cancer, 34-156-60, July 1974.\n8. Safer, M.L., Green, J.P., Crews, Q.E., and Hill, D.R.: Lymphangiogram\nAccuracy in the Staging of Testicular Tumors. Cancer Journal, Vol. 35, pp _160-163,\nJune 1975.\n9. Williams, D. M., Wilcox, J. R., Asher, W. M., Crews, Q. E.: A Non-Invasive\nTechnique for Estimating Renal Volume in Vivo. \"Work in Progress,\" RSNA, Dec 1975.\nBibliography (Continued):\n10. Green, N., Kurohara, S.S., George, F. W., Crews, Q. E.: Postresection\nIrradiation for Primary Lung Cancer. Radiology. Vol. 116, No. 2, pp 405-407,\nAugust 1975.\n11. Green, J.P., Marriott, J.D., Halpern, S.E., Crews, Q.E.: Thyroid Uptake\nof 131 - I: Further Comparisons of Capsules and Liquid Preparation. Journal of\nNuclear Medicine. Vol, 17, No. 4, pp 310-312, April 1976.\n12. Stolz, Jonathan L., Rominger, C. Jules, Crews, Q. E.: Radiologic Technology\nand Education: The Role of the Radiologist. Radiology. Vol. 134, No. 3, pp 787-\n788, March, 1980.\n"
+          },
+          {
+            "source_pages": [],
+            "heading": "Lectures",
+            "text": "1. \"Radium and Interstial Therapy Techniques. \" Radiation Oncology Lecture\n\\ Series - Naval Re.gional Medical Center, San Diego, California, 1973-1976.\n2. \"Early Detection of Breast Cancer.\" Ambulatory Heal.th Care Symposium,\n1975, Hilton Hotel, San Diego, California.\n3. \"History of Radioactivity - How, When and Why It All Began.\" Nuclear\nAccident Symposium, 7 April 1979, Naval Support Activity, Long Beach,\nCalifornia.\n4. \"Overview Radiation Oncology.\" 28 April 1980, Lorna Linda University\nSchool of Medicine, Lorna Linda, California.."
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "Date of Birth: 19 September 1929",
+          "Place of Birth: Port Arthur, Texas",
+          "Marital Status: Married 19 December 1954",
+          "Wife: Maybelle ;",
+          "Children: Quintous, [J (3 Oct 55)",
+          "Cynthia (6 Nov 57)",
+          "Patricia (17 Mar 60)",
+          "Victoria (2 Dec 68)"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "Professional Licenses: Texas #C-5017 (20 Aug 55)\nCalifornia #18479 (8 Apr 57)\nGuam, Marianas Islands #000111 (7 May 67)"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "Professional Societies: The American College of Radiology\nThe Radiological Society of North America\nThe Society of Nuclear Medicine -\nAmerican Medical Association (Military)\nAmerican Society of Therapeutic Radiologists\nCalifornia Radiation Therapy Association\nSan Diego Radiological Society\nAssociation of Military Surgeons of the United States"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "Bibliography:\n1. Crews, Q.E.: Observations on the Combined Use of 5-Fluorouracil and 2 MEV\nRadiation in Advanced Solid Tumors in Man, Cancer Chemotherapy Reports, No.\n14, October 1961.\n\n2. Hare, H.F., and Crews, Q.E.: Nasopharyngeal Tumors: Three to Five Year\nSurvivals. The American Journal of Roentgenology, Radium Therapy and Nuclear\nMedicine, Vol. 89, No. 1, January 1963.\n\n: 3. Rosenzweig, A.L., Crews, Q.E., and Hopwood, H.G.: Vinbalstine Sulfate\nin Hodgkins’ Disease in Pregnancy. Annals of Internal Medicine, Vol. 61, No. 1\n1964,\n\n4. Crews, Q.E., and Fletcher, G.H.: Comparative Evaluation of the Sequential\nUse of Radiation and Surgery in Primary Tumors of the Oral Cavity, Oropharynx,\nLarynx and Hypopharynx. The American Journal of Roentgenology, Radium Therapy\nand Nuclear Medicine. Vol. II1:73, No. 1, January 1971.\n\n5. Schroeder, A.F., Crews, Q.E., and Romer, M.B.: Combined Treatment of Non-\nSeminoma Testicular Cancer. Frontiers of Radiation Therapy and Oncology. Vol. 5,\npp 240-250, 1970. \n\n. 6. Asher, W.M., and Grews, Q.E.: Radiation Therapy Applications of Diagnostic\nUltrasound. Abstract published in the proceedings of the Third interna tional Con-\nference on Medical Physics, Goteborg, Sweden, 1972.\n\n7. Hill, D.R., Crews, Q.E., and Walsh, P.D.: Prostate Carcinoma: Radiation\nTherapy of Primary and Regional Lymphatics. Cancer, 34-156-60, July 1974.\n\n8. Safer, M.L., Green, J.P., Crews, Q.E., and Hill, D.R.: Lymphangiogram\nAccuracy in the Staging of Testicular Tumors. Cancer Journal, Vol. 35, pp 160-163,\ni June 1975.\n\n9. Williams, D.M., Wilcox, J.R., Asher, W.M., Crews, Q.E.: A Non-Invasive\nTechnique for Estimating Renal Volume in Vivo. \"Work in Progress,\" RSNA, Dec 1975.\n\n3\n.\n\nQUINTOUS EARL CREWS, Jr., M.D. (Continued)\n\nBibliography (Continued):\n\n10. Green, N., Kurohara, S.S., George, F. W., Crews, Q.E.: Postresection\nIrradiation for Primary Lung Cancer. Radiology. Vol. 116, No. 2, pp 405-407,\nAugust 1975.\n\njl. Green, J.P., Marriott, J.D., Halper, S.E., Crews, Q.E.: Thyroid Uptake\nof 131 - I: Furtger Comparisons of Capsules and Liquid Preparation. Journal of\nNuclear Medicine. Vol. 17, No. 4, pp 310-312, April 1976.\n\nta\n\n12, Stolz, Jonathan L., Rominger, C, Jules, Crews, Q.E.: Radiologic Technology\nand Education: The Role of the Radiologist. Radiology. Vol. 134, No. 3, pp 787~-\n788, March, 1980. a ;\n\nLectures:\n\n1, \"Radium and Interstial Therapy Techniques.\" Radiation Oncology Lecture\nSeries - Naval Regional Medical Center, San Diego, California, 1973-1976,\n\n2. \"Early Detection of Breast Cancer.\" Ambulatory Health Care Symposium,\n1975, Hilton Hotel, San Diego, California.\n\n3. \"History of Radioactivity - How, When and Why It All Began.\" Nuclear\nAccident Symposium, 7 April 1979, Naval Support Activity, Long Beach, |\nCalifornia, \n\n4, \"Overview Radiation Oncology,\" 28 April 1980, Loma Linda University\nSchool of Medicine, Loma Linda, California, /no_think"
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
+}

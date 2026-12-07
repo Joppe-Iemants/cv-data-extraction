@@ -1,0 +1,579 @@
+{
+  "document_id": "CV009",
+  "repetition": 3,
+  "overall": {
+    "correct": 32,
+    "missing": 19,
+    "incorrect": 7,
+    "unexpected": 9,
+    "expected_facts": 58,
+    "predicted_facts": 48,
+    "precision": 0.6666666666666666,
+    "recall": 0.5517241379310345,
+    "f1": 0.6037735849056604
+  },
+  "extraction_status": "completed",
+  "prediction_sha256": "8c0e6827e38ba2853a19e80ff06bcccbf34faf6deb418a37e942274a6af051db",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 2,
+      "missing": 6,
+      "incorrect": 2,
+      "unexpected": 0,
+      "expected_facts": 10,
+      "predicted_facts": 4,
+      "precision": 0.5,
+      "recall": 0.2,
+      "f1": 0.2857142857142857
+    },
+    "work_experience": {
+      "correct": 11,
+      "missing": 0,
+      "incorrect": 4,
+      "unexpected": 0,
+      "expected_facts": 15,
+      "predicted_facts": 15,
+      "precision": 0.7333333333333333,
+      "recall": 0.7333333333333333,
+      "f1": 0.7333333333333333
+    },
+    "projects": {
+      "correct": 2,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 4,
+      "expected_facts": 2,
+      "predicted_facts": 6,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    "education": {
+      "correct": 3,
+      "missing": 3,
+      "incorrect": 1,
+      "unexpected": 2,
+      "expected_facts": 7,
+      "predicted_facts": 6,
+      "precision": 0.5,
+      "recall": 0.42857142857142855,
+      "f1": 0.46153846153846156
+    },
+    "skills": {
+      "correct": 12,
+      "missing": 6,
+      "incorrect": 0,
+      "unexpected": 2,
+      "expected_facts": 18,
+      "predicted_facts": 14,
+      "precision": 0.8571428571428571,
+      "recall": 0.6666666666666666,
+      "f1": 0.75
+    },
+    "languages": {
+      "correct": 0,
+      "missing": 4,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 4,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "certifications": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "training": {
+      "correct": 2,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 1,
+      "expected_facts": 2,
+      "predicted_facts": 3,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8
+    }
+  },
+  "differences": [
+    {
+      "path": "personal_information.full_name",
+      "result": "incorrect",
+      "expected": "JAN KÜSTER",
+      "actual": "JAN KUSTER"
+    },
+    {
+      "path": "personal_information.headline",
+      "result": "missing",
+      "expected": "CONSULTANT/ SOFTWARE ENG.",
+      "actual": null
+    },
+    {
+      "path": "personal_information.location",
+      "result": "missing",
+      "expected": "Bremen, Germany",
+      "actual": null
+    },
+    {
+      "path": "personal_information.phones[reference:0]",
+      "result": "missing",
+      "expected": "+49 176 *** *** **",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[0->0].url",
+      "result": "incorrect",
+      "expected": "www.jankuester.com",
+      "actual": "www,jankuester.com"
+    },
+    {
+      "path": "personal_information.weblinks[1->1].platform",
+      "result": "missing",
+      "expected": "GitHub",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:2].platform",
+      "result": "missing",
+      "expected": "Twitter",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:2].url",
+      "result": "missing",
+      "expected": "@Kuester_Jan",
+      "actual": null
+    },
+    {
+      "path": "work_experience[0->0].employer",
+      "result": "incorrect",
+      "expected": "University of Bremen",
+      "actual": "UB"
+    },
+    {
+      "path": "work_experience[1->1].employer",
+      "result": "incorrect",
+      "expected": "University of Bremen",
+      "actual": "UB"
+    },
+    {
+      "path": "work_experience[3->3].employer",
+      "result": "incorrect",
+      "expected": "University of Bremen",
+      "actual": "UB"
+    },
+    {
+      "path": "work_experience[4->4].employer",
+      "result": "incorrect",
+      "expected": "University of Bremen",
+      "actual": "UB"
+    },
+    {
+      "path": "projects[prediction:0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "5/2016"
+    },
+    {
+      "path": "projects[prediction:0].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Startup Weekend"
+    },
+    {
+      "path": "projects[prediction:2].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "10/2007"
+    },
+    {
+      "path": "projects[prediction:2].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Global Game Jam @UB"
+    },
+    {
+      "path": "education[0->0].dates.end",
+      "result": "missing",
+      "expected": "7/2015",
+      "actual": null
+    },
+    {
+      "path": "education[0->0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "7/2015"
+    },
+    {
+      "path": "education[2->1].dates.start",
+      "result": "incorrect",
+      "expected": "10/2007",
+      "actual": "5/2009"
+    },
+    {
+      "path": "education[2->1].institution",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "University of Bremen"
+    },
+    {
+      "path": "education[reference:1].dates.start",
+      "result": "missing",
+      "expected": "5/2009",
+      "actual": null
+    },
+    {
+      "path": "education[reference:1].qualification",
+      "result": "missing",
+      "expected": "Semester Abroad",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:2].name",
+      "result": "missing",
+      "expected": "Projects",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:7].name",
+      "result": "missing",
+      "expected": "Metor",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:8].name",
+      "result": "missing",
+      "expected": "Bootstrap",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:10].name",
+      "result": "missing",
+      "expected": "HTML",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:11].name",
+      "result": "missing",
+      "expected": "CSS",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:12].name",
+      "result": "missing",
+      "expected": "LaTex",
+      "actual": null
+    },
+    {
+      "path": "skills[prediction:7].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "HTML/CSS"
+    },
+    {
+      "path": "skills[prediction:8].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Me- teor"
+    },
+    {
+      "path": "languages[reference:0].name",
+      "result": "missing",
+      "expected": "German",
+      "actual": null
+    },
+    {
+      "path": "languages[reference:0].proficiency.text",
+      "result": "missing",
+      "expected": "native",
+      "actual": null
+    },
+    {
+      "path": "languages[reference:1].name",
+      "result": "missing",
+      "expected": "English",
+      "actual": null
+    },
+    {
+      "path": "languages[reference:1].proficiency.text",
+      "result": "missing",
+      "expected": "c1",
+      "actual": null
+    },
+    {
+      "path": "training[0->0].provider",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "UB"
+    }
+  ],
+  "matching_review_required": true,
+  "matching_warnings": [
+    {
+      "path": "personal_information.weblinks",
+      "reference_index": 0,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "work_experience",
+      "reference_index": 0,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "work_experience",
+      "reference_index": 1,
+      "prediction_index": 1,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "work_experience",
+      "reference_index": 3,
+      "prediction_index": 3,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "work_experience",
+      "reference_index": 4,
+      "prediction_index": 4,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "education",
+      "reference_index": 2,
+      "prediction_index": 1,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    }
+  ],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 11,
+    "expected_facts": 0,
+    "predicted_facts": 11,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "personal_information.source_pages",
+        "result": "unexpected",
+        "page": 9,
+        "count": 1
+      },
+      {
+        "path": "work_experience[0->0].source_pages",
+        "result": "unexpected",
+        "page": 9,
+        "count": 1
+      },
+      {
+        "path": "work_experience[1->1].source_pages",
+        "result": "unexpected",
+        "page": 9,
+        "count": 1
+      },
+      {
+        "path": "work_experience[2->2].source_pages",
+        "result": "unexpected",
+        "page": 9,
+        "count": 1
+      },
+      {
+        "path": "work_experience[3->3].source_pages",
+        "result": "unexpected",
+        "page": 9,
+        "count": 1
+      },
+      {
+        "path": "work_experience[4->4].source_pages",
+        "result": "unexpected",
+        "page": 9,
+        "count": 1
+      },
+      {
+        "path": "projects[0->1].source_pages",
+        "result": "unexpected",
+        "page": 9,
+        "count": 1
+      },
+      {
+        "path": "projects[prediction:0].source_pages",
+        "result": "unexpected",
+        "page": 9,
+        "count": 1
+      },
+      {
+        "path": "projects[prediction:2].source_pages",
+        "result": "unexpected",
+        "page": 9,
+        "count": 1
+      },
+      {
+        "path": "education[0->0].source_pages",
+        "result": "unexpected",
+        "page": 9,
+        "count": 1
+      },
+      {
+        "path": "education[2->1].source_pages",
+        "result": "unexpected",
+        "page": 9,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "summary",
+        "content": "I am a digital media graduate with working experience in research projects as well as in the private sector. And I am always looking for new exciting and interdisciplinary projects worldwide."
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "EXPERIENCE AND EDUCATION",
+            "text": "10/2020 Meteor Impact Conference\n5/2016 Startup Weekend\n9/2013 DELFI Conference"
+          },
+          {
+            "source_pages": [],
+            "heading": "ACTVITIES",
+            "text": "7 years of participation at Global Game Jam\nIn my freetime I read lots of news and help others on Stackoverflow. Via bodyweight training I keep my body and mind in balance.\nStackoverflow\nNews\nFitness\nGame Dev"
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "he |",
+          "@Kuester_Jan"
+        ]
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "The biggest part | contribute to my work is in the area of Software Engineering."
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "| regularly use Me- teor, Git and Web- storm for my dev projects."
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "as latest degree from"
+        ]
+      },
+      {
+        "path": "skills[0].details",
+        "content": [
+          "The biggest part | contribute to my work is in the area of Software Engineering."
+        ]
+      },
+      {
+        "path": "skills[1].details",
+        "content": [
+          "| am a digital media graduate with working experience in research projects as well as in the private sector."
+        ]
+      },
+      {
+        "path": "skills[4].details",
+        "content": [
+          "| regularly use Me- teor, Git and Web- storm for my dev projects."
+        ]
+      },
+      {
+        "path": "skills[8].details",
+        "content": [
+          "| regularly use Me- teor, Git and Web- storm for my dev projects."
+        ]
+      },
+      {
+        "path": "skills[9].details",
+        "content": [
+          "| regularly use Me- teor, Git and Web- storm for my dev projects."
+        ]
+      },
+      {
+        "path": "skills[10].details",
+        "content": [
+          "| regularly use Me- teor, Git and Web- storm for my dev projects."
+        ]
+      },
+      {
+        "path": "skills[11].details",
+        "content": [
+          "| regularly use Me- teor, Git and Web- storm for my dev projects."
+        ]
+      },
+      {
+        "path": "skills[12].details",
+        "content": [
+          "| regularly use Me- teor, Git and Web- storm for my dev projects."
+        ]
+      },
+      {
+        "path": "skills[13].details",
+        "content": [
+          "| regularly use Me- teor, Git and Web- storm for my dev projects."
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "In my freetime | read lots of news and help others on Stackoverflow. Via body-weight training | keep my body and mind in balance. Fitness of participation at Game Dev"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "Events\n\n10/2020 Meteor Impact Conference\n\n9/2016 Software Engineer @UB\n\n5/2016 Startup Weekend\n\n7/2015 M.Sc. Graduation\n\n11/2014 IT Consultant @We4IT\n\nJavascript (a\n\nBlaze (ls\n\nMeir TA Currently, | develop re 9/2013 DELFI Conference\n\naltine apps with Me-\n\nBootstrap teor and Blaze.\n\nMongoDB iii Formerly | worked with 11/2012 Master Project - PriMA\n\nHTML/CSS TAS\n\nLalex 1/2012 Scientific Employee @UB\n\n6/2011 PM Training\n\n| regularly use Me- Webstorm Git Sourcetree Linux Office\n\n6/2010 Student Assistant @UB\n\n5/2009 Semester Abroad\n\nACTVITIES\n\nIn my freetime | read lots Stackoverflow 10/2007 Bachelor Studies\n\nN\n\nbody- ews\n\nweight training | keep my .\n\nbody and mind in balance. Fitness\n\nof participation at Game Dev"
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
+}

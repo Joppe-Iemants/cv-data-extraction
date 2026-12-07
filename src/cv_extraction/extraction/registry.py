@@ -1,21 +1,15 @@
-from .components.pdf.extract_text import read_pdf_stage
-from .components.pdf.render_pages import render_pdf
-from .components.text.join_pages import prepare_text_stage
-from .components.structuring.from_text import structure_cv_text
-from .components.structuring.from_images import structure_cv_images
-from .components.pdf.extract_layout import read_layout_stage
-from .components.text.reading_order import prepare_reading_order_stage
-from .components.ocr.tesseract import recognize_page_images
+from importlib import import_module
+
 
 STAGE_METHODS = {    
     "pdf_layout": {
-        "function": read_layout_stage,
+        "handler": ".components.pdf.extract_layout:read_layout_stage",
         "input_kind": "pdf",
         "output_kind": "layout_pages",
         "settings": {}
     },
         "layout_reading_order": {
-        "function": prepare_reading_order_stage,
+        "handler": ".components.text.reading_order:prepare_reading_order_stage",
         "input_kind": "layout_pages",
         "output_kind": "pages",
         "settings": {
@@ -23,7 +17,7 @@ STAGE_METHODS = {
         }
     },
     "pdf_text": {
-        "function": read_pdf_stage,
+        "handler": ".components.pdf.extract_text:read_pdf_stage",
         "input_kind": "pdf",
         "output_kind": "pages",
         "settings": {
@@ -31,7 +25,7 @@ STAGE_METHODS = {
         }
     },
     "join_page_text": {
-        "function": prepare_text_stage,
+        "handler": ".components.text.join_pages:prepare_text_stage",
         "input_kind": "pages",
         "output_kind": "text",
         "settings": {
@@ -39,7 +33,7 @@ STAGE_METHODS = {
         }
     },
     "llm_structuring": {
-        "function": structure_cv_text,
+        "handler": ".components.structuring.from_text:structure_cv_text",
         "input_kind": "text",
         "output_kind": "cv",
         "settings": {
@@ -51,7 +45,7 @@ STAGE_METHODS = {
         }
     },
     "render_pdf": {
-        "function": render_pdf,
+        "handler": ".components.pdf.render_pages:render_pdf",
         "input_kind": "pdf",
         "output_kind": "images",
         "needs_stage_directory": True,
@@ -60,7 +54,7 @@ STAGE_METHODS = {
         }
     },
     "tesseract_ocr": {
-        "function": recognize_page_images,
+        "handler": ".components.ocr.tesseract:recognize_page_images",
         "input_kind": "images",
         "output_kind": "pages",
         "settings": {
@@ -70,7 +64,7 @@ STAGE_METHODS = {
         }
     },
     "vlm_structuring": {
-        "function": structure_cv_images,
+        "handler": ".components.structuring.from_images:structure_cv_images",
         "input_kind": "images",
         "output_kind": "cv",
         "settings": {
@@ -86,3 +80,8 @@ STAGE_METHODS = {
         }
     }
 }
+
+def resolve_stage_handler(definition):
+    """Import an extraction handler only when its stage runs."""
+    module, function = definition["handler"].split(":")
+    return getattr(import_module(module, package=__package__), function)

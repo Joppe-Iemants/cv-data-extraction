@@ -1,0 +1,519 @@
+{
+  "document_id": "CV010",
+  "repetition": 3,
+  "overall": {
+    "correct": 24,
+    "missing": 33,
+    "incorrect": 0,
+    "unexpected": 11,
+    "expected_facts": 57,
+    "predicted_facts": 35,
+    "precision": 0.6857142857142857,
+    "recall": 0.42105263157894735,
+    "f1": 0.5217391304347826
+  },
+  "extraction_status": "completed",
+  "prediction_sha256": "7a57653d5ebaa2737676761062c750e2119c40b05ef9ebff548533a7059a6539",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 7,
+      "missing": 4,
+      "incorrect": 0,
+      "unexpected": 1,
+      "expected_facts": 11,
+      "predicted_facts": 8,
+      "precision": 0.875,
+      "recall": 0.6363636363636364,
+      "f1": 0.7368421052631579
+    },
+    "work_experience": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "projects": {
+      "correct": 0,
+      "missing": 6,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 6,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "education": {
+      "correct": 0,
+      "missing": 3,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 3,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "skills": {
+      "correct": 13,
+      "missing": 14,
+      "incorrect": 0,
+      "unexpected": 4,
+      "expected_facts": 27,
+      "predicted_facts": 17,
+      "precision": 0.7647058823529411,
+      "recall": 0.48148148148148145,
+      "f1": 0.5909090909090909
+    },
+    "languages": {
+      "correct": 4,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 6,
+      "expected_facts": 4,
+      "predicted_facts": 10,
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285714
+    },
+    "certifications": {
+      "correct": 0,
+      "missing": 2,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 2,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "training": {
+      "correct": 0,
+      "missing": 4,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 4,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "differences": [
+    {
+      "path": "personal_information.phones[reference:0]",
+      "result": "missing",
+      "expected": "+212 6 22 90 22 21",
+      "actual": null
+    },
+    {
+      "path": "personal_information.phones[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "212 6 22 90 22 21"
+    },
+    {
+      "path": "personal_information.weblinks[0->0].platform",
+      "result": "missing",
+      "expected": "GitHub",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[1->1].platform",
+      "result": "missing",
+      "expected": "Stack Overflow",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[2->2].platform",
+      "result": "missing",
+      "expected": "LinkedIn",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:0].dates.start",
+      "result": "missing",
+      "expected": "2/2021",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:0].name",
+      "result": "missing",
+      "expected": "Hydrogeology Project",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:1].dates.start",
+      "result": "missing",
+      "expected": "9/2020",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:1].name",
+      "result": "missing",
+      "expected": "Gmail Project",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:2].dates.start",
+      "result": "missing",
+      "expected": "12/2019",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:2].name",
+      "result": "missing",
+      "expected": "MathPy Project",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].dates.end",
+      "result": "missing",
+      "expected": "6/2019",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].institution",
+      "result": "missing",
+      "expected": "University Hassan II of Casablanca : Faculty of Science Ben M’sik.",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].qualification",
+      "result": "missing",
+      "expected": "Bachelor of General Studies (BGS)",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:0].name",
+      "result": "missing",
+      "expected": "PyCharm",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:1].name",
+      "result": "missing",
+      "expected": "MD",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:2].name",
+      "result": "missing",
+      "expected": "CLion",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:3].name",
+      "result": "missing",
+      "expected": "Terminal",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:4].name",
+      "result": "missing",
+      "expected": "Proteus",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:5].name",
+      "result": "missing",
+      "expected": "git",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:6].name",
+      "result": "missing",
+      "expected": "Windows",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:7].name",
+      "result": "missing",
+      "expected": "macOS",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:8].name",
+      "result": "missing",
+      "expected": "Python 3",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:9].name",
+      "result": "missing",
+      "expected": "C",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:10].name",
+      "result": "missing",
+      "expected": "LATEX",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:13].name",
+      "result": "missing",
+      "expected": "sympy",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:21].name",
+      "result": "missing",
+      "expected": "Syntax",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:26].name",
+      "result": "missing",
+      "expected": "auto py to exe",
+      "actual": null
+    },
+    {
+      "path": "skills[prediction:4].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Language"
+    },
+    {
+      "path": "skills[prediction:5].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Front End"
+    },
+    {
+      "path": "skills[prediction:6].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Back End"
+    },
+    {
+      "path": "skills[prediction:11].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Installer"
+    },
+    {
+      "path": "languages[0->0].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "languages[0->0].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "numeric"
+    },
+    {
+      "path": "languages[0->0].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 2.0
+    },
+    {
+      "path": "languages[1->1].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "languages[1->1].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "numeric"
+    },
+    {
+      "path": "languages[1->1].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 2.0
+    },
+    {
+      "path": "certifications[reference:0].date",
+      "result": "missing",
+      "expected": "3/2021",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:0].name",
+      "result": "missing",
+      "expected": "Scientific Computing with Python Developer Certification",
+      "actual": null
+    },
+    {
+      "path": "training[reference:0].dates.duration",
+      "result": "missing",
+      "expected": "One intensive month",
+      "actual": null
+    },
+    {
+      "path": "training[reference:0].dates.start",
+      "result": "missing",
+      "expected": "7/2021",
+      "actual": null
+    },
+    {
+      "path": "training[reference:0].name",
+      "result": "missing",
+      "expected": "Piscine of 1337 school 42 network",
+      "actual": null
+    },
+    {
+      "path": "training[reference:0].provider",
+      "result": "missing",
+      "expected": "UM6P",
+      "actual": null
+    }
+  ],
+  "matching_review_required": true,
+  "matching_warnings": [
+    {
+      "path": "skills",
+      "reference_index": 11,
+      "prediction_index": 14,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    }
+  ],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 1,
+    "expected_facts": 0,
+    "predicted_facts": 1,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "personal_information.source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "Born : 7/24/1994",
+          "Driver’s license : B"
+        ]
+      },
+      {
+        "path": "summary",
+        "content": "I am a graduate in Physics Electronic with working experience in research projects. I am always looking for exciting new interdisciplinary projects related to physics."
+      },
+      {
+        "path": "projects[0].details",
+        "content": [
+          "Groundwater Hydrology",
+          "github.com/NajmiAchraf/Hydrogeologie (PROJET PRIVÉ)"
+        ]
+      },
+      {
+        "path": "projects[1].details",
+        "content": [
+          "CSV Google-mail Sender",
+          "github.com/NajmiAchraf/Gmail"
+        ]
+      },
+      {
+        "path": "projects[2].details",
+        "content": [
+          "Modern Scientific Calculator",
+          "4/2020 Set MathPy Project in GitHub",
+          "github.com/NajmiAchraf/MathPy (PROJET PRIVÉ)",
+          "MathPy Project is constantly updating"
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "Series : Matter Science Physics",
+          "Course : Electronic"
+        ]
+      },
+      {
+        "path": "certifications[0].details",
+        "content": [
+          "freecodecamp.org/certification/najmiachraf/scientific-computing-with-python-v7"
+        ]
+      },
+      {
+        "path": "training[0].details",
+        "content": [
+          "github.com/NajmiAchraf/1337_Piscine"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "ACTIVITIES",
+            "text": "Tutorials\nTech News\nBrain Games\nSport\n8 public repos in my GitHub Account"
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "Driver's license : B"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "SOFTWARE PROGRAMS\n\nPyCharm = CLion Terminal Proteus git\n\nD\nG0O0cd0°o\nOs |\n\n| regularly use for my development projects\nPyCharm and CLion as IDE, and | use for\n\na | schematic capture and simulation Proteus\n\n| & | macos| CAD.\n® Pythons © Cc\n\n</> Syntax\n\nDevelopment\n\nMaintenance\n\nQn Design\n\nSchematization\n\nCE“\nLanguage Front End Back End\n\nuilt-in\n\niu, Libraries\n\n4lr Data Science\n& Gui\n\n@ Data Analysis\n\nyinstaller\natplotlib\n\nod ee be\n3\nKe}\n<\n\ntkinter\n\nCurrently, | am developing realtime applications with numpy\nPython, and creating a GUI with tkinter, and extracting\nfrom the script ‘file.py’ an executable file by pyinstaller\nusing auto py to exe."
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "ACTIVITIES\n\nLT © Tutorials 8\n\nAmong the dominant\nactivities that | practice\n\npublic\nrepos\n\nTech News in search of news on\n\nthe computer world\nand trained on all the\n tutorials that interests\ne.\n\n¥#¥ Brain Games\nin my\nGitHub Account\n)\n\n& Sport\n\n3\n\nFY 801m : 7/24/1994\n@ | Casablanca, Morocco github.com/NajmiAchraf\nPE] 212 6 22 90 22 21\n| Driver's license : B\n\nis to browse the internet\n\n@ | najmi.achraf@gmail.com\n\na stackoverflow.com/users/12854948\n| linkedin.com/in/najmiachraf"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "EDUCATION & PROJECT & EXPERIENCE\n\nee ee\nEducation Project Experience Event\n\n7/2021 One intensive month in UM6P\nPiscine of 1337 school 42 network\nQ github.com/NajmiAchraf/1337_Piscine\n\n3/2021 Scientific Computing with Python\nDeveloper Certification\n\n(4) freecodecamp.org/certification/\nnajmiachraf/scientific-computing-with-\npython-v7\n\n2/2021 Start the Hydrogeology Project\n+ Groundwater Hydrology\n\n© github.com/NajmiAchraf\n/Hydrogeologie (PROJET PRIVE)\n\n9/2020 Start the Gmail Project\n+ CSV Google-mail Sender\n\n© github.com/NajmiAchraf/Gmail\n\n4/2020 Set MathPy Project in GitHub\nQ github.com/NajmiAchraf/MathPy\n(PROJET PRIVE)\n\nMathPy Project is constantly updating\n\n12/2019 Start the MathPy Project\n* Modern Scientific Calculator\n\n9/2019 Beginning of learning Python\n\n6/2019 Bachelor of General Studies (BGS)\n* Series : Matter Science Physics\n+ Course : Electronic"
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
+}

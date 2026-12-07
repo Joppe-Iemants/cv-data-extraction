@@ -1,0 +1,1148 @@
+{
+  "document_id": "CV011",
+  "repetition": 1,
+  "overall": {
+    "correct": 19,
+    "missing": 36,
+    "incorrect": 2,
+    "unexpected": 75,
+    "expected_facts": 57,
+    "predicted_facts": 96,
+    "precision": 0.19791666666666666,
+    "recall": 0.3333333333333333,
+    "f1": 0.24836601307189543
+  },
+  "extraction_status": "completed",
+  "prediction_sha256": "01bb932e0373b874a9f6876c289f2645e5318798ac71d7ca3de978115c64ef56",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 7,
+      "missing": 3,
+      "incorrect": 1,
+      "unexpected": 0,
+      "expected_facts": 11,
+      "predicted_facts": 8,
+      "precision": 0.875,
+      "recall": 0.6363636363636364,
+      "f1": 0.7368421052631579
+    },
+    "work_experience": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "projects": {
+      "correct": 0,
+      "missing": 6,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 6,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "education": {
+      "correct": 0,
+      "missing": 3,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 3,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "skills": {
+      "correct": 10,
+      "missing": 16,
+      "incorrect": 1,
+      "unexpected": 64,
+      "expected_facts": 27,
+      "predicted_facts": 75,
+      "precision": 0.13333333333333333,
+      "recall": 0.37037037037037035,
+      "f1": 0.19607843137254902
+    },
+    "languages": {
+      "correct": 2,
+      "missing": 2,
+      "incorrect": 0,
+      "unexpected": 8,
+      "expected_facts": 4,
+      "predicted_facts": 10,
+      "precision": 0.2,
+      "recall": 0.5,
+      "f1": 0.2857142857142857
+    },
+    "certifications": {
+      "correct": 0,
+      "missing": 2,
+      "incorrect": 0,
+      "unexpected": 3,
+      "expected_facts": 2,
+      "predicted_facts": 3,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "training": {
+      "correct": 0,
+      "missing": 4,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 4,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "differences": [
+    {
+      "path": "personal_information.headline",
+      "result": "incorrect",
+      "expected": "ÉLECTRO INFO PHYSICIEN",
+      "actual": "ELECTRO INFO PHYSICIEN"
+    },
+    {
+      "path": "personal_information.weblinks[0->0].platform",
+      "result": "missing",
+      "expected": "GitHub",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[1->1].platform",
+      "result": "missing",
+      "expected": "Stack Overflow",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[2->2].platform",
+      "result": "missing",
+      "expected": "LinkedIn",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:0].dates.start",
+      "result": "missing",
+      "expected": "2/2021",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:0].name",
+      "result": "missing",
+      "expected": "Projet Hydrogéologie",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:1].dates.start",
+      "result": "missing",
+      "expected": "9/2020",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:1].name",
+      "result": "missing",
+      "expected": "Projet Gmail",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:2].dates.start",
+      "result": "missing",
+      "expected": "12/2019",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:2].name",
+      "result": "missing",
+      "expected": "Projet MathPy",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].dates.end",
+      "result": "missing",
+      "expected": "6/2019",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].institution",
+      "result": "missing",
+      "expected": "Université Hassan II de Casablanca : Faculté des Sciences Ben M’sik.",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].qualification",
+      "result": "missing",
+      "expected": "Licence d’Études Fondamentales (LEF)",
+      "actual": null
+    },
+    {
+      "path": "skills[17->0].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[17->0].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "B2"
+    },
+    {
+      "path": "skills[17->0].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "dots"
+    },
+    {
+      "path": "skills[17->0].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 2.0
+    },
+    {
+      "path": "skills[18->1].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[18->1].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "A2"
+    },
+    {
+      "path": "skills[18->1].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "dots"
+    },
+    {
+      "path": "skills[18->1].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 2.0
+    },
+    {
+      "path": "skills[8->2].name",
+      "result": "incorrect",
+      "expected": "Python 3",
+      "actual": "Python"
+    },
+    {
+      "path": "skills[8->2].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[8->2].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "B2"
+    },
+    {
+      "path": "skills[8->2].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "dots"
+    },
+    {
+      "path": "skills[8->2].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 2.0
+    },
+    {
+      "path": "skills[14->3].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[14->3].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "B2"
+    },
+    {
+      "path": "skills[14->3].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "dots"
+    },
+    {
+      "path": "skills[14->3].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 2.0
+    },
+    {
+      "path": "skills[11->4].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[11->4].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "B2"
+    },
+    {
+      "path": "skills[11->4].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "dots"
+    },
+    {
+      "path": "skills[11->4].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 2.0
+    },
+    {
+      "path": "skills[26->5].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[26->5].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "B2"
+    },
+    {
+      "path": "skills[26->5].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "dots"
+    },
+    {
+      "path": "skills[26->5].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 2.0
+    },
+    {
+      "path": "skills[15->6].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[15->6].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "B2"
+    },
+    {
+      "path": "skills[15->6].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "dots"
+    },
+    {
+      "path": "skills[15->6].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 2.0
+    },
+    {
+      "path": "skills[16->7].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[16->7].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "B2"
+    },
+    {
+      "path": "skills[16->7].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "dots"
+    },
+    {
+      "path": "skills[16->7].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 2.0
+    },
+    {
+      "path": "skills[12->8].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[12->8].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "B2"
+    },
+    {
+      "path": "skills[12->8].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "dots"
+    },
+    {
+      "path": "skills[12->8].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 2.0
+    },
+    {
+      "path": "skills[6->11].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[6->11].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "B2"
+    },
+    {
+      "path": "skills[6->11].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "dots"
+    },
+    {
+      "path": "skills[6->11].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 2.0
+    },
+    {
+      "path": "skills[7->12].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[7->12].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "B2"
+    },
+    {
+      "path": "skills[7->12].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "dots"
+    },
+    {
+      "path": "skills[7->12].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 2.0
+    },
+    {
+      "path": "skills[reference:0].name",
+      "result": "missing",
+      "expected": "PyCharm",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:1].name",
+      "result": "missing",
+      "expected": "MD",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:2].name",
+      "result": "missing",
+      "expected": "CLion",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:3].name",
+      "result": "missing",
+      "expected": "Terminal",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:4].name",
+      "result": "missing",
+      "expected": "Proteus",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:5].name",
+      "result": "missing",
+      "expected": "git",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:9].name",
+      "result": "missing",
+      "expected": "C",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:10].name",
+      "result": "missing",
+      "expected": "LATEX",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:13].name",
+      "result": "missing",
+      "expected": "sympy",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:19].name",
+      "result": "missing",
+      "expected": "Désigne",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:20].name",
+      "result": "missing",
+      "expected": "Schématisation",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:21].name",
+      "result": "missing",
+      "expected": "Syntaxe",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:22].name",
+      "result": "missing",
+      "expected": "Bibliothèques",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:23].name",
+      "result": "missing",
+      "expected": "Data Science",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:24].name",
+      "result": "missing",
+      "expected": "GUI",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:25].name",
+      "result": "missing",
+      "expected": "Data Analyse",
+      "actual": null
+    },
+    {
+      "path": "skills[prediction:9].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Go"
+    },
+    {
+      "path": "skills[prediction:9].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[prediction:9].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "B2"
+    },
+    {
+      "path": "skills[prediction:9].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "dots"
+    },
+    {
+      "path": "skills[prediction:9].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 2.0
+    },
+    {
+      "path": "skills[prediction:10].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "OS"
+    },
+    {
+      "path": "skills[prediction:10].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[prediction:10].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "B2"
+    },
+    {
+      "path": "skills[prediction:10].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "dots"
+    },
+    {
+      "path": "skills[prediction:10].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 2.0
+    },
+    {
+      "path": "skills[prediction:13].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Frang¢ais"
+    },
+    {
+      "path": "skills[prediction:13].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[prediction:13].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "B2"
+    },
+    {
+      "path": "skills[prediction:13].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "dots"
+    },
+    {
+      "path": "skills[prediction:13].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 2.0
+    },
+    {
+      "path": "skills[prediction:14].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Anglais"
+    },
+    {
+      "path": "skills[prediction:14].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[prediction:14].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "A2"
+    },
+    {
+      "path": "skills[prediction:14].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "dots"
+    },
+    {
+      "path": "skills[prediction:14].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 2.0
+    },
+    {
+      "path": "languages[1->1].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "languages[1->1].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "dots"
+    },
+    {
+      "path": "languages[1->1].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 2.0
+    },
+    {
+      "path": "languages[reference:0].name",
+      "result": "missing",
+      "expected": "Français",
+      "actual": null
+    },
+    {
+      "path": "languages[reference:0].proficiency.text",
+      "result": "missing",
+      "expected": "B2",
+      "actual": null
+    },
+    {
+      "path": "languages[prediction:0].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Frang¢ais"
+    },
+    {
+      "path": "languages[prediction:0].proficiency.maximum",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "languages[prediction:0].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "B2"
+    },
+    {
+      "path": "languages[prediction:0].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "dots"
+    },
+    {
+      "path": "languages[prediction:0].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 2.0
+    },
+    {
+      "path": "certifications[reference:0].date",
+      "result": "missing",
+      "expected": "3/2021",
+      "actual": null
+    },
+    {
+      "path": "certifications[reference:0].name",
+      "result": "missing",
+      "expected": "Scientific Computing with Python Developer Certification",
+      "actual": null
+    },
+    {
+      "path": "certifications[prediction:0].date",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "3/2021"
+    },
+    {
+      "path": "certifications[prediction:0].issuer",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "freecodecamp.org"
+    },
+    {
+      "path": "certifications[prediction:0].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Scientific Computing with Python"
+    },
+    {
+      "path": "training[reference:0].dates.duration",
+      "result": "missing",
+      "expected": "Un mois",
+      "actual": null
+    },
+    {
+      "path": "training[reference:0].dates.start",
+      "result": "missing",
+      "expected": "7/2021",
+      "actual": null
+    },
+    {
+      "path": "training[reference:0].name",
+      "result": "missing",
+      "expected": "Piscine d’école 1337 42 network",
+      "actual": null
+    },
+    {
+      "path": "training[reference:0].provider",
+      "result": "missing",
+      "expected": "UM6P",
+      "actual": null
+    }
+  ],
+  "matching_review_required": true,
+  "matching_warnings": [
+    {
+      "path": "skills",
+      "reference_index": 8,
+      "prediction_index": 2,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    }
+  ],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 1,
+    "expected_facts": 0,
+    "predicted_facts": 1,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "personal_information.source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "Né le: 24/07/1994",
+          "Permis : B"
+        ]
+      },
+      {
+        "path": "summary",
+        "content": "Je suis diplômé en Physique Électronique avec une expérience de travail dans des projets de recherche. Je suis toujours à la recherche de nouveaux projets interdisciplinaires passionnants liés à la physique."
+      },
+      {
+        "path": "projects[0].details",
+        "content": [
+          "Hydrologie des eaux souterraines",
+          "github.com/NajmiAchraf/Hydrogeologie (PROJET PRIVÉ)"
+        ]
+      },
+      {
+        "path": "projects[1].details",
+        "content": [
+          "Expéditeur CSV de Google messagerie",
+          "github.com/NajmiAchraf/Gmail"
+        ]
+      },
+      {
+        "path": "projects[2].details",
+        "content": [
+          "Calculatrice Scientifique Moderne",
+          "4/2020 Mis le projet MathPy dans GitHub",
+          "github.com/NajmiAchraf/MathPy (PROJET PRIVÉ)",
+          "Projet MathPy est constamment mis à jour"
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "Filière : Science Matière Physique",
+          "Parcours : Électronique"
+        ]
+      },
+      {
+        "path": "certifications[0].details",
+        "content": [
+          "freecodecamp.org/certification/najmiachraf/scientific-computing-with-python-v7"
+        ]
+      },
+      {
+        "path": "training[0].details",
+        "content": [
+          "github.com/NajmiAchraf/1337_Piscine"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "ACTIVITES",
+            "text": "Tutoriels\nActualités Tech\nJeux Cérébrale\nSport\n8 repos publique dans mon Compte GitHub"
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "Permis : B",
+          "Je suis toujours ala recherche de nouveaux projets interdisciplinaires passionnants liés a la physique."
+        ]
+      },
+      {
+        "path": "skills[0].details",
+        "content": [
+          "Désigne",
+          "Schématisation",
+          "SOFTWARE PROGRAMS",
+          "PyCharm ™",
+          "CLion",
+          "Terminal",
+          "Proteus",
+          "git"
+        ]
+      },
+      {
+        "path": "skills[1].details",
+        "content": [
+          "Désigne",
+          "Schématisation",
+          "SOFTWARE PROGRAMS",
+          "PyCharm ™",
+          "CLion",
+          "Terminal",
+          "Proteus",
+          "git"
+        ]
+      },
+      {
+        "path": "skills[2].details",
+        "content": [
+          "Actuellement, je developpe des applications en temps réel avec Python, et crée une interface graphique avec tkinter, et extrait du script 'file.py' un fichier exécutable par pyinstaller en utilisant auto py to exe."
+        ]
+      },
+      {
+        "path": "skills[3].details",
+        "content": [
+          "Actuellement, je developpe des applications en temps réel avec Python, et crée une interface graphique avec tkinter, et extrait du script 'file.py' un fichier exécutable par pyinstaller en utilisant auto py to exe."
+        ]
+      },
+      {
+        "path": "skills[4].details",
+        "content": [
+          "Actuellement, je developpe des applications en temps réel avec Python, et crée une interface graphique avec tkinter, et extrait du script 'file.py' un fichier exécutable par pyinstaller en utilisant auto py to exe."
+        ]
+      },
+      {
+        "path": "skills[5].details",
+        "content": [
+          "Actuellement, je developpe des applications en temps réel avec Python, et crée une interface graphique avec tkinter, et extrait du script 'file.py' un fichier exécutable par pyinstaller en utilisant auto py to exe."
+        ]
+      },
+      {
+        "path": "skills[6].details",
+        "content": [
+          "Parmis les dominantes activites que je pratique est de naviguer sur internet a la recherche de nouvelles sur le monde d'informatique et entraineé sur tous les",
+          "Compte GitHub ae qu",
+          "fs) miinteresse."
+        ]
+      },
+      {
+        "path": "skills[7].details",
+        "content": [
+          "Parmis les dominantes activites que je pratique est de naviguer sur internet a la recherche de nouvelles sur le monde d'informatique et entraineé sur tous les",
+          "Compte GitHub ae qu",
+          "fs) miinteresse."
+        ]
+      },
+      {
+        "path": "skills[8].details",
+        "content": [
+          "Parmis les dominantes activites que je pratique est de naviguer sur internet a la recherche de nouvelles sur le monde d'informatique et entraineé sur tous les",
+          "Compte GitHub ae qu",
+          "fs) miinteresse."
+        ]
+      },
+      {
+        "path": "skills[9].details",
+        "content": [
+          "Parmis les dominantes activites que je pratique est de naviguer sur internet a la recherche de nouvelles sur le monde d'informatique et entraineé sur tous les",
+          "Compte GitHub ae qu",
+          "fs) miinteresse."
+        ]
+      },
+      {
+        "path": "skills[10].details",
+        "content": [
+          "Parmis les dominantes activites que je pratique est de naviguer sur internet a la recherche de nouvelles sur le monde d'informatique et entraineé sur tous les",
+          "Compte GitHub ae qu",
+          "fs) miinteresse."
+        ]
+      },
+      {
+        "path": "skills[11].details",
+        "content": [
+          "Parmis les dominantes activites que je pratique est de naviguer sur internet a la recherche de nouvelles sur le monde d'informatique et entraineé sur tous les",
+          "Compte GitHub ae qu",
+          "fs) miinteresse."
+        ]
+      },
+      {
+        "path": "skills[12].details",
+        "content": [
+          "Parmis les dominantes activites que je pratique est de naviguer sur internet a la recherche de nouvelles sur le monde d'informatique et entraineé sur tous les",
+          "Com, GitHub ae qu",
+          "fs) miinteresse."
+        ]
+      },
+      {
+        "path": "skills[13].details",
+        "content": [
+          "Parmis les dominantes activites que je pratique est de naviguer sur internet a la recherche de nouvelles sur le monde d'informatique et entraineé sur tous les",
+          "Compte GitHub ae qu",
+          "fs) miinteresse."
+        ]
+      },
+      {
+        "path": "skills[14].details",
+        "content": [
+          "Parmis les dominantes activites que je pratique est de naviguer sur internet a la recherche de nouvelles sur le monde d'informatique et entraineé sur tous les",
+          "Compte GitHub ae qu",
+          "fs) miinteresse."
+        ]
+      },
+      {
+        "path": "languages[0].details",
+        "content": [
+          "Parmis les dominantes activites que je pratique est de naviguer sur internet a la recherche de nouvelles sur le monde d'informatique et entraineé sur tous les",
+          "Compte GitHub ae qu",
+          "fs) miinteresse."
+        ]
+      },
+      {
+        "path": "languages[1].details",
+        "content": [
+          "Parmis les dominantes activites que je pratique est de naviguer sur internet a la recherche de nouvelles sur le monde d'informatique et entraineé sur tous les",
+          "Compte GitHub ae qu",
+          "fs) miinteresse."
+        ]
+      },
+      {
+        "path": "certifications[0].details",
+        "content": [
+          "Developer Certification"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "Né le: 24/07/1994"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "Casablanca, Maroc"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "Ci +212 6 22 90 22 21"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "/@ | najmi.achraf@gmail.com"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "github.com/NajmiAchraf"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "stackoverflow.com/users/12854948"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "linkedin.com/in/najmiachraf"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "Education Projet Expérience Evenement"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "7/2021 Un mois intensif dans UM6P Piscine d'école 1337 42 network Q github.com/NajmiAchraf/1337_Piscine"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "3/2021 Scientific Computing with Python Developer Certification (4) freecodecamp.org/certification/najmiachraf/scientific-computing-with-python-v7"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "2/2021 Début du Projet Hydrogeologie - Hydrologie des eaux souterraines Q github.com/NajmiAchraf/Hydrogeologie (PROJET PRIVE)"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "9/2020 Début du Projet Gmail - Expéditeur CSV de Google messagerie © github.com/NajmiAchraf/Gmail"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "4/2020 Mis le projet MathPy dans GitHub Q github.com/NajmiAchraf/MathPy (PROJET PRIVE)"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "Projet MathPy est constamment mis a jour"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "12/2019 Debut du Projet MathPy * Calculatrice Scientifique Moderne"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "9/2019 Debuter a apprendre Python"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "6/2019 Licence d'Etudes Fondamentales (LEF) + Filiere : Science Matiere Physique - Parcours ; Electronique /no_think"
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
+}

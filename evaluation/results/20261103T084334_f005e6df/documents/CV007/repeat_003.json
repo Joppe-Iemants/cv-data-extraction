@@ -1,0 +1,611 @@
+{
+  "document_id": "CV007",
+  "repetition": 3,
+  "overall": {
+    "correct": 40,
+    "missing": 24,
+    "incorrect": 4,
+    "unexpected": 10,
+    "expected_facts": 68,
+    "predicted_facts": 54,
+    "precision": 0.7407407407407407,
+    "recall": 0.5882352941176471,
+    "f1": 0.6557377049180327
+  },
+  "extraction_status": "completed",
+  "prediction_sha256": "f43a80738f95b5e2151a92bf1873b09429d638fb136bbacd32c3d2dcd4bf4fa2",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 5,
+      "missing": 2,
+      "incorrect": 2,
+      "unexpected": 2,
+      "expected_facts": 9,
+      "predicted_facts": 9,
+      "precision": 0.5555555555555556,
+      "recall": 0.5555555555555556,
+      "f1": 0.5555555555555556
+    },
+    "work_experience": {
+      "correct": 15,
+      "missing": 2,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 17,
+      "predicted_facts": 15,
+      "precision": 1.0,
+      "recall": 0.8823529411764706,
+      "f1": 0.9375
+    },
+    "projects": {
+      "correct": 0,
+      "missing": 6,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 6,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "education": {
+      "correct": 10,
+      "missing": 1,
+      "incorrect": 0,
+      "unexpected": 5,
+      "expected_facts": 11,
+      "predicted_facts": 15,
+      "precision": 0.6666666666666666,
+      "recall": 0.9090909090909091,
+      "f1": 0.7692307692307693
+    },
+    "skills": {
+      "correct": 10,
+      "missing": 13,
+      "incorrect": 2,
+      "unexpected": 3,
+      "expected_facts": 25,
+      "predicted_facts": 15,
+      "precision": 0.6666666666666666,
+      "recall": 0.4,
+      "f1": 0.5
+    },
+    "languages": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "certifications": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "training": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  },
+  "differences": [
+    {
+      "path": "personal_information.headline",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "I create awesome resume templates in LaTeX for everyone. Besides that I am working at the University of Bremen and engineer fullstack JS applications with Meteor."
+    },
+    {
+      "path": "personal_information.location",
+      "result": "incorrect",
+      "expected": "Bremen, Germany",
+      "actual": "½ Bremen, Germany"
+    },
+    {
+      "path": "personal_information.weblinks[0->0].platform",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "http"
+    },
+    {
+      "path": "personal_information.weblinks[1->1].platform",
+      "result": "incorrect",
+      "expected": "GitHub",
+      "actual": "https"
+    },
+    {
+      "path": "personal_information.weblinks[reference:2].platform",
+      "result": "missing",
+      "expected": "Twitter",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:2].url",
+      "result": "missing",
+      "expected": "@Kuester_Jan",
+      "actual": null
+    },
+    {
+      "path": "work_experience[0->0].skills[reference:0]",
+      "result": "missing",
+      "expected": "Meteor",
+      "actual": null
+    },
+    {
+      "path": "work_experience[0->0].skills[reference:1]",
+      "result": "missing",
+      "expected": "React",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:0].dates.end",
+      "result": "missing",
+      "expected": "2013",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:0].dates.start",
+      "result": "missing",
+      "expected": "2012",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:0].name",
+      "result": "missing",
+      "expected": "Master Project - PrIMA",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:0].organization",
+      "result": "missing",
+      "expected": "University of Bremen",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:0].skills[reference:0]",
+      "result": "missing",
+      "expected": "Java",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:0].skills[reference:1]",
+      "result": "missing",
+      "expected": "Debian",
+      "actual": null
+    },
+    {
+      "path": "education[0->0].dates.end",
+      "result": "missing",
+      "expected": "2015 / 07",
+      "actual": null
+    },
+    {
+      "path": "education[0->0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2015 / 07"
+    },
+    {
+      "path": "education[prediction:1].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2013"
+    },
+    {
+      "path": "education[prediction:1].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2012"
+    },
+    {
+      "path": "education[prediction:1].institution",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "University of Bremen"
+    },
+    {
+      "path": "education[prediction:1].qualification",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Master Project - PrIMA"
+    },
+    {
+      "path": "skills[0->0].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "⋆⋆⋆⋆⋆⋆⋆⋆⋆⋆"
+    },
+    {
+      "path": "skills[1->1].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "⋆⋆⋆⋆⋆⋆⋆⋆⋆⋆"
+    },
+    {
+      "path": "skills[1->1].proficiency.value",
+      "result": "incorrect",
+      "expected": 8.0,
+      "actual": 10.0
+    },
+    {
+      "path": "skills[2->2].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "⋆⋆⋆⋆⋆⋆⋆⋆⋆⋆"
+    },
+    {
+      "path": "skills[2->2].proficiency.value",
+      "result": "incorrect",
+      "expected": 6.0,
+      "actual": 10.0
+    },
+    {
+      "path": "skills[reference:3].name",
+      "result": "missing",
+      "expected": "JavaScript",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:4].name",
+      "result": "missing",
+      "expected": "Meteor",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:5].name",
+      "result": "missing",
+      "expected": "Blaze",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:6].name",
+      "result": "missing",
+      "expected": "MongoDB",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:7].name",
+      "result": "missing",
+      "expected": "Git",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:8].name",
+      "result": "missing",
+      "expected": "Webstorm",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:9].name",
+      "result": "missing",
+      "expected": "SourceTree",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:10].name",
+      "result": "missing",
+      "expected": "Terminal",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:11].name",
+      "result": "missing",
+      "expected": "Inkscape",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:12].name",
+      "result": "missing",
+      "expected": "Blender",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:13].name",
+      "result": "missing",
+      "expected": "Linux",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:14].name",
+      "result": "missing",
+      "expected": "macOS",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:15].name",
+      "result": "missing",
+      "expected": "Windows",
+      "actual": null
+    }
+  ],
+  "matching_review_required": true,
+  "matching_warnings": [
+    {
+      "path": "personal_information.weblinks",
+      "reference_index": 1,
+      "prediction_index": 1,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    }
+  ],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 9,
+    "expected_facts": 0,
+    "predicted_facts": 9,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "personal_information.source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[0->0].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "work_experience[1->1].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "work_experience[2->2].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "work_experience[3->3].source_pages",
+        "result": "unexpected",
+        "page": 2,
+        "count": 1
+      },
+      {
+        "path": "education[0->0].source_pages",
+        "result": "unexpected",
+        "page": 3,
+        "count": 1
+      },
+      {
+        "path": "education[1->2].source_pages",
+        "result": "unexpected",
+        "page": 3,
+        "count": 1
+      },
+      {
+        "path": "education[2->3].source_pages",
+        "result": "unexpected",
+        "page": 3,
+        "count": 1
+      },
+      {
+        "path": "education[prediction:1].source_pages",
+        "result": "unexpected",
+        "page": 3,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "JavaScript fullstack engineer, M.Sc. Digital Media, focuses on education and healthcare"
+        ]
+      },
+      {
+        "path": "summary",
+        "content": "I create awesome resume templates in LaTeX for everyone. Besides that I am working at the University of Bremen and engineer fullstack JS applications with Meteor."
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Invent a realtime classroom management using Meteor and React",
+          "Design software architecture and leading development"
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Invented a flexible assessment framework, targeting industrial trainees",
+          "Supervised software development lifecycle, Recruited team members"
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Performed a two-day project simulation from management perspective",
+          "Topics included customer contracts, change management, controlling, operational tasks"
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "Realized an online diagnosis platform for workforce literacy development (Flex)",
+          "Modeled software design, implemented various prototypes, conducted usability tests"
+        ]
+      },
+      {
+        "path": "projects[0].details",
+        "content": [
+          "Co-Invented a touch table application for medical support, co-developed software (Java)",
+          "Formed a scrum team, mainted project dev server (Debian), surveyed target audience"
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "Master Thesis: Semi Automated Scoring in Technology Based Assessment",
+          "Developed and evaluated an algorithm for semi automated scoring of spreadsheet data"
+        ]
+      },
+      {
+        "path": "education[1].details",
+        "content": [
+          "Inter-cultural classes in English, covering special topics in computer science and design",
+          "Professionalized in research methods, software development and e-assessment"
+        ]
+      },
+      {
+        "path": "education[2].details",
+        "content": [
+          "Mastered six months of study and trans-cultural experience in Melbourne, Australia",
+          "Finished machine programming, information visualization, professional essay writing"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "ACTIVITIES",
+            "text": "Gaming, music, cycling (icons)"
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "@Kuester_Jan"
+        ]
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Invent a realtime classroom management using Meteor and React",
+          "Design software architecture and leading development"
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Invented a ﬂexible assessment framework, targeting industrial trainees",
+          "Supervised software development lifecycle",
+          "Recruited team members"
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Performed a two-day project simulation from management perspective",
+          "Topics included customer contracts, change management, controlling, operational tasks"
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "Realized an online diagnosis platform for workforce literacy development (Flex)",
+          "Modeled software design, implemented various prototypes, conducted usability tests"
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "Master Thesis: Semi Automated Scoring in Technology Based Assessment",
+          "Developed and evaluated an algorithm for semi automated scoring of spreadsheet data"
+        ]
+      },
+      {
+        "path": "education[1].details",
+        "content": [
+          "Co-Invented a touch table application for medical support, co-developed software (Java)",
+          "Formed a scrum team, maintained project dev server (Debian), surveyed target audience"
+        ]
+      },
+      {
+        "path": "education[2].details",
+        "content": [
+          "Inter-cultural classes in English, covering special topics in computer science and design",
+          "Professionalized in research methods, software development and e-assessment"
+        ]
+      },
+      {
+        "path": "education[3].details",
+        "content": [
+          "Mastered six months of study and trans-cultural experience in Melbourne, Australia",
+          "Finished machine programming, information visualization, professional essay writing"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "FIELDS\n\n/ Software Development\n⋆⋆⋆⋆⋆⋆⋆⋆⋆⋆\n\n: Consulting\n⋆⋆⋆⋆⋆⋆⋆⋆⋆⋆\n\n0  Project Management\n⋆⋆⋆⋆⋆⋆⋆⋆⋆⋆"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "TECHNOLOGIES\n\n/ JavaScript\n\n/ Meteor\n\n         t Blaze\n\n         MongoDB\n\n             0  Git"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "TOOLS\n\n/ Webstorm  0 SourceTree\n\n& Terminal ` Inkscape \" Blender"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "ACTIVITIES\n\n    e"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "OPERATING SYSTEMS\n\nCoypright 2018 jkuester@uni-bremen.de · licensed under MIT license"
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
+}

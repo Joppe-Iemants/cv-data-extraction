@@ -1,0 +1,649 @@
+{
+  "document_id": "CV001",
+  "repetition": 4,
+  "overall": {
+    "correct": 21,
+    "missing": 30,
+    "incorrect": 12,
+    "unexpected": 10,
+    "expected_facts": 63,
+    "predicted_facts": 43,
+    "precision": 0.4883720930232558,
+    "recall": 0.3333333333333333,
+    "f1": 0.39622641509433965
+  },
+  "extraction_status": "completed",
+  "prediction_sha256": "994d36277dc0c17e64abc0891e5ff712550dc39a00edf6d1c4a4cf4449913852",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 3,
+      "missing": 13,
+      "incorrect": 2,
+      "unexpected": 6,
+      "expected_facts": 18,
+      "predicted_facts": 11,
+      "precision": 0.2727272727272727,
+      "recall": 0.16666666666666666,
+      "f1": 0.20689655172413793
+    },
+    "work_experience": {
+      "correct": 10,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 10,
+      "predicted_facts": 10,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "projects": {
+      "correct": 4,
+      "missing": 1,
+      "incorrect": 0,
+      "unexpected": 1,
+      "expected_facts": 5,
+      "predicted_facts": 5,
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8
+    },
+    "education": {
+      "correct": 0,
+      "missing": 12,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 12,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "skills": {
+      "correct": 1,
+      "missing": 4,
+      "incorrect": 1,
+      "unexpected": 0,
+      "expected_facts": 6,
+      "predicted_facts": 2,
+      "precision": 0.5,
+      "recall": 0.16666666666666666,
+      "f1": 0.25
+    },
+    "languages": {
+      "correct": 3,
+      "missing": 0,
+      "incorrect": 9,
+      "unexpected": 3,
+      "expected_facts": 12,
+      "predicted_facts": 15,
+      "precision": 0.2,
+      "recall": 0.25,
+      "f1": 0.2222222222222222
+    },
+    "certifications": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "training": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  },
+  "differences": [
+    {
+      "path": "personal_information.emails[reference:0]",
+      "result": "missing",
+      "expected": "your_name@email.com",
+      "actual": null
+    },
+    {
+      "path": "personal_information.emails[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "@ your_name@email.com"
+    },
+    {
+      "path": "personal_information.location",
+      "result": "incorrect",
+      "expected": "Åddrésş, Street, 00000 Cóuntry",
+      "actual": "Addréss, Street, 00000 Country"
+    },
+    {
+      "path": "personal_information.phones[reference:0]",
+      "result": "missing",
+      "expected": "000-00-0000",
+      "actual": null
+    },
+    {
+      "path": "personal_information.phones[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "2 000-000-0000"
+    },
+    {
+      "path": "personal_information.weblinks[1->0].url",
+      "result": "incorrect",
+      "expected": "@x-handle",
+      "actual": "www.homepage.com"
+    },
+    {
+      "path": "personal_information.weblinks[reference:0].url",
+      "result": "missing",
+      "expected": "www.homepage.com",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:2].platform",
+      "result": "missing",
+      "expected": "LinkedIn",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:2].url",
+      "result": "missing",
+      "expected": "your_id",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:3].platform",
+      "result": "missing",
+      "expected": "GitHub",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:3].url",
+      "result": "missing",
+      "expected": "your_id",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:4].platform",
+      "result": "missing",
+      "expected": "ORCID",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:4].url",
+      "result": "missing",
+      "expected": "0000-0000-0000-0000",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:5].platform",
+      "result": "missing",
+      "expected": "GitLab",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:5].url",
+      "result": "missing",
+      "expected": "your_id",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:6].platform",
+      "result": "missing",
+      "expected": "Mastodon",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:6].url",
+      "result": "missing",
+      "expected": "@username@instance",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[prediction:1].platform",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Q your_id"
+    },
+    {
+      "path": "personal_information.weblinks[prediction:1].url",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "fB your_id"
+    },
+    {
+      "path": "personal_information.weblinks[prediction:2].platform",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "@username@instance"
+    },
+    {
+      "path": "personal_information.weblinks[prediction:2].url",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "0000-0000-0000-0000"
+    },
+    {
+      "path": "projects[1->1].dates.duration",
+      "result": "missing",
+      "expected": "Project duration",
+      "actual": null
+    },
+    {
+      "path": "projects[1->1].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "©) Project duration"
+    },
+    {
+      "path": "education[reference:0].dates.end",
+      "result": "missing",
+      "expected": "June 2006",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].dates.start",
+      "result": "missing",
+      "expected": "Sept 2002",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].institution",
+      "result": "missing",
+      "expected": "Your University",
+      "actual": null
+    },
+    {
+      "path": "education[reference:0].qualification",
+      "result": "missing",
+      "expected": "Ph.D. in Your Discipline",
+      "actual": null
+    },
+    {
+      "path": "education[reference:1].dates.end",
+      "result": "missing",
+      "expected": "June 2002",
+      "actual": null
+    },
+    {
+      "path": "education[reference:1].dates.start",
+      "result": "missing",
+      "expected": "Sept 2001",
+      "actual": null
+    },
+    {
+      "path": "education[reference:1].institution",
+      "result": "missing",
+      "expected": "Your University",
+      "actual": null
+    },
+    {
+      "path": "education[reference:1].qualification",
+      "result": "missing",
+      "expected": "M.Sc. in Your Discipline",
+      "actual": null
+    },
+    {
+      "path": "education[reference:2].dates.end",
+      "result": "missing",
+      "expected": "June 2001",
+      "actual": null
+    },
+    {
+      "path": "education[reference:2].dates.start",
+      "result": "missing",
+      "expected": "Sept 1998",
+      "actual": null
+    },
+    {
+      "path": "education[reference:2].institution",
+      "result": "missing",
+      "expected": "Stanford University",
+      "actual": null
+    },
+    {
+      "path": "education[reference:2].qualification",
+      "result": "missing",
+      "expected": "B.Sc. in Your Discipline",
+      "actual": null
+    },
+    {
+      "path": "skills[4->0].name",
+      "result": "incorrect",
+      "expected": "Embedded Systems",
+      "actual": "C++ Embedded Systems"
+    },
+    {
+      "path": "skills[reference:0].name",
+      "result": "missing",
+      "expected": "Hard-working",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:1].name",
+      "result": "missing",
+      "expected": "Eye for detail",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:2].name",
+      "result": "missing",
+      "expected": "Motivator & Leader",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:3].name",
+      "result": "missing",
+      "expected": "C++",
+      "actual": null
+    },
+    {
+      "path": "languages[0->0].proficiency.maximum",
+      "result": "incorrect",
+      "expected": 5.0,
+      "actual": 10.0
+    },
+    {
+      "path": "languages[0->0].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "@©ee0e0"
+    },
+    {
+      "path": "languages[0->0].proficiency.type",
+      "result": "incorrect",
+      "expected": "dots",
+      "actual": "numeric"
+    },
+    {
+      "path": "languages[0->0].proficiency.value",
+      "result": "incorrect",
+      "expected": 5.0,
+      "actual": 0.0
+    },
+    {
+      "path": "languages[1->1].proficiency.maximum",
+      "result": "incorrect",
+      "expected": 5.0,
+      "actual": 10.0
+    },
+    {
+      "path": "languages[1->1].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "@©ee0@"
+    },
+    {
+      "path": "languages[1->1].proficiency.type",
+      "result": "incorrect",
+      "expected": "dots",
+      "actual": "numeric"
+    },
+    {
+      "path": "languages[1->1].proficiency.value",
+      "result": "incorrect",
+      "expected": 4.0,
+      "actual": 0.0
+    },
+    {
+      "path": "languages[2->2].proficiency.maximum",
+      "result": "incorrect",
+      "expected": 5.0,
+      "actual": 10.0
+    },
+    {
+      "path": "languages[2->2].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "@e@@t"
+    },
+    {
+      "path": "languages[2->2].proficiency.type",
+      "result": "incorrect",
+      "expected": "dots",
+      "actual": "numeric"
+    },
+    {
+      "path": "languages[2->2].proficiency.value",
+      "result": "incorrect",
+      "expected": 3.5,
+      "actual": 0.0
+    }
+  ],
+  "matching_review_required": true,
+  "matching_warnings": [
+    {
+      "path": "personal_information.weblinks",
+      "reference_index": 1,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "projects",
+      "reference_index": 0,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "projects",
+      "reference_index": 1,
+      "prediction_index": 1,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "skills",
+      "reference_index": 4,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    }
+  ],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 5,
+    "expected_facts": 0,
+    "predicted_facts": 5,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "personal_information.source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "projects[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "projects[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "Location, COUNTRY"
+        ]
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Job description 1",
+          "Job description 2"
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Job description 1",
+          "Job description 2"
+        ]
+      },
+      {
+        "path": "projects[0].details",
+        "content": [
+          "Details"
+        ]
+      },
+      {
+        "path": "projects[1].details",
+        "content": [
+          "A short abstract would also work."
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "Thesis title: Wonderful Research"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "A DAY OF MY LIFE",
+            "text": "Doughnut chart with five labeled segments. No numeric values or units are printed.\nSleep, beautiful sleep\nHopeful novelist by night\nDaytime job\nSports and relaxation\nSpending time with family"
+          },
+          {
+            "source_pages": [],
+            "heading": "MOST PROUD OF",
+            "text": "Fantastic Achievement\nand some details about it\nAnother achievement\nmore details about it of course\nAnother achievement\nmore details about it of course"
+          },
+          {
+            "source_pages": [],
+            "heading": "MY LIFE PHILOSOPHY",
+            "text": "“Something smart or heartfelt, preferably in one sentence.”"
+          },
+          {
+            "source_pages": [],
+            "heading": "PUBLICATIONS",
+            "text": "E. Someone and T. Lim, A Fictional Research. Somewhere, Some Place, 2010.\nL. T. Wong and E. Someone, “A non-existant paper,” Journal of Carrying On, vol. 12, 2011.\nL. T. Lim, E. Someone, and A. Other, “A study into fireside storytelling,” Journal of Carrying On, vol. 7, 2008.\nE. Someone and L. T. Lim, “Another paper something something,” in Proceedings of the 72nd AmaZing Conference, Far Far Away, 2013."
+          },
+          {
+            "source_pages": [],
+            "heading": "REFEREES",
+            "text": "Prof. Alpha Beta\nInstitute\na.beta@university.edu\nAddress Line 1\nAddress Line 2\n\nProf. Gamma Delta\nInstitute\ng.delta@university.edu\nAddress Line 1\nAddress Line 2"
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "e Job description 1",
+          "e Job description 2"
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "e Job description 1",
+          "e Job description 2"
+        ]
+      },
+      {
+        "path": "projects[0].details",
+        "content": [
+          "e Details"
+        ]
+      },
+      {
+        "path": "projects[1].details",
+        "content": [
+          "A short abstract would also work."
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "A DAY OF MY LIFE\n\nDaytime job\n\nHopeful nov-\nelist by night\n—_ Sports and relaxation\nSleep, _ \\ Spending time\n\nbeautiful sleep with family"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "MY LIFE PHILOSOPHY\n\n“Something smart or heartfelt, prefer-\nably in one sentence.”"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "MOST PROUD OF\n\na Fantastic Achievement\nand some details about it\n\n@@ Another achievement\nmore details about it of course\n\n@@ Another achievement\nVv more details about it of course"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "STRENGTHS\n\nHard-working Eye for detail\nMotivator & Leader"
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "PUBLICATIONS\n\nfl Books\n\ne E. Someone and T. Lim, A Fictional Research. Somewhere, Some\nPlace, 2010.\n\n(2) Journal Articles\n\ne L.T. Wong and E. Someone, “A non-existant paper,’ Journal of\nCarrying On, vol. 12, 2011.\n\ne L.T. Lim, E. Someone, and A. Other, “A study into fireside story-\ntelling,” Journal of Carrying On, vol. 7, 2008.\n\ns@* Conference Proceedings\n\ne E. Someone and L. T. Lim, “Another paper something something,”\nin Proceedings of the 72nd AmaZing Conference, Far Far Away,\n2013."
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "REFEREES\n\nProf. Alpha Beta\n@ Institute\nM@% a.beta@university.edu\n\nAddress Line 1\nAddress Line 2\n\nProf. Gamma Delta\n@ Institute\n@% g.delta@university.edu\n\nAddress Line 1\nAddress Line 2"
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
+}

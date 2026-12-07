@@ -1,0 +1,111 @@
+{
+  "run_id": "20261103T084334_f005e6df",
+  "attempt_count": 170,
+  "status_counts": {
+    "evaluated": 136,
+    "extraction_failed": 34
+  },
+  "evaluated_attempts": 136,
+  "scope": "structured_facts_only; free text requires manual review",
+  "overall": {
+    "correct": 5047,
+    "missing": 5388,
+    "incorrect": 507,
+    "unexpected": 3179,
+    "expected_facts": 10942,
+    "predicted_facts": 8733,
+    "precision": 0.5779228214817359,
+    "recall": 0.4612502284774264,
+    "f1": 0.5130368487928844
+  },
+  "categories": {
+    "personal_information": {
+      "correct": 737,
+      "missing": 268,
+      "incorrect": 86,
+      "unexpected": 136,
+      "expected_facts": 1091,
+      "predicted_facts": 959,
+      "precision": 0.7685088633993743,
+      "recall": 0.6755270394133822,
+      "f1": 0.7190243902439024
+    },
+    "work_experience": {
+      "correct": 1629,
+      "missing": 2081,
+      "incorrect": 185,
+      "unexpected": 993,
+      "expected_facts": 3895,
+      "predicted_facts": 2807,
+      "precision": 0.5803348770929818,
+      "recall": 0.41822849807445445,
+      "f1": 0.486123545210385
+    },
+    "projects": {
+      "correct": 347,
+      "missing": 479,
+      "incorrect": 20,
+      "unexpected": 223,
+      "expected_facts": 846,
+      "predicted_facts": 590,
+      "precision": 0.588135593220339,
+      "recall": 0.4101654846335697,
+      "f1": 0.4832869080779944
+    },
+    "education": {
+      "correct": 663,
+      "missing": 412,
+      "incorrect": 113,
+      "unexpected": 234,
+      "expected_facts": 1188,
+      "predicted_facts": 1010,
+      "precision": 0.6564356435643565,
+      "recall": 0.5580808080808081,
+      "f1": 0.6032757051865332
+    },
+    "skills": {
+      "correct": 1046,
+      "missing": 1921,
+      "incorrect": 10,
+      "unexpected": 1297,
+      "expected_facts": 2977,
+      "predicted_facts": 2353,
+      "precision": 0.4445388865278368,
+      "recall": 0.35136042996305006,
+      "f1": 0.3924953095684803
+    },
+    "languages": {
+      "correct": 234,
+      "missing": 5,
+      "incorrect": 25,
+      "unexpected": 176,
+      "expected_facts": 264,
+      "predicted_facts": 435,
+      "precision": 0.5379310344827586,
+      "recall": 0.8863636363636364,
+      "f1": 0.6695278969957081
+    },
+    "certifications": {
+      "correct": 383,
+      "missing": 96,
+      "incorrect": 68,
+      "unexpected": 76,
+      "expected_facts": 547,
+      "predicted_facts": 527,
+      "precision": 0.7267552182163188,
+      "recall": 0.70018281535649,
+      "f1": 0.7132216014897579
+    },
+    "training": {
+      "correct": 8,
+      "missing": 126,
+      "incorrect": 0,
+      "unexpected": 44,
+      "expected_facts": 134,
+      "predicted_facts": 52,
+      "precision": 0.15384615384615385,
+      "recall": 0.05970149253731343,
+      "f1": 0.08602150537634409
+    }
+  }
+}

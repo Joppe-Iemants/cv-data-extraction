@@ -1,7 +1,7 @@
 from pathlib import Path
 from time import perf_counter
 
-from .registry import STAGE_METHODS
+from .registry import STAGE_METHODS, resolve_stage_handler
 from ..monitoring.memory import MemoryMonitor
 
 def validate_stage_output(output) -> None:
@@ -71,7 +71,7 @@ def execute_stage(name: str, method: str, function, *args, monitoring: dict | No
         duration = perf_counter() - start
         monitor.stop()
         
-    print(f"Finished stage: {name} — {execution_status}", flush=True)
+    print(f"Finished stage: {name} â€” {execution_status}", flush=True)
 
     return {
         "report": {
@@ -132,7 +132,7 @@ def run_extraction(pdf_path: Path, stages: list[dict], on_stage_finished=None, m
         stage = execute_stage(
             name,
             method,
-            definition["function"],
+            resolve_stage_handler(definition),
             current_input,
             monitoring=monitoring,
             **stage_config["settings"],

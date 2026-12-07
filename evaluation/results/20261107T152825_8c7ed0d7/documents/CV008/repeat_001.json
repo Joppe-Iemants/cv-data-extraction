@@ -1,0 +1,1102 @@
+{
+  "document_id": "CV008",
+  "repetition": 1,
+  "overall": {
+    "correct": 38,
+    "missing": 55,
+    "incorrect": 6,
+    "unexpected": 52,
+    "expected_facts": 99,
+    "predicted_facts": 96,
+    "precision": 0.3958333333333333,
+    "recall": 0.3838383838383838,
+    "f1": 0.38974358974358975
+  },
+  "extraction_status": "completed",
+  "prediction_sha256": "559eef2e97f1480755784ae7bda54806158de5a7f3b18626121c4bfd3e397e07",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 4,
+      "missing": 1,
+      "incorrect": 0,
+      "unexpected": 1,
+      "expected_facts": 5,
+      "predicted_facts": 5,
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8
+    },
+    "work_experience": {
+      "correct": 22,
+      "missing": 47,
+      "incorrect": 2,
+      "unexpected": 12,
+      "expected_facts": 71,
+      "predicted_facts": 36,
+      "precision": 0.6111111111111112,
+      "recall": 0.30985915492957744,
+      "f1": 0.411214953271028
+    },
+    "projects": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "education": {
+      "correct": 4,
+      "missing": 0,
+      "incorrect": 4,
+      "unexpected": 0,
+      "expected_facts": 8,
+      "predicted_facts": 8,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5
+    },
+    "skills": {
+      "correct": 6,
+      "missing": 3,
+      "incorrect": 0,
+      "unexpected": 26,
+      "expected_facts": 9,
+      "predicted_facts": 32,
+      "precision": 0.1875,
+      "recall": 0.6666666666666666,
+      "f1": 0.2926829268292683
+    },
+    "languages": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "certifications": {
+      "correct": 2,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 13,
+      "expected_facts": 2,
+      "predicted_facts": 15,
+      "precision": 0.13333333333333333,
+      "recall": 1.0,
+      "f1": 0.23529411764705882
+    },
+    "training": {
+      "correct": 0,
+      "missing": 4,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 4,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "differences": [
+    {
+      "path": "personal_information.phones[reference:0]",
+      "result": "missing",
+      "expected": "+49 178 910 11 12 13",
+      "actual": null
+    },
+    {
+      "path": "personal_information.phones[prediction:0]",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "+49178 910 1112 13"
+    },
+    {
+      "path": "work_experience[0->0].dates.duration",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Technologies include: e Django for the roles- and rights management tool backend (backend is a REST interface) e Angular for the easy frontend interaction e HTML5/CSS3/Bootstrap3 for the frontend e Ansible + Docker for 1-click deployments"
+    },
+    {
+      "path": "work_experience[0->0].dates.end",
+      "result": "incorrect",
+      "expected": "NOW",
+      "actual": "e Creation of a web portal for role- and rights management e Establishing a connection to the existing MicroFocus role solution e Development of new role-based workfows and processes, as wellas train- ing and support e Maintenance of existing infrastructure"
+    },
+    {
+      "path": "work_experience[0->0].dates.start",
+      "result": "incorrect",
+      "expected": "Sep 15",
+      "actual": "A large IAM project required an intuitive interface for role-based access and rights management. At the same time, new workfows for role based access, life time and monitoring had to be established"
+    },
+    {
+      "path": "work_experience[0->0].location",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Research and Development"
+    },
+    {
+      "path": "work_experience[0->0].skills[reference:0]",
+      "result": "missing",
+      "expected": "Django",
+      "actual": null
+    },
+    {
+      "path": "work_experience[0->0].skills[reference:1]",
+      "result": "missing",
+      "expected": "Angular",
+      "actual": null
+    },
+    {
+      "path": "work_experience[0->0].skills[reference:2]",
+      "result": "missing",
+      "expected": "HTML5",
+      "actual": null
+    },
+    {
+      "path": "work_experience[0->0].skills[reference:3]",
+      "result": "missing",
+      "expected": "CSS3",
+      "actual": null
+    },
+    {
+      "path": "work_experience[0->0].skills[reference:4]",
+      "result": "missing",
+      "expected": "Bootstrap3",
+      "actual": null
+    },
+    {
+      "path": "work_experience[0->0].skills[reference:5]",
+      "result": "missing",
+      "expected": "Ansible",
+      "actual": null
+    },
+    {
+      "path": "work_experience[0->0].skills[reference:6]",
+      "result": "missing",
+      "expected": "Docker",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].dates.duration",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Responsible for infrastructure architecture with regard on the future development and tool selection in the field of identity and access management"
+    },
+    {
+      "path": "work_experience[1->1].location",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Research and Development"
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:0]",
+      "result": "missing",
+      "expected": "Python",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:1]",
+      "result": "missing",
+      "expected": "Ansible",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:2]",
+      "result": "missing",
+      "expected": "SLES12",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:3]",
+      "result": "missing",
+      "expected": "Django",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->1].skills[reference:4]",
+      "result": "missing",
+      "expected": "cloudstack",
+      "actual": null
+    },
+    {
+      "path": "work_experience[2->2].dates.duration",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Responsible for infrastructure architecture / automaton as wellas custom tool development on a project for directory services and identity / access management in a large heterogeneous environment."
+    },
+    {
+      "path": "work_experience[2->2].location",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Research and Development"
+    },
+    {
+      "path": "work_experience[2->2].skills[reference:0]",
+      "result": "missing",
+      "expected": "Ansible",
+      "actual": null
+    },
+    {
+      "path": "work_experience[2->2].skills[reference:1]",
+      "result": "missing",
+      "expected": "Python",
+      "actual": null
+    },
+    {
+      "path": "work_experience[2->2].skills[reference:2]",
+      "result": "missing",
+      "expected": "nxLog",
+      "actual": null
+    },
+    {
+      "path": "work_experience[2->2].skills[reference:3]",
+      "result": "missing",
+      "expected": "rsyslog",
+      "actual": null
+    },
+    {
+      "path": "work_experience[2->2].skills[reference:4]",
+      "result": "missing",
+      "expected": "graylog",
+      "actual": null
+    },
+    {
+      "path": "work_experience[2->2].skills[reference:5]",
+      "result": "missing",
+      "expected": "NOVELL eDirectory",
+      "actual": null
+    },
+    {
+      "path": "work_experience[2->2].skills[reference:6]",
+      "result": "missing",
+      "expected": "Shibboleth",
+      "actual": null
+    },
+    {
+      "path": "work_experience[2->2].skills[reference:7]",
+      "result": "missing",
+      "expected": "ldap",
+      "actual": null
+    },
+    {
+      "path": "work_experience[2->2].skills[reference:8]",
+      "result": "missing",
+      "expected": "SLES11",
+      "actual": null
+    },
+    {
+      "path": "work_experience[2->2].skills[reference:9]",
+      "result": "missing",
+      "expected": "Git",
+      "actual": null
+    },
+    {
+      "path": "work_experience[2->2].skills[reference:10]",
+      "result": "missing",
+      "expected": "python-ldap",
+      "actual": null
+    },
+    {
+      "path": "work_experience[3->3].dates.duration",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Responsible for data transformation and tool customization on a migration (legacy c++ code from Solaris to Linux systems) project. The tasks include"
+    },
+    {
+      "path": "work_experience[3->3].location",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Tourism industry"
+    },
+    {
+      "path": "work_experience[3->3].skills[reference:0]",
+      "result": "missing",
+      "expected": "c++",
+      "actual": null
+    },
+    {
+      "path": "work_experience[3->3].skills[reference:1]",
+      "result": "missing",
+      "expected": "Solaris",
+      "actual": null
+    },
+    {
+      "path": "work_experience[3->3].skills[reference:2]",
+      "result": "missing",
+      "expected": "Linux",
+      "actual": null
+    },
+    {
+      "path": "work_experience[3->3].skills[reference:3]",
+      "result": "missing",
+      "expected": "Python",
+      "actual": null
+    },
+    {
+      "path": "work_experience[3->3].skills[reference:4]",
+      "result": "missing",
+      "expected": "Git",
+      "actual": null
+    },
+    {
+      "path": "work_experience[3->3].skills[reference:5]",
+      "result": "missing",
+      "expected": "Debian",
+      "actual": null
+    },
+    {
+      "path": "work_experience[3->3].skills[reference:6]",
+      "result": "missing",
+      "expected": "gcov",
+      "actual": null
+    },
+    {
+      "path": "work_experience[4->4].dates.duration",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Responsible for the infrastructure including performance and quality assurance on a large social media project."
+    },
+    {
+      "path": "work_experience[4->4].location",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Tourism industry"
+    },
+    {
+      "path": "work_experience[4->4].skills[reference:0]",
+      "result": "missing",
+      "expected": "Python",
+      "actual": null
+    },
+    {
+      "path": "work_experience[4->4].skills[reference:1]",
+      "result": "missing",
+      "expected": "Django",
+      "actual": null
+    },
+    {
+      "path": "work_experience[4->4].skills[reference:2]",
+      "result": "missing",
+      "expected": "Sonar",
+      "actual": null
+    },
+    {
+      "path": "work_experience[4->4].skills[reference:3]",
+      "result": "missing",
+      "expected": "OpenLDAP",
+      "actual": null
+    },
+    {
+      "path": "work_experience[4->4].skills[reference:4]",
+      "result": "missing",
+      "expected": "JIRA",
+      "actual": null
+    },
+    {
+      "path": "work_experience[4->4].skills[reference:5]",
+      "result": "missing",
+      "expected": "Git",
+      "actual": null
+    },
+    {
+      "path": "work_experience[4->4].skills[reference:6]",
+      "result": "missing",
+      "expected": "selenium",
+      "actual": null
+    },
+    {
+      "path": "work_experience[4->4].skills[reference:7]",
+      "result": "missing",
+      "expected": "jqPlot",
+      "actual": null
+    },
+    {
+      "path": "work_experience[4->4].skills[reference:8]",
+      "result": "missing",
+      "expected": "jQuery",
+      "actual": null
+    },
+    {
+      "path": "work_experience[4->4].skills[reference:9]",
+      "result": "missing",
+      "expected": "Debian",
+      "actual": null
+    },
+    {
+      "path": "work_experience[5->5].dates.duration",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Large public service project with the goal to establish a platform for handling of finance processes with a very high number of transactions. Main focus was the migration of legacy data, by assuring data quality and transformation into various formats"
+    },
+    {
+      "path": "work_experience[5->5].location",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Accenture Tech. Solutions"
+    },
+    {
+      "path": "work_experience[5->5].skills[reference:0]",
+      "result": "missing",
+      "expected": "Linux",
+      "actual": null
+    },
+    {
+      "path": "work_experience[5->5].skills[reference:1]",
+      "result": "missing",
+      "expected": "awk",
+      "actual": null
+    },
+    {
+      "path": "work_experience[5->5].skills[reference:2]",
+      "result": "missing",
+      "expected": "sed",
+      "actual": null
+    },
+    {
+      "path": "work_experience[5->5].skills[reference:3]",
+      "result": "missing",
+      "expected": "grep",
+      "actual": null
+    },
+    {
+      "path": "work_experience[5->5].skills[reference:4]",
+      "result": "missing",
+      "expected": "Python",
+      "actual": null
+    },
+    {
+      "path": "work_experience[5->5].skills[reference:5]",
+      "result": "missing",
+      "expected": "Java",
+      "actual": null
+    },
+    {
+      "path": "work_experience[5->5].skills[reference:6]",
+      "result": "missing",
+      "expected": "IBM DataStage",
+      "actual": null
+    },
+    {
+      "path": "education[0->0].institution",
+      "result": "incorrect",
+      "expected": "Universität Bonn",
+      "actual": "Universitat Bonn"
+    },
+    {
+      "path": "education[0->0].qualification",
+      "result": "incorrect",
+      "expected": "M. Sc. Physics.",
+      "actual": "M. Sc. Physics. Main thematic priority of those master studies was numerical time series analysis of non-linear dynamical systems. Beside data analysis and transformation, great importance was attached to fast algorithms and efficient software architecture. In the master thesis a numerical approach for the detection of the direction of interaction was proposed. Analysis of this new approach was performed with the help computer simulations to find out its limits and to compare it to another commonly used approaches. This numerical approach was highly optimised for cluster computing and implemented in c++ . For those purposes a distributed computing cluster had to be set up and administrated."
+    },
+    {
+      "path": "education[1->1].institution",
+      "result": "incorrect",
+      "expected": "Universität Bonn",
+      "actual": "Universitat Bonn"
+    },
+    {
+      "path": "education[1->1].qualification",
+      "result": "incorrect",
+      "expected": "B. Sc. Physics.",
+      "actual": "B. Sc. Physics. The topic for the bachelor's thesis Was 'Feshbach resonance' A numerical application was built to calculate the diagrams."
+    },
+    {
+      "path": "skills[0->0].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "5+ yrs"
+    },
+    {
+      "path": "skills[0->0].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "numeric"
+    },
+    {
+      "path": "skills[0->0].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[1->1].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "5+ yrs"
+    },
+    {
+      "path": "skills[1->1].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "numeric"
+    },
+    {
+      "path": "skills[1->1].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[2->2].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "5+ yrs"
+    },
+    {
+      "path": "skills[2->2].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "numeric"
+    },
+    {
+      "path": "skills[2->2].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[3->3].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "5+ yrs"
+    },
+    {
+      "path": "skills[3->3].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "numeric"
+    },
+    {
+      "path": "skills[3->3].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[4->4].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "5+ yrs"
+    },
+    {
+      "path": "skills[4->4].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "numeric"
+    },
+    {
+      "path": "skills[4->4].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 5.0
+    },
+    {
+      "path": "skills[7->6].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "3+ yrs"
+    },
+    {
+      "path": "skills[7->6].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "numeric"
+    },
+    {
+      "path": "skills[7->6].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 3.0
+    },
+    {
+      "path": "skills[reference:5].name",
+      "result": "missing",
+      "expected": "Html",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:6].name",
+      "result": "missing",
+      "expected": "CSS",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:8].name",
+      "result": "missing",
+      "expected": "GIT",
+      "actual": null
+    },
+    {
+      "path": "skills[prediction:5].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Html/CSS"
+    },
+    {
+      "path": "skills[prediction:5].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "3+ yrs"
+    },
+    {
+      "path": "skills[prediction:5].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "numeric"
+    },
+    {
+      "path": "skills[prediction:5].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 3.0
+    },
+    {
+      "path": "skills[prediction:7].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "IT"
+    },
+    {
+      "path": "skills[prediction:7].proficiency.text",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "3+ yrs"
+    },
+    {
+      "path": "skills[prediction:7].proficiency.type",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "numeric"
+    },
+    {
+      "path": "skills[prediction:7].proficiency.value",
+      "result": "unexpected",
+      "expected": null,
+      "actual": 3.0
+    },
+    {
+      "path": "certifications[0->0].date",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Certificate issued by the Linux Professional Institute to prove abilities in Linux administration"
+    },
+    {
+      "path": "certifications[prediction:1].date",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Intense course about the ETL technologies and the use of IBM DataStage."
+    },
+    {
+      "path": "certifications[prediction:1].issuer",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "IBM"
+    },
+    {
+      "path": "certifications[prediction:1].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "IBM InfoSphere Advanced DataStage Essentials"
+    },
+    {
+      "path": "certifications[prediction:2].date",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Two months full-time training in object oriented programming in Java SE/EE, software development, testing and modern enterprise | web-frameworks. Other topics were object oriented design patterns, test-driven development, SQL-databases and webservers in Java environment (Tomcat / Glasfish / JBoss / Jety)"
+    },
+    {
+      "path": "certifications[prediction:2].issuer",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Other"
+    },
+    {
+      "path": "certifications[prediction:2].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Jump Start Program"
+    },
+    {
+      "path": "certifications[prediction:3].date",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "It is important for me to stay up to date with the newest topics in the field of IT. ln DevOps it is also important to have a general overview and a hands-on experience on them. Therefore, besides intense article studies, | also keep myself up to date with online classes."
+    },
+    {
+      "path": "certifications[prediction:3].issuer",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Other"
+    },
+    {
+      "path": "certifications[prediction:3].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Online Classes"
+    },
+    {
+      "path": "certifications[prediction:4].date",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Shibboleth as identity Provider combined with ldap e SLES11 e Git for configuration and documentation versioning"
+    },
+    {
+      "path": "certifications[prediction:4].issuer",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Other"
+    },
+    {
+      "path": "certifications[prediction:4].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "NOVELL eDirectory"
+    },
+    {
+      "path": "training[reference:0].name",
+      "result": "missing",
+      "expected": "IBM InfoSphere Advanced DataStage Essentials",
+      "actual": null
+    },
+    {
+      "path": "training[reference:1].dates.duration",
+      "result": "missing",
+      "expected": "Two months",
+      "actual": null
+    },
+    {
+      "path": "training[reference:1].name",
+      "result": "missing",
+      "expected": "Jump Start Program",
+      "actual": null
+    },
+    {
+      "path": "training[reference:2].name",
+      "result": "missing",
+      "expected": "Online Classes",
+      "actual": null
+    }
+  ],
+  "matching_review_required": true,
+  "matching_warnings": [
+    {
+      "path": "work_experience",
+      "reference_index": 0,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "education",
+      "reference_index": 0,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "education",
+      "reference_index": 1,
+      "prediction_index": 1,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    }
+  ],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 9,
+    "expected_facts": 0,
+    "predicted_facts": 9,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "personal_information.source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[2->2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[3->3].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[4->4].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[5->5].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[1->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "summary",
+        "content": "IT Consultant with strong theoretical skills and a passion for OpenSource\nsofware.\n\n\nDevOps Engineer, specialized both in automation and in custom applica-\ntion development, experienced with large projects and heterogeneous\ninfrastructures. The link between development and operations, comfort-\nable in both.\n\n\nCustomer-oriented and structured method of working, focused on quality\nand maintainability. Highly motivated to work in a team, both comfortable\nin big companies as in small teams."
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "A large IAM project required an intuitive interface for role-based access\nand rights management. At the same time, new workfows for role based\naccess, life time and monitoring had to be established\n\n\n • Creation of a web portal for role- and rights management\n\n • Establishing a connection to the existing MicroFocus role solution\n\n • Development of new role-based workfows and processes, as well as train-\n ing and support\n\n • Maintenance of existing infrastructure\n\n\nTechnologies include:\n\n\n • Django for the roles- and rights management tool backend (backend is a\n REST interface)\n\n • Angular for the easy frontend interaction\n\n • HTML5/CSS3/Bootstrap3 for the frontend\n\n • Ansible + Docker for 1-click deployments\n\n\nAchievements include:\n\n\n • A web based tool for an intuitive role assignment and administration\n\n • Online overview of company structures, projects, etc\n\n • Tools for role review, reporting and troubleshooting"
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Responsible for infrastructure architecture with regard on the future de-\nvelopment and tool selection in the ﬁeld of identity and access manage-\nment\n\n\n • Selection of future-proof tools for a large infrastructure\n\n • Infrastructure migration into a cloudstack cloud\n\n • Quality assurance in terms of documentation\n\n • Tool development for infrastructure overview\n\n • Development of Ansible modules for client\n\n\nTechnologies include:\n\n\n • Python for custom tool development\n\n • Ansible for infrastructure migration and cloud conﬁguration\n\n • SLES12\n\n • Django for Visualization\n\n\nAchievements include:\n\n\n • Ansible module for SLES12 System + Package registration\n\n • Python tool for ACL-administration in cloud\n\n • Fully automated migration of old systems into cloud with Ansible play-\n books/roles\n\n • Django tool on LDAP - Schema Review"
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "Responsible for infrastructure architecture / automaton as well as custom\ntool development on a project for directory services and identity / access\nmanagement in a large heterogeneous environment.\n\n\n • Design and implementation of update and deployment process automa-\n ton\n\n • Quality assurance by design of infrastructure monitoring, centralized log-\n ging solutions and documentation\n\n • Customized tool creation for ldap operations\n\n • Installation and maintenance of single sign on solutions\n\n • Customer support in ldap / infrastructural / programming concerns\n\n\nTechnologies include:\n\n\n • Ansible for infrastructure automaton and conﬁguration management\n\n • Python for custom Tool development\n\n • nxLog + rsyslog + graylog for logging infrastructure\n • NOVELL eDirectory\n\n • Shibboleth as identity Provider combined with ldap\n\n • SLES11\n\n • Git for conﬁguration and documentation versioning\n\n\nAchievements include:\n\n\n • Drastically accelerated ( 20x faster) the update process and improved its\n reliability by introduction of centralized conﬁguration management\n\n • Extended the python-ldap library with interfaces for simpliﬁed access and\n modiﬁcation of LDAP-Objects and searches\n\n • Introduction of a complete and reliable centralized logging solution in-\n cluding log ﬁltering and alerting for both windows and Linux systems"
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "Responsible for data transformation and tool customization on a migra-\ntion (legacy c++ code from Solaris to Linux systems) project. The tasks\ninclude\n\n\n • Tool development for identiﬁcation of critical spots in code\n\n • Legacy code analysis\n\n • Quality assurance\n\n • Department-wide training in python\n\n • Consulting in topics of migration to Git\n\n\nTechnologies include:\n\n\n • Python\n\n • Git\n\n • Linux (Debian)\n\n\nAchievements include:\n\n\n • Implementing code coverage and dynamic code checker for c++ legacy\n source code based on gcov\n\n • Introduction of Python + Environment in project"
+        ]
+      },
+      {
+        "path": "work_experience[4].details",
+        "content": [
+          "Responsible for the infrastructure including performance and quality as-\nsurance on a large social media project.\n\n\n • Organization and care of a cloud network (Debian systems)\n\n • Support for software developers\n\n • Conﬁguration of open source tools for code quality and documentation\n\n • Implementation of performance checks\n • Implementation of automated reports on code quality and performance\n\n\nTechnologies include:\n\n\n • Python + Django for tool development\n\n • Sonar as static and dynamic tool for code analysis\n\n • OpenLDAP for user rights management\n\n • JIRA as the issue tracking/SCRUM tool\n\n\nAchievements include:\n\n\n • Customized wiki and documentation application for developers with Jenk-\n ins and Git integration\n\n • Django web application to test the product performance using selenium\n tests in background with customizable tests / test environments ad a\n graphical evaluation using the jqPlot library (also Jaiascript / jQuery)\n\n • Improvement of the overall code quality by raising test coverage (+ ˜30%)\n and identiﬁcation + elimination of potential code ﬂaws"
+        ]
+      },
+      {
+        "path": "work_experience[5].details",
+        "content": [
+          "Large public service project with the goal to establish a platform for han-\ndling of ﬁnance processes with a very high number of transactions. Main\nfocus was the migration of legacy data, by assuring data quality and trans-\nformation into various formats\n\n\n • Customer consulting with regard to loading / unloading interfaces\n\n • Deﬁnition of requirements for transformation of legacy data\n\n • Implementation of algorithms for data transformation\n\n • Tool development for secure data transport\n\n • Tool development for tests of data quality/interface implementation\n\n\nTechnologies include:\n\n\n • Standard Linux tools, such as awk, sed, grep, ...\n\n • Python for in-depth data analysis\n\n • Java for transport layers\n\n • IBM DataStage\n\n\nAchievements include:\n\n\n • Deﬁnition of uniform standards\n\n • Introduction of the standard Linux stack as global toolset for data analysis\n in project"
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "Main thematic priority of those master studies was numerical time series analysis of non-linear dynamical systems. Besides data analysis and transformation, great importance was attached to fast algorithms and efficient software architecture. In the master thesis a numerical approach for the detection of the direction of interaction was proposed. Analysis of this new approach was performed with the help computer simulations to find out its limits and to compare it to another commonly used approaches. This numerical approach was highly optimised for cluster computing and implemented in c++. For those purposes a distributed computing cluster had to be set up and administrated."
+        ]
+      },
+      {
+        "path": "education[1].details",
+        "content": [
+          "The topic for the bachelor’s thesis was ’Feshbach resonance’. A numerical application was built to calculate the diagrams."
+        ]
+      },
+      {
+        "path": "skills[0].details",
+        "content": [
+          "5+ yrs"
+        ]
+      },
+      {
+        "path": "skills[1].details",
+        "content": [
+          "5+ yrs"
+        ]
+      },
+      {
+        "path": "skills[2].details",
+        "content": [
+          "5+ yrs"
+        ]
+      },
+      {
+        "path": "skills[3].details",
+        "content": [
+          "5+ yrs"
+        ]
+      },
+      {
+        "path": "skills[4].details",
+        "content": [
+          "5+ yrs"
+        ]
+      },
+      {
+        "path": "skills[5].details",
+        "content": [
+          "3+ yrs"
+        ]
+      },
+      {
+        "path": "skills[6].details",
+        "content": [
+          "3+ yrs"
+        ]
+      },
+      {
+        "path": "skills[7].details",
+        "content": [
+          "3+ yrs"
+        ]
+      },
+      {
+        "path": "skills[8].details",
+        "content": [
+          "3+ yrs"
+        ]
+      },
+      {
+        "path": "training[0].details",
+        "content": [
+          "Intense course about the ETL technologies and the use of IBM DataStage."
+        ]
+      },
+      {
+        "path": "training[1].details",
+        "content": [
+          "Two months full-time training in object oriented programming in Java SE/EE, software development, testing and modern enterprise web-frameworks. Other topics were object oriented design patterns, test-driven development, SQL-databases and webservers in Java environment (Tomcat / Glasfish / JBoss / Jety)"
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "summary",
+        "content": "IT Consultant with strong theoretical skills and a passion for OpenSource software. DevOps Engineer, specialized both in automation and in custom application development, experienced with large projects and heterogeneous infrastructures. The link between development and operations, comfortable in both. Customer-oriented and structured method of working, focused on quality and maintainability. Highly motivated to work in a team, both comfortable in big companies as in small teams."
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "e Aweb based tool for an intuitive role assignment and administration",
+          "e Online overview of company structures, projects, etc",
+          "e Tools for role review, reporting and troubleshooting"
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "e Selection of future-proof tools for a large infrastructure",
+          "e Infrastructure migration into a cloudstack cloud",
+          "e Quality assurance in terms of documentation",
+          "e Tool development for infrastructure overview",
+          "e Development of Ansible modules for client"
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "e Design and implementation of update and deployment process automaton",
+          "e Quality assurance by design of infrastructure monitoring, centralized log- ging solutions and documentation",
+          "Customized tool creation for ldap operations",
+          "e Installation and maintenance of single sign on solutions",
+          "Customer support in ldap / infrastructural / programming concerns"
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "e Tool development for identification of critical spots in code",
+          "Legacy code analysis",
+          "Quality assurance",
+          "Department-wide training in python",
+          "Consulting in topics of migration to Git"
+        ]
+      },
+      {
+        "path": "work_experience[4].details",
+        "content": [
+          "e Organization and care of a cloud network (Debian systems)",
+          "e Support for software developers",
+          "e Configuration of open source tools for code quality and documentation",
+          "e Implementation of performance checks",
+          "e Implementation of automated reports on code quality and performance"
+        ]
+      },
+      {
+        "path": "work_experience[5].details",
+        "content": [
+          "e Customer consulting with regard to loading / unloading interfaces",
+          "e Definition of requirements for transformation of legacy data",
+          "e Implementation of algorithms for data transformation",
+          "e Tool development for secure data transport",
+          "e Tool development for tests of data quality/interface implementation"
+        ]
+      },
+      {
+        "path": "certifications[4].details",
+        "content": [
+          "e Drastically accelerated ( 20x faster) the update process and improved its reliability by introduction of centralized configuration management",
+          "e Extended the python-ldap library with interfaces for simplified access and modification of LDAP-Objects and searches",
+          "e Introduction of a complete and reliable centralized logging solution including log filtering and alerting for both windows and Linux systems"
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "NOVELL eDirectory\nShibboleth as identity Provider combined with ldap\n e SLES11\n e Git for configuration and documentation versioning\n\nAchievements include:\n e Drastically accelerated ( 20x faster) the update process and improved its reliability by introduction of centralized configuration management\n e Extended the python-ldap library with interfaces for simplified access and modification of LDAP-Objects and searches\n e Introduction of a complete and reliable centralized logging solution including log filtering and alerting for both windows and Linux systems"
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
+}

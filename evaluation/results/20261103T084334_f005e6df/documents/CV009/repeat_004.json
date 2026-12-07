@@ -1,0 +1,778 @@
+{
+  "document_id": "CV009",
+  "repetition": 4,
+  "overall": {
+    "correct": 33,
+    "missing": 24,
+    "incorrect": 1,
+    "unexpected": 34,
+    "expected_facts": 58,
+    "predicted_facts": 68,
+    "precision": 0.4852941176470588,
+    "recall": 0.5689655172413793,
+    "f1": 0.5238095238095238
+  },
+  "extraction_status": "completed",
+  "prediction_sha256": "d7afa6e80ebede598a7b6809efac87702c521e9bccf5c1cdecce9b126edaa60c",
+  "json_valid": true,
+  "schema_valid": true,
+  "categories": {
+    "personal_information": {
+      "correct": 6,
+      "missing": 4,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 10,
+      "predicted_facts": 6,
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.75
+    },
+    "work_experience": {
+      "correct": 14,
+      "missing": 0,
+      "incorrect": 1,
+      "unexpected": 16,
+      "expected_facts": 15,
+      "predicted_facts": 31,
+      "precision": 0.45161290322580644,
+      "recall": 0.9333333333333333,
+      "f1": 0.6086956521739131
+    },
+    "projects": {
+      "correct": 0,
+      "missing": 2,
+      "incorrect": 0,
+      "unexpected": 12,
+      "expected_facts": 2,
+      "predicted_facts": 12,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "education": {
+      "correct": 3,
+      "missing": 4,
+      "incorrect": 0,
+      "unexpected": 5,
+      "expected_facts": 7,
+      "predicted_facts": 8,
+      "precision": 0.375,
+      "recall": 0.42857142857142855,
+      "f1": 0.4
+    },
+    "skills": {
+      "correct": 4,
+      "missing": 14,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 18,
+      "predicted_facts": 4,
+      "precision": 1.0,
+      "recall": 0.2222222222222222,
+      "f1": 0.36363636363636365
+    },
+    "languages": {
+      "correct": 4,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 4,
+      "predicted_facts": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "certifications": {
+      "correct": 0,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 0,
+      "expected_facts": 0,
+      "predicted_facts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "training": {
+      "correct": 2,
+      "missing": 0,
+      "incorrect": 0,
+      "unexpected": 1,
+      "expected_facts": 2,
+      "predicted_facts": 3,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8
+    }
+  },
+  "differences": [
+    {
+      "path": "personal_information.headline",
+      "result": "missing",
+      "expected": "CONSULTANT/ SOFTWARE ENG.",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[1->1].platform",
+      "result": "missing",
+      "expected": "GitHub",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:2].platform",
+      "result": "missing",
+      "expected": "Twitter",
+      "actual": null
+    },
+    {
+      "path": "personal_information.weblinks[reference:2].url",
+      "result": "missing",
+      "expected": "@Kuester_Jan",
+      "actual": null
+    },
+    {
+      "path": "work_experience[1->0].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "11/2014"
+    },
+    {
+      "path": "work_experience[2->2].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "11/2012"
+    },
+    {
+      "path": "work_experience[2->2].dates.start",
+      "result": "incorrect",
+      "expected": "11/2014",
+      "actual": "11/2012"
+    },
+    {
+      "path": "work_experience[4->3].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "6/2010"
+    },
+    {
+      "path": "work_experience[0->6].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "10/2018"
+    },
+    {
+      "path": "work_experience[prediction:4].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "11/2012"
+    },
+    {
+      "path": "work_experience[prediction:4].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "11/2012"
+    },
+    {
+      "path": "work_experience[prediction:4].employer",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "University of Bremen"
+    },
+    {
+      "path": "work_experience[prediction:4].role",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Master Project - PrIMA"
+    },
+    {
+      "path": "work_experience[prediction:5].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "5/2016"
+    },
+    {
+      "path": "work_experience[prediction:5].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "5/2016"
+    },
+    {
+      "path": "work_experience[prediction:5].employer",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "University of Bremen"
+    },
+    {
+      "path": "work_experience[prediction:5].role",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Startup Weekend"
+    },
+    {
+      "path": "work_experience[prediction:7].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "9/2016"
+    },
+    {
+      "path": "work_experience[prediction:7].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "9/2016"
+    },
+    {
+      "path": "work_experience[prediction:7].employer",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "University of Bremen"
+    },
+    {
+      "path": "work_experience[prediction:7].role",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Software Engineer"
+    },
+    {
+      "path": "projects[reference:0].dates.start",
+      "result": "missing",
+      "expected": "11/2012",
+      "actual": null
+    },
+    {
+      "path": "projects[reference:0].name",
+      "result": "missing",
+      "expected": "Master Project - PrIMA",
+      "actual": null
+    },
+    {
+      "path": "projects[prediction:0].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "10/2020"
+    },
+    {
+      "path": "projects[prediction:0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "10/2020"
+    },
+    {
+      "path": "projects[prediction:0].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Meteor Impact Conference"
+    },
+    {
+      "path": "projects[prediction:1].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "9/2013"
+    },
+    {
+      "path": "projects[prediction:1].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "9/2013"
+    },
+    {
+      "path": "projects[prediction:1].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "DELFI Conference"
+    },
+    {
+      "path": "projects[prediction:2].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "10/2007"
+    },
+    {
+      "path": "projects[prediction:2].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "10/2007"
+    },
+    {
+      "path": "projects[prediction:2].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Bachelor Studies"
+    },
+    {
+      "path": "projects[prediction:3].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "5/2009"
+    },
+    {
+      "path": "projects[prediction:3].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "5/2009"
+    },
+    {
+      "path": "projects[prediction:3].name",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "Semester Abroad"
+    },
+    {
+      "path": "education[0->0].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "7/2015"
+    },
+    {
+      "path": "education[reference:1].dates.start",
+      "result": "missing",
+      "expected": "5/2009",
+      "actual": null
+    },
+    {
+      "path": "education[reference:1].qualification",
+      "result": "missing",
+      "expected": "Semester Abroad",
+      "actual": null
+    },
+    {
+      "path": "education[reference:2].dates.start",
+      "result": "missing",
+      "expected": "10/2007",
+      "actual": null
+    },
+    {
+      "path": "education[reference:2].qualification",
+      "result": "missing",
+      "expected": "Bachelor Studies",
+      "actual": null
+    },
+    {
+      "path": "education[prediction:1].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "10/2007"
+    },
+    {
+      "path": "education[prediction:1].dates.start",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "10/2007"
+    },
+    {
+      "path": "education[prediction:1].institution",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "University of Bremen"
+    },
+    {
+      "path": "education[prediction:1].qualification",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "B.Sc. Digital Media"
+    },
+    {
+      "path": "skills[reference:2].name",
+      "result": "missing",
+      "expected": "Projects",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:5].name",
+      "result": "missing",
+      "expected": "Javascript",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:6].name",
+      "result": "missing",
+      "expected": "Blaze",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:7].name",
+      "result": "missing",
+      "expected": "Metor",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:8].name",
+      "result": "missing",
+      "expected": "Bootstrap",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:9].name",
+      "result": "missing",
+      "expected": "MongoDB",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:10].name",
+      "result": "missing",
+      "expected": "HTML",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:11].name",
+      "result": "missing",
+      "expected": "CSS",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:12].name",
+      "result": "missing",
+      "expected": "LaTex",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:13].name",
+      "result": "missing",
+      "expected": "Webstorm",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:14].name",
+      "result": "missing",
+      "expected": "Git",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:15].name",
+      "result": "missing",
+      "expected": "Sourcetree",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:16].name",
+      "result": "missing",
+      "expected": "Linux",
+      "actual": null
+    },
+    {
+      "path": "skills[reference:17].name",
+      "result": "missing",
+      "expected": "Office",
+      "actual": null
+    },
+    {
+      "path": "training[0->0].dates.end",
+      "result": "unexpected",
+      "expected": null,
+      "actual": "6/2011"
+    }
+  ],
+  "matching_review_required": true,
+  "matching_warnings": [
+    {
+      "path": "work_experience",
+      "reference_index": 1,
+      "prediction_index": 0,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    },
+    {
+      "path": "work_experience",
+      "reference_index": 2,
+      "prediction_index": 2,
+      "reason": "Ambiguous or non-exact identity alignment; review this pair."
+    }
+  ],
+  "provenance": {
+    "policy": "empty",
+    "correct": 0,
+    "missing": 0,
+    "incorrect": 0,
+    "unexpected": 15,
+    "expected_facts": 0,
+    "predicted_facts": 15,
+    "precision": 0.0,
+    "recall": null,
+    "f1": 0.0,
+    "differences": [
+      {
+        "path": "personal_information.source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[1->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[3->1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[2->2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[4->3].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[0->6].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[prediction:4].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[prediction:5].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "work_experience[prediction:7].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "projects[prediction:0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "projects[prediction:1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "projects[prediction:2].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "projects[prediction:3].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[0->0].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      },
+      {
+        "path": "education[prediction:1].source_pages",
+        "result": "unexpected",
+        "page": 1,
+        "count": 1
+      }
+    ]
+  },
+  "content_review": {
+    "status": "pending",
+    "reference": [
+      {
+        "path": "summary",
+        "content": "I am a digital media graduate with working experience in research projects as well as in the private sector. And I am always looking for new exciting and interdisciplinary projects worldwide."
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": "EXPERIENCE AND EDUCATION",
+            "text": "10/2020 Meteor Impact Conference\n5/2016 Startup Weekend\n9/2013 DELFI Conference"
+          },
+          {
+            "source_pages": [],
+            "heading": "ACTVITIES",
+            "text": "7 years of participation at Global Game Jam\nIn my freetime I read lots of news and help others on Stackoverflow. Via bodyweight training I keep my body and mind in balance.\nStackoverflow\nNews\nFitness\nGame Dev"
+          }
+        ]
+      }
+    ],
+    "prediction": [
+      {
+        "path": "personal_information.details",
+        "content": [
+          "And I am always look-",
+          "ing  for new  exciting",
+          "and   interdisciplinary",
+          "projects worldwide."
+        ]
+      },
+      {
+        "path": "work_experience[0].details",
+        "content": [
+          "Software Engineer @UB"
+        ]
+      },
+      {
+        "path": "work_experience[1].details",
+        "content": [
+          "Scientiﬁc Employee @UB"
+        ]
+      },
+      {
+        "path": "work_experience[2].details",
+        "content": [
+          "IT Consultant @We4IT"
+        ]
+      },
+      {
+        "path": "work_experience[3].details",
+        "content": [
+          "Student Assistant @UB"
+        ]
+      },
+      {
+        "path": "work_experience[4].details",
+        "content": [
+          "Master Project - PrIMA"
+        ]
+      },
+      {
+        "path": "work_experience[5].details",
+        "content": [
+          "Startup Weekend"
+        ]
+      },
+      {
+        "path": "work_experience[6].details",
+        "content": [
+          "Software Engineer @UB"
+        ]
+      },
+      {
+        "path": "work_experience[7].details",
+        "content": [
+          "Software Engineer @UB"
+        ]
+      },
+      {
+        "path": "projects[0].details",
+        "content": [
+          "Meteor Impact Conference"
+        ]
+      },
+      {
+        "path": "projects[1].details",
+        "content": [
+          "DELFI Conference"
+        ]
+      },
+      {
+        "path": "projects[2].details",
+        "content": [
+          "Bachelor Studies"
+        ]
+      },
+      {
+        "path": "projects[3].details",
+        "content": [
+          "Semester Abroad"
+        ]
+      },
+      {
+        "path": "education[0].details",
+        "content": [
+          "as latest degree from University of Bremen"
+        ]
+      },
+      {
+        "path": "education[1].details",
+        "content": [
+          "Bachelor Studies"
+        ]
+      },
+      {
+        "path": "skills[0].details",
+        "content": [
+          "The biggest  part   I con-",
+          "tribute to my work is in the",
+          "area of Software Engineer-",
+          "ing."
+        ]
+      },
+      {
+        "path": "skills[1].details",
+        "content": [
+          "The biggest  part   I con-",
+          "tribute to my work is in the",
+          "area of Software Engineer-",
+          "ing."
+        ]
+      },
+      {
+        "path": "skills[2].details",
+        "content": [
+          "The biggest  part   I con-",
+          "tribute to my work is in the",
+          "area of Software Engineer-",
+          "ing."
+        ]
+      },
+      {
+        "path": "skills[3].details",
+        "content": [
+          "The biggest  part   I con-",
+          "tribute to my work is in the",
+          "area of Software Engineer-",
+          "ing."
+        ]
+      },
+      {
+        "path": "additional_sections",
+        "content": [
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "Currently, I develop re-\nrealtime apps with Me-\ntor and Blaze.\nFormerly I worked with\nJava and XPages."
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "I regularly use Me-\ntor,  Git and Web-\nstorm  for my dev\nprojects."
+          },
+          {
+            "source_pages": [],
+            "heading": null,
+            "text": "In my freetime  I read lots\nof news and help others on\nStackoverﬂow.  Via body-\nweight training  I keep my\nbody and mind in balance."
+          }
+        ]
+      }
+    ],
+    "checklist": {
+      "preservation": {
+        "passed": null,
+        "notes": ""
+      },
+      "faithfulness": {
+        "passed": null,
+        "notes": ""
+      },
+      "placement": {
+        "passed": null,
+        "notes": ""
+      },
+      "duplication": {
+        "passed": null,
+        "notes": ""
+      }
+    }
+  },
+  "status": "evaluated"
+}
