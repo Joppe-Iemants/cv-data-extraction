@@ -273,30 +273,138 @@ def plot_cv_accuracy():
     plt.show()
 
 
+def _add_cv_category_axis(ax, cv_ids, categories):
+    initials = {
+        "text-based": "T",
+        "complex-layout": "C",
+        "handwritten-scan": "H",
+        "image-based": "I",
+        "searchable-scan": "S",
+    }
+    category_axis = ax.secondary_xaxis("top")
+    category_axis.set_xticks(
+        range(len(cv_ids)),
+        [initials.get(categories.get(cv_id), "?") for cv_id in cv_ids],
+    )
+    category_axis.tick_params(length=0, labelsize=8)
+    category_axis.set_xlabel(
+        "T  Text-based   |   C  Complex layout   |   H  Handwritten scan   |   "
+        "I  Image-based   |   S  Searchable scan"
+    )
+
+
 def plot_cv_accuracy_heatmap():
     """Compare pooled structured-fact F1 across CVs and configurations."""
-    runs = list(_archived_runs())
-    cv_ids = sorted({cv_id for _, run in runs for cv_id in run["document_attempts"]})
+    manifest = _read_json(PATHS.manifest)
+    runs = list(manifest["archived_runs"].items())
     scores_by_run = [_cv_accuracy_scores(run_id) for run_id, _ in runs]
-    values = [[scores.get(cv_id, float("nan")) for cv_id in cv_ids]
-              for scores in scores_by_run]
+    _plot_cv_heatmap(runs, manifest, scores_by_run,
+                     title="Extraction accuracy by CV and configuration",
+                     colorbar_label="Structured-fact F1 (%)", vmax=100, value_format=".0f")
+
+
+def _plot_cv_heatmap(runs, manifest, values_by_run, *, title, colorbar_label, vmax, value_format):
+    categories = {document["id"]: document["category"] for document in manifest["documents"]}
+    cv_ids = sorted({cv_id for _, run in runs for cv_id in run["document_attempts"]})
+    values = [[measurements.get(cv_id, float("nan")) for cv_id in cv_ids]
+              for measurements in values_by_run]
     fig, ax = plt.subplots(figsize=(max(11, len(cv_ids) * 0.39 + 3), 5.5),
                            layout="constrained")
     colors = plt.get_cmap("viridis").with_extremes(bad="#d9dde2")
-    image = ax.imshow(values, cmap=colors, vmin=0, vmax=100, aspect="auto",
+    image = ax.imshow(values, cmap=colors, vmin=0, vmax=vmax, aspect="auto",
                       interpolation="nearest")
-    for row, scores in enumerate(scores_by_run):
+    for row, measurements in enumerate(values_by_run):
         for column, cv_id in enumerate(cv_ids):
-            score = scores.get(cv_id)
-            if score is not None:
-                ax.text(column, row, f"{score:.0f}", ha="center", va="center",
-                        fontsize=8, color="white" if score < 55 else "black")
+            value = measurements.get(cv_id)
+            if value is not None:
+                ax.text(column, row, format(value, value_format), ha="center", va="center",
+                        fontsize=8, color="white" if image.norm(value) < 0.55 else "black")
 
     ax.set_xticks(range(len(cv_ids)), cv_ids, rotation=90)
     ax.set_yticks(range(len(runs)), [LABELS.get(run_id, run["title"]) for run_id, run in runs])
-    ax.set(title="Extraction accuracy by CV and configuration", xlabel="CV")
-    fig.colorbar(image, ax=ax, label="Structured-fact F1 (%)")
+    ax.set(title=title, xlabel="CV")
+    _add_cv_category_axis(ax, cv_ids, categories)
+    fig.colorbar(image, ax=ax, label=colorbar_label)
     plt.show()
+
+
+def load_gpu_memory_runs():
+    """Load per-attempt peak allocations during VLM generation, in GiB."""
+    memory_runs = []
+    for run_id, run in _archived_runs():
+        directory = PATHS.data / run["path"]
+        config = _read_json(directory / "config.json")
+        attempts = defaultdict(list)
+        for stage in config["stages"]:
+            if stage["method"] != "vlm_structuring":
+                continue
+            pattern = f"documents/*/repeat_*/{stage['name']}/artifacts.json"
+            for path in sorted(directory.glob(pattern)):
+                metrics = _read_json(path).get("metrics") or {}
+                peak = metrics.get("generation_peak_gpu_allocated_bytes")
+                if peak is not None:
+                    attempts[path.parent.parent].append(peak)
+        allocations = defaultdict(list)
+        for attempt, peaks in attempts.items():
+            allocations[attempt.parent.name].append(max(peaks) / 1024**3)
+        memory_runs.append((run_id, run, allocations))
+    return memory_runs
+
+
+def plot_average_gpu_memory(memory_runs):
+    """Show mean peak allocated GPU memory across measured attempts."""
+    rows = []
+    for run_id, run, allocations in memory_runs:
+        peaks = [peak for attempts in allocations.values() for peak in attempts]
+        value = mean(peaks) if peaks else None
+        planned = run["outcome"]["planned_attempts"]
+        annotation = (f"{value:.2f} GiB ({len(peaks)}/{planned} measured)"
+                      if value is not None else "No GPU measurement")
+        rows.append((LABELS.get(run_id, run["title"]), value, annotation))
+
+    _plot(rows, "GPU memory allocation by method and configuration",
+          "Mean peak allocation during generation (GiB)")
+    plt.show()
+
+
+def plot_cv_gpu_memory(memory_runs):
+    """Show the mean peak GPU allocation of each CV and configuration."""
+    manifest = _read_json(PATHS.manifest)
+    categories = {document["id"]: document["category"] for document in manifest["documents"]}
+    legend_handles = {}
+    _, ax = plt.subplots(figsize=(11, max(3, len(memory_runs) * 0.48 + 1.4)),
+                         layout="constrained")
+    labels = []
+    for row, (run_id, run, allocations) in enumerate(memory_runs):
+        values = {cv_id: mean(peaks) for cv_id, peaks in allocations.items()}
+        labels.append(f"{LABELS.get(run_id, run['title'])} ({len(values)} CVs)")
+        if not values:
+            ax.annotate("No GPU measurement", (0.02, row), xycoords=ax.get_yaxis_transform(), va="center")
+            continue
+        _scatter_cv_categories(ax, row, values, categories, legend_handles)
+        highest_cv = max(values, key=values.get)
+        ax.annotate(highest_cv, (values[highest_cv], row), xytext=(0, 7),
+                    textcoords="offset points", ha="center", fontsize=8)
+
+    ax.set_yticks(range(len(labels)), labels)
+    ax.invert_yaxis()
+    ax.set(title="GPU memory allocation per CV",
+           xlabel="Mean peak allocation across measured attempts (GiB)", xlim=(0, None))
+    ax.grid(axis="x", alpha=0.25)
+    _add_cv_category_legend(ax, legend_handles)
+    plt.show()
+
+
+def plot_cv_gpu_memory_heatmap(memory_runs):
+    """Compare mean peak GPU allocation across CVs and configurations."""
+    manifest = _read_json(PATHS.manifest)
+    runs = [(run_id, run) for run_id, run, _ in memory_runs]
+    values_by_run = [{cv_id: mean(peaks) for cv_id, peaks in allocations.items()}
+                     for _, _, allocations in memory_runs]
+    max_value = max((value for values in values_by_run for value in values.values()), default=1)
+    _plot_cv_heatmap(runs, manifest, values_by_run,
+                     title="GPU memory allocation by CV and configuration",
+                     colorbar_label="Mean peak allocation (GiB)", vmax=max_value, value_format=".2f")
 
 
 EXECUTION_OUTCOMES = (
@@ -346,13 +454,6 @@ def plot_cv_execution_outcomes():
     manifest = _read_json(PATHS.manifest)
     runs = list(manifest["archived_runs"].items())
     categories = {document["id"]: document["category"] for document in manifest["documents"]}
-    initials = {
-        "text-based": "T",
-        "complex-layout": "C",
-        "handwritten-scan": "H",
-        "image-based": "I",
-        "searchable-scan": "S",
-    }
     cv_ids = sorted({cv_id for _, run in runs for cv_id in run["document_attempts"]})
     _, ax = plt.subplots(figsize=(max(11, len(cv_ids) * 0.34 + 3), 5.2),
                          layout="constrained")
@@ -371,17 +472,7 @@ def plot_cv_execution_outcomes():
         ax.barh(rows, widths, height=0.76, left=offsets, color=color, label=label)
         offsets = [left + width for left, width in zip(offsets, widths)]
 
-    category_axis = ax.secondary_xaxis("top")
-    category_axis.set_xticks(
-        range(len(cv_ids)),
-        [initials.get(categories.get(cv_id), "?") for cv_id in cv_ids],
-    )
-    category_axis.tick_params(length=0, labelsize=8)
-    category_axis.set_xlabel(
-        "T  Text-based   |   C  Complex layout   |   H  Handwritten scan   |   "
-        "I  Image-based   |   S  Searchable scan"
-    )
-
+    _add_cv_category_axis(ax, cv_ids, categories)
     ax.set_xticks(range(len(cv_ids)), cv_ids, rotation=90)
     ax.set_yticks(range(len(runs)), [LABELS.get(run_id, run["title"]) for run_id, run in runs])
     ax.set(xlim=(-0.5, max(0.5, len(cv_ids) - 0.5)), xlabel="CV",
