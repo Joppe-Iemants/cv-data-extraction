@@ -1,0 +1,28 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV002",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 80,
+    "work_experience": 95,
+    "projects": null,
+    "education": 100,
+    "skills": 50,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Full name is capitalized differently, but the details field is missing in the extraction. The platform field for weblinks is set to null in the extraction, which is not present in the reference.",
+    "work_experience": "The extraction includes all the work experience entries with minor formatting differences, but the 'skills' field is missing in the extraction, which was present in the reference.",
+    "skills": "The extraction includes only the skill names without proficiency or details, which was present in the reference."
+  },
+  "overall_score": 81.25,
+  "metrics": {
+    "judge_seconds": 16.522224699961953,
+    "input_tokens": 2252,
+    "output_tokens": 206
+  }
+}

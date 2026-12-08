@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261102T093112_9fe8ecbf",
+  "document_id": "CV003",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 0,
+    "projects": 85,
+    "education": 60,
+    "skills": null,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction includes most personal details but incorrectly categorizes weblinks as 'website' and 'github' instead of 'GitHub', and the 'details' field contains unsupported content not present in the reference.",
+    "work_experience": "The extraction is completely empty while the reference contains multiple work experience entries, resulting in a complete omission of expected information.",
+    "projects": "The extraction preserves most project details accurately, but the 'skills' field is missing in the extraction, which was present in the reference.",
+    "education": "The extraction includes most educational details but misrepresents the dates and omits some key details, such as the 'Professionalized in research methods, software development and e-assessment' from the reference."
+  },
+  "overall_score": 48.75,
+  "metrics": {
+    "judge_seconds": 22.33919969998533,
+    "input_tokens": 3584,
+    "output_tokens": 244
+  }
+}
