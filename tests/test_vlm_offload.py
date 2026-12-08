@@ -2,7 +2,6 @@
 import copy
 import json
 import unittest
-from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import Mock, patch
 
@@ -11,6 +10,7 @@ from cv_extraction.extraction.backends import qwen_vl as vlm_runtime
 from cv_extraction.extraction.components.structuring.from_images import (
     VisionStructuringError, structure_cv_images,
 )
+from cv_extraction.paths import PROJECT_ROOT
 
 GiB = 1024 ** 3
 
@@ -90,7 +90,7 @@ class VLMOffloadTests(unittest.TestCase):
 
 class VLMConfigurationTests(unittest.TestCase):
     def test_new_and_existing_stage_configs_validate(self):
-        config = json.loads((Path(__file__).parents[1] / 'experiments/configs/vision/baseline.json').read_text())
+        config = json.loads((PROJECT_ROOT / 'experiments/configs/vision/baseline.json').read_text())
         validate_stages(config['stages'])
         legacy = copy.deepcopy(config['stages'])
         legacy[-1]['settings'].pop('allow_cpu_offload')

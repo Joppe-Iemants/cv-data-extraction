@@ -8,9 +8,10 @@ from pathlib import Path
 
 from pydantic import ValidationError
 
-ROOT = Path(__file__).resolve().parent
-sys.path.insert(0, str(ROOT / "src"))
+# Allow direct execution without setting PYTHONPATH.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
+from cv_extraction.paths import PATHS
 from cv_extraction.schemas import Proficiency, RawCV
 from cv_extraction.storage import save_json
 
@@ -77,13 +78,11 @@ def repair_cv(data):
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--dry-run", action="store_true", help="Validate repairs without writing files.")
-    args = parser.parse_args()
-    manifest = read_json(ROOT / "data" / "manifest.json")
+    argparse.ArgumentParser(description=__doc__).parse_args()
+    manifest = read_json(PATHS.manifest)
     totals = Counter()
     for run_id, run in manifest["archived_runs"].items():
-        folder = ROOT / "data" / run["path"]
+        folder = PATHS.data / run["path"]
         counts = Counter()
         for path in sorted(folder.glob("documents/*/repeat_*/report.json")):
             report = read_json(path)
@@ -106,17 +105,14 @@ def main():
                                                                include_input=False)
             else:
                 result.update(status="repaired", changes=changes)
-                if not args.dry_run:
-                    save_json(destination / "extraction.json", repaired.model_dump(mode="json"))
-            if not args.dry_run:
-                save_json(destination / "report.json", result)
+                save_json(destination / "extraction.json", repaired.model_dump(mode="json"))
+            save_json(destination / "report.json", result)
             counts[result["status"]] += 1
         totals.update(counts)
         if counts:
             print(f"{run_id}: {counts['repaired']} repaired, {counts['unrepaired']} unrepaired")
 
-    mode = "Dry run" if args.dry_run else "Saved"
-    print(f"{mode}: {totals['repaired']} repaired, {totals['unrepaired']} unrepaired")
+    print(f"Saved: {totals['repaired']} repaired, {totals['unrepaired']} unrepaired")
     return int(bool(totals["unrepaired"]))
 
 
