@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261102T093112_9fe8ecbf",
+  "document_id": "CV029",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 85,
+    "work_experience": 70,
+    "projects": null,
+    "education": 100,
+    "skills": 65,
+    "languages": 85,
+    "certifications": 60,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Full name, email, phone, and weblink are preserved accurately. The headline is expanded in the extraction, which is acceptable as a paraphrase. However, the 'location' field is missing in the extraction, and the 'details' field includes an extra fact about Spanish, which is not in the reference.",
+    "work_experience": "The extraction includes most of the key details from the reference but omits specific metrics and outcomes. For example, the 29% reduction in vulnerabilities and 45% increase in staff awareness are not explicitly mentioned. The skills section is rephrased but retains the core information.",
+    "skills": "The extraction groups and rephrases skills from the reference, but some specific tools and technologies are omitted or merged. For example, 'UEBA' is included, but other tools like 'Palo Alto' and 'Fortinet' are grouped under 'Firewalls' without being explicitly listed.",
+    "languages": "The Spanish proficiency is preserved, but the 'proficiency' field is missing in the extraction, and the 'details' field includes the 'Conversant' phrase, which is not in the reference.",
+    "certifications": "The 'GIAC Certified Incident Handler (GCIH)' is preserved, but the 'COBIT 5 Foundation' is included without the issuer and date. The extraction also adds unsupported details about exam scores, which are not in the reference."
+  },
+  "overall_score": 77.5,
+  "metrics": {
+    "judge_seconds": 33.43045300000813,
+    "input_tokens": 2582,
+    "output_tokens": 416
+  }
+}

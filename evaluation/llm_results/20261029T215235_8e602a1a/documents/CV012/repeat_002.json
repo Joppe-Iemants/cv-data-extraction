@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV012",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 70,
+    "projects": null,
+    "education": 80,
+    "skills": 30,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The weblinks are misformatted and contain incorrect platform associations, and some URLs are missing or altered.",
+    "work_experience": "Most work experience details are preserved, but some details and skills are omitted or misformatted.",
+    "education": "Most educational details are preserved, but some formatting and structure are altered.",
+    "skills": "The skills section is poorly formatted and loses much of the original detail and structure."
+  },
+  "overall_score": 57.5,
+  "metrics": {
+    "judge_seconds": 15.447256900020875,
+    "input_tokens": 2618,
+    "output_tokens": 183
+  }
+}

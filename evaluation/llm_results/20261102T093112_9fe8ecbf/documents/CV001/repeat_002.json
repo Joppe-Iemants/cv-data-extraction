@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261102T093112_9fe8ecbf",
+  "document_id": "CV001",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 60,
+    "work_experience": 100,
+    "projects": 60,
+    "education": 70,
+    "skills": 100,
+    "languages": 60,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction omits the 'weblinks' platform details except for the website, and the 'details' field contains incomplete or misplaced information.",
+    "projects": "The extraction incorrectly maps 'duration' to 'start' for the second project and omits the 'role' and 'client' fields, which are present in the reference.",
+    "education": "The extraction omits the 'details' for the M.Sc. and B.Sc. entries, which are present in the reference.",
+    "languages": "The extraction incorrectly sets the German proficiency to 3.0 instead of 3.5, which is a material distortion."
+  },
+  "overall_score": 75,
+  "metrics": {
+    "judge_seconds": 20.383745500002988,
+    "input_tokens": 1754,
+    "output_tokens": 263
+  }
+}

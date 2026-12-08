@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV010",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 85,
+    "work_experience": null,
+    "projects": 60,
+    "education": 60,
+    "skills": 70,
+    "languages": 100,
+    "certifications": 80,
+    "training": 0
+  },
+  "explanations": {
+    "personal_information": "The headline 'ELECTRO INFO PHYSICIST' is missing in the extraction, and the 'details' field has some reordering but preserves the key facts.",
+    "projects": "The extraction contains some project names and details, but it includes duplicates, reordering, and some details are misplaced or omitted.",
+    "education": "The extraction includes some details from the reference, but it reorders and adds extra information not present in the reference.",
+    "skills": "The extraction includes most of the skills from the reference, but some are rephrased or grouped differently, and some details are omitted.",
+    "certifications": "The extraction includes the certification name and date, but the details are slightly rephrased and the issuer is not fully preserved.",
+    "training": "The extraction is empty, while the reference contains training information."
+  },
+  "overall_score": 65,
+  "metrics": {
+    "judge_seconds": 23.371186100004707,
+    "input_tokens": 1970,
+    "output_tokens": 307
+  }
+}

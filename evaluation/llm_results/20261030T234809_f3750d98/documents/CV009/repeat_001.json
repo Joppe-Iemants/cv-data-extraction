@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261030T234809_f3750d98",
+  "document_id": "CV009",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 95,
+    "work_experience": 90,
+    "projects": 0,
+    "education": 85,
+    "skills": 80,
+    "languages": 100,
+    "certifications": null,
+    "training": 95
+  },
+  "explanations": {
+    "personal_information": "All key personal information is preserved, but the phone number has some masking differences, and the 'weblinks' platform fields have minor formatting differences.",
+    "work_experience": "Most work experience entries are preserved, but the extraction omits the 'client' field and some details, and the 'dates' format is slightly different.",
+    "projects": "The extraction is empty while the reference contains a project entry, which is a material omission.",
+    "education": "Most education entries are preserved, but the 'Semester Abroad' entry is missing from the extraction, and the 'dates' format is slightly different.",
+    "skills": "Most skills are preserved, but some names are slightly different (e.g., 'Meteor' vs. 'Metor'), and the 'proficiency' field is missing in the extraction.",
+    "training": "The training entry is preserved with minor differences in the 'dates' format."
+  },
+  "overall_score": 77.86,
+  "metrics": {
+    "judge_seconds": 23.80779089999851,
+    "input_tokens": 1771,
+    "output_tokens": 324
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV010",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": null,
+    "projects": 50,
+    "education": 50,
+    "skills": 0,
+    "languages": 100,
+    "certifications": 100,
+    "training": 0
+  },
+  "explanations": {
+    "personal_information": "The headline and location are missing, and the details section has incorrect formatting and misplaced information.",
+    "projects": "The extraction includes many irrelevant or incorrectly formatted project entries, and some key details from the reference are missing or misrepresented.",
+    "education": "The extraction merges details from the reference into the qualification field, and the dates are incorrectly formatted.",
+    "skills": "The extraction contains irrelevant categories like 'Electronic' and 'Digital' that are not present in the reference, and it omits many key skills.",
+    "training": "The extraction is empty, while the reference contains valid training information."
+  },
+  "overall_score": 50,
+  "metrics": {
+    "judge_seconds": 20.354156900022645,
+    "input_tokens": 2050,
+    "output_tokens": 263
+  }
+}

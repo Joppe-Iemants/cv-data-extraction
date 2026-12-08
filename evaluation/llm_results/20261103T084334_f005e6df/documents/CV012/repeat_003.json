@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV012",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 80,
+    "work_experience": 85,
+    "projects": null,
+    "education": 95,
+    "skills": 60,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The full name, emails, and phone number are correctly preserved. However, the weblinks have been altered in format and some URLs are missing the platform information.",
+    "work_experience": "Most work experience details are preserved accurately, but the extraction omits the 'skills' field and some details from the 'details' field.",
+    "education": "The education details are mostly preserved accurately, with minor formatting differences.",
+    "skills": "The skills have been merged into categories and some details are missing, leading to a loss of specific proficiency information."
+  },
+  "overall_score": 80,
+  "metrics": {
+    "judge_seconds": 17.72556859999895,
+    "input_tokens": 2723,
+    "output_tokens": 210
+  }
+}

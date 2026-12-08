@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV028",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 90,
+    "work_experience": 85,
+    "projects": null,
+    "education": 70,
+    "skills": 80,
+    "languages": 100,
+    "certifications": 50,
+    "training": 85
+  },
+  "explanations": {
+    "personal_information": "Full name, emails, phones, and location are preserved accurately. However, the 'headline' field is missing in the extraction, and the 'weblinks' field contains an unsupported addition.",
+    "work_experience": "Most details and skills are preserved, but the 'location' field is missing in the extraction, and some details are misplaced or omitted, such as the 'HYBRID CONTRACT' designation for EMIRCOM.",
+    "education": "The qualifications and dates are preserved, but the 'details' field contains redundant and malformed information, and the formatting is inconsistent with the reference.",
+    "skills": "Most skills are preserved, but some are merged or rephrased, and the 'proficiency' field is missing, which reduces the clarity and completeness of the information.",
+    "certifications": "Most certification names are preserved, but the 'issuer' field is missing for all, and the 'Online Teaching Certificate' is incorrectly formatted as 'Online Teaching Certificate, Coursera'.",
+    "training": "Training details are preserved, but the 'provider' field is missing for some entries, and the 'dates' field is not consistently formatted."
+  },
+  "overall_score": 80,
+  "metrics": {
+    "judge_seconds": 30.184258799999952,
+    "input_tokens": 2872,
+    "output_tokens": 371
+  }
+}

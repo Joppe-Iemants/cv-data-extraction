@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV031",
+  "repetition": 5,
+  "category_scores": {
+    "personal_information": 60,
+    "work_experience": 95,
+    "projects": 100,
+    "education": 100,
+    "skills": 50,
+    "languages": 100,
+    "certifications": 50,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The headline and details fields are missing or misplaced. The weblinks have incorrect platform names, and the 'she/her' pronoun is misplaced in the headline.",
+    "work_experience": "Most information is preserved accurately, but the 'skills' field is missing in the extraction, and some details are slightly rephrased.",
+    "skills": "The extraction includes all skill names but adds a 'proficiency' field not present in the reference, which is an unsupported addition.",
+    "certifications": "The 'issuer' field for the 'Certified Kubernetes Administrator' and 'HashiCorp Terraform Associate' is incorrectly formatted, and the 'issuer' for 'MongoDB Certified Developer' is missing."
+  },
+  "overall_score": 79.29,
+  "metrics": {
+    "judge_seconds": 26.009189799951855,
+    "input_tokens": 4031,
+    "output_tokens": 295
+  }
+}

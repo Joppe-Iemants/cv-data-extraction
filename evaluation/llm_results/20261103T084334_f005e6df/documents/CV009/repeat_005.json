@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV009",
+  "repetition": 5,
+  "category_scores": {
+    "personal_information": 70,
+    "work_experience": 50,
+    "projects": 0,
+    "education": 60,
+    "skills": 30,
+    "languages": 100,
+    "certifications": null,
+    "training": 100
+  },
+  "explanations": {
+    "personal_information": "The headline is missing in the extraction, and the weblinks' platform information is omitted, which reduces the score.",
+    "work_experience": "The extraction contains many fabricated entries and incorrect date ranges, significantly distorting the original work experience.",
+    "projects": "The extraction contains entirely different projects not present in the reference, and the original project is misrepresented.",
+    "education": "The extraction incorrectly changes the degree name from 'M.Sc. Digital Media' to 'B.Sc. Digital Media' and omits some education entries.",
+    "skills": "The extraction contains only four skills, while the reference lists 18, and the details section is misaligned with the original content."
+  },
+  "overall_score": 58.57,
+  "metrics": {
+    "judge_seconds": 22.4678411000059,
+    "input_tokens": 2257,
+    "output_tokens": 283
+  }
+}

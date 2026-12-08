@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261031T195225_76b44b09",
+  "document_id": "CV011",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": null,
+    "projects": 50,
+    "education": 50,
+    "skills": 50,
+    "languages": 100,
+    "certifications": 50,
+    "training": 0
+  },
+  "explanations": {
+    "projects": "The extraction misrepresents the projects by adding an 'organization' and 'client' field that are not in the reference, and by rephrasing details in a way that changes the meaning.",
+    "education": "The extraction incorrectly places the end date in the 'start' field and omits the 'Filière' and 'Parcours' details, which are present in the reference.",
+    "skills": "The extraction transforms the skill list into proficiency bars with arbitrary values, which is not present in the reference and introduces unsupported additions.",
+    "certifications": "The extraction adds an 'issuer' field that is not in the reference and omits the full URL, which is present in the reference.",
+    "training": "The extraction is empty while the reference contains material facts."
+  },
+  "overall_score": 57.14,
+  "metrics": {
+    "judge_seconds": 23.81963959999848,
+    "input_tokens": 2380,
+    "output_tokens": 302
+  }
+}

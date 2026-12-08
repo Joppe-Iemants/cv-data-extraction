@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV018",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 90,
+    "work_experience": 0,
+    "projects": 0,
+    "education": 95,
+    "skills": 85,
+    "languages": 95,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Full name is slightly different (Cetin vs. Çetin), but this is a common variation. Emails and weblinks are preserved accurately. The extraction omits 'headline', 'phones', 'location', and 'details', which are not present in the reference.",
+    "work_experience": "The extraction is completely empty, while the reference contains multiple work experiences with detailed information.",
+    "projects": "The extraction is completely empty, while the reference contains multiple projects with detailed information.",
+    "education": "The extraction preserves most of the information, including institutions, qualifications, dates, and thesis details. However, the formatting is slightly different, and some details are merged or rephrased.",
+    "skills": "The extraction groups skills into categories, which is a reasonable approach. However, some details are omitted or rephrased, and the original skill names are not fully preserved.",
+    "languages": "The extraction preserves most of the language information, including proficiency levels and details. However, some details are slightly rephrased or omitted."
+  },
+  "overall_score": 60.83,
+  "metrics": {
+    "judge_seconds": 25.155863099964336,
+    "input_tokens": 1814,
+    "output_tokens": 332
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV012",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 80,
+    "work_experience": 85,
+    "projects": null,
+    "education": 95,
+    "skills": 50,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The full name, emails, phones, and most weblinks are preserved. However, the extraction adds some malformed URLs (e.g., 'Github:// deedydas') and omits some platform information, which slightly reduces accuracy.",
+    "work_experience": "Most work experience details are preserved, but the extraction omits the 'details' and 'skills' fields for some entries, which reduces the completeness of the information.",
+    "education": "The education details are mostly preserved, with minor formatting differences. The extraction correctly captures the institutions, qualifications, dates, and details.",
+    "skills": "The extraction merges multiple skills into a single field with a summary, losing the individual skill names and proficiency details."
+  },
+  "overall_score": 77.5,
+  "metrics": {
+    "judge_seconds": 19.97990099998424,
+    "input_tokens": 2625,
+    "output_tokens": 242
+  }
+}

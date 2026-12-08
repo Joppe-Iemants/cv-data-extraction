@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV032",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 70,
+    "work_experience": 95,
+    "projects": null,
+    "education": 90,
+    "skills": 95,
+    "languages": null,
+    "certifications": 95,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The full name is correctly capitalized, but the email has an extra space before 'williams'. The location is missing the apartment number and street, and the 'details' field is empty in the extraction.",
+    "work_experience": "The extraction preserves most of the important details from the reference, with minor formatting differences. The only notable issue is the addition of 'e ' at the beginning of each detail, which is not present in the reference.",
+    "education": "The extraction includes all the relevant details from the reference, including the GPA, graduation dates, and honors. However, the extraction adds some details like GPA and graduation dates that are not present in the reference.",
+    "skills": "The extraction includes most of the skills from the reference, with the exception of some specific details like proficiency levels. The skills are correctly categorized and formatted.",
+    "certifications": "The extraction includes all the certifications from the reference, with the exception of the issuer for CISSP, which is slightly different in the extraction."
+  },
+  "overall_score": 89,
+  "metrics": {
+    "judge_seconds": 36.58109789999435,
+    "input_tokens": 7871,
+    "output_tokens": 313
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV025",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 95,
+    "projects": null,
+    "education": 95,
+    "skills": 85,
+    "languages": 100,
+    "certifications": 95,
+    "training": null
+  },
+  "explanations": {
+    "work_experience": "The extraction preserves most of the work experience details, but some formatting inconsistencies (e.g., use of symbols like ¢, ~, %, and ?) and the addition of a 'client' field not present in the reference reduce the score slightly.",
+    "education": "The extraction preserves most of the education details, but the 'details' field in the reference for the B.Tech qualification is missing in the extraction, and some formatting differences exist.",
+    "skills": "The extraction includes most of the skills from the reference, but some skills are rephrased or grouped, and the 'proficiency' field is missing, which was present in the reference.",
+    "certifications": "The extraction preserves most of the certification details, but the 'issuer' field is missing, and some names have minor formatting differences (e.g., 'Al Essentials' vs. 'AI Essentials')."
+  },
+  "overall_score": 95,
+  "metrics": {
+    "judge_seconds": 36.9581954999594,
+    "input_tokens": 5576,
+    "output_tokens": 356
+  }
+}

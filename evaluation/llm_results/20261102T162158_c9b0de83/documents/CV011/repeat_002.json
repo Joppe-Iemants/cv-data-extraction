@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261102T162158_c9b0de83",
+  "document_id": "CV011",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": null,
+    "projects": 50,
+    "education": 50,
+    "skills": 50,
+    "languages": 100,
+    "certifications": 50,
+    "training": 50
+  },
+  "explanations": {
+    "projects": "The extraction incorrectly restructures project details, adding an 'organization' and 'client' field that were not in the reference, and misrepresents the 'role' as a project start date, which distorts the original meaning.",
+    "education": "The extraction incorrectly places the end date in the 'start' field and omits the 'dates.end' field, which was present in the reference, leading to a misrepresentation of the timeline.",
+    "skills": "The extraction transforms the reference's flat list of skills into a proficiency-based format with added fields like 'type' and 'value' that were not in the reference, which is an unsupported addition.",
+    "certifications": "The extraction adds an 'issuer' field that was not in the reference and changes the URL format, which is an unsupported addition.",
+    "training": "The extraction adds an unsupported 'name' field with extra text and splits the original training name into two entries, which distorts the original meaning."
+  },
+  "overall_score": 64.29,
+  "metrics": {
+    "judge_seconds": 27.1176910000504,
+    "input_tokens": 2505,
+    "output_tokens": 342
+  }
+}

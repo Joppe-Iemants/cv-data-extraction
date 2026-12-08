@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV029",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 70,
+    "work_experience": 0,
+    "projects": null,
+    "education": 0,
+    "skills": 0,
+    "languages": 0,
+    "certifications": 0,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The full name and email are preserved, but the headline is expanded with additional details not present in the reference. The phone number is correct, but the weblink platform is incorrectly lowercased.",
+    "work_experience": "The extraction is empty, while the reference contains detailed work experience information.",
+    "education": "The extraction is empty, while the reference contains detailed education information.",
+    "skills": "The extraction is empty, while the reference contains detailed skills information.",
+    "languages": "The extraction is empty, while the reference contains detailed language information.",
+    "certifications": "The extraction is empty, while the reference contains detailed certification information."
+  },
+  "overall_score": 11.67,
+  "metrics": {
+    "judge_seconds": 18.55691200000001,
+    "input_tokens": 1642,
+    "output_tokens": 243
+  }
+}

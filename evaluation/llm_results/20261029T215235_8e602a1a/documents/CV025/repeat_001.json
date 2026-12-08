@@ -1,0 +1,26 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV025",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 100,
+    "projects": null,
+    "education": 100,
+    "skills": 50,
+    "languages": 100,
+    "certifications": 100,
+    "training": null
+  },
+  "explanations": {
+    "skills": "The extraction combines multiple skill names into broader categories, which may obscure specific skills. For example, 'Lean manufacturing' and 'Agile' are merged into 'Delivery frameworks (Waterfall, Spiral, Evolutionary, Agile, Hybrid)', which may not fully capture the original intent."
+  },
+  "overall_score": 91.67,
+  "metrics": {
+    "judge_seconds": 23.10879639995983,
+    "input_tokens": 5562,
+    "output_tokens": 210
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV011",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 60,
+    "work_experience": null,
+    "projects": 0,
+    "education": 0,
+    "skills": 30,
+    "languages": 60,
+    "certifications": 80,
+    "training": 0
+  },
+  "explanations": {
+    "personal_information": "The extraction preserves most personal details like name, email, phone, location, and weblinks, but the platform fields for weblinks are missing, and the details section contains an unsupported addition about seeking projects.",
+    "projects": "The extraction is empty while the reference contains multiple project details, indicating a complete omission of project information.",
+    "education": "The extraction is empty while the reference contains detailed educational information, indicating a complete omission of education details.",
+    "skills": "The extraction contains some skill names and proficiency levels, but it misrepresents the structure and content of the reference, including unsupported details and incorrect formatting.",
+    "languages": "The extraction preserves the names and proficiency levels of the languages, but the French name is misspelled as 'Frang¢ais' and the details section contains unsupported content.",
+    "certifications": "The extraction preserves the certification name, issuer, date, and some details, but the 'Developer Certification' is not fully aligned with the reference's detail format.",
+    "training": "The extraction is empty while the reference contains detailed training information, indicating a complete omission of training details."
+  },
+  "overall_score": 32.86,
+  "metrics": {
+    "judge_seconds": 29.224567600002047,
+    "input_tokens": 2937,
+    "output_tokens": 356
+  }
+}

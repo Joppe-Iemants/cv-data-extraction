@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV033",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 20,
+    "work_experience": 30,
+    "projects": 30,
+    "education": 20,
+    "skills": 20,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The full name is misspelled and altered, emails and phones are corrupted, and the location has incorrect formatting and spelling.",
+    "work_experience": "Most entries have incorrect dates, employer names, and role descriptions. Some details are present but heavily corrupted and misaligned with the reference.",
+    "projects": "Project names and details are corrupted, with many typos and misaligned information. The structure and content do not match the reference.",
+    "education": "Institution names and qualifications are misspelled or corrupted. Dates are incorrect or missing, and the structure does not match the reference.",
+    "skills": "Most skill names are corrupted or misaligned. Some entries are not present in the reference, and the structure is inconsistent."
+  },
+  "overall_score": 24,
+  "metrics": {
+    "judge_seconds": 24.00034950004192,
+    "input_tokens": 3866,
+    "output_tokens": 258
+  }
+}

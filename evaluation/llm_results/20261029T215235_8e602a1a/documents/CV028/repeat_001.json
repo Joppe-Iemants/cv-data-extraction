@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV028",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 90,
+    "work_experience": 85,
+    "projects": null,
+    "education": 95,
+    "skills": 60,
+    "languages": 100,
+    "certifications": 50,
+    "training": 70
+  },
+  "explanations": {
+    "personal_information": "Full name and contact details are preserved, but the extraction includes an unsupported 'weblinks' field and adds a headline field with null, which is not present in the reference.",
+    "work_experience": "Most job details are preserved, but the extraction omits the role in one entry and incorrectly places the 'HYBRID CONTRACT' as a role instead of a contract type. Some details are split or rephrased, which slightly reduces clarity.",
+    "education": "Education details are preserved with minor rephrasing, and the duration is added in the extraction without distortion.",
+    "skills": "Many skills are missing from the extraction, and some are rephrased or omitted, leading to significant loss of information.",
+    "certifications": "Most certifications are present, but the issuer information is missing for all, and the 'Online Teaching Certificate' is incorrectly formatted with the issuer in the name.",
+    "training": "Training details are preserved, but the extraction adds a 'provider' field with null values and rephrases some details, which slightly reduces clarity."
+  },
+  "overall_score": 78.57,
+  "metrics": {
+    "judge_seconds": 28.28844549995847,
+    "input_tokens": 2699,
+    "output_tokens": 353
+  }
+}

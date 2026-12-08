@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV024",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 100,
+    "projects": 50,
+    "education": 50,
+    "skills": 50,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Emails are missing from the extraction, and weblinks are incorrectly formatted with duplicate URLs and missing platform names.",
+    "projects": "Dates are missing from the extraction, and skills are omitted despite being present in the reference.",
+    "education": "The dates for Boğaziçi University are incorrect in the extraction, and the duration field is added without support from the reference.",
+    "skills": "Skills are reorganized into categories in the extraction, which is a paraphrase but omits the original skill names and adds unsupported categorization."
+  },
+  "overall_score": 60,
+  "metrics": {
+    "judge_seconds": 18.926817600033246,
+    "input_tokens": 2510,
+    "output_tokens": 230
+  }
+}

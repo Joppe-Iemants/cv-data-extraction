@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261102T162158_c9b0de83",
+  "document_id": "CV010",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 95,
+    "work_experience": null,
+    "projects": 90,
+    "education": 85,
+    "skills": 50,
+    "languages": 100,
+    "certifications": 95,
+    "training": 50
+  },
+  "explanations": {
+    "personal_information": "All key personal information is preserved, but the extraction omits the birthdate and driver's license detail format.",
+    "projects": "Most project details are preserved, but the extraction misrepresents the 'organization' and 'client' fields, and adds a 'role' field not present in the reference.",
+    "education": "The extraction combines the qualification and course details, which slightly changes the meaning, and omits the start date.",
+    "skills": "The extraction adds proficiency bars and omits many skill names from the reference, leading to significant loss of information.",
+    "certifications": "The extraction omits the certification URL and issuer name, but preserves the name, date, and most details.",
+    "training": "The extraction misrepresents the training name and omits the provider and details, leading to significant loss of information."
+  },
+  "overall_score": 80.71,
+  "metrics": {
+    "judge_seconds": 24.101457899960224,
+    "input_tokens": 2237,
+    "output_tokens": 307
+  }
+}

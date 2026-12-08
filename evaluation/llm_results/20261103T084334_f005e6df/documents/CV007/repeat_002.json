@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV007",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 100,
+    "projects": 0,
+    "education": 50,
+    "skills": 50,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction omits key details like the professional headline, and incorrectly formats location and weblinks. The 'details' field is incomplete and contains only a Twitter handle.",
+    "projects": "The extraction is empty, while the reference contains project information.",
+    "education": "The extraction includes some education details but incorrectly adds 'Master Project - PrIMA' as an education entry, which is actually a project. It also misplaces some details.",
+    "skills": "The extraction omits many skills listed in the reference, including 'JavaScript', 'Meteor', 'Blaze', etc., and incorrectly represents proficiency for some skills."
+  },
+  "overall_score": 50,
+  "metrics": {
+    "judge_seconds": 19.733127799991053,
+    "input_tokens": 2232,
+    "output_tokens": 246
+  }
+}

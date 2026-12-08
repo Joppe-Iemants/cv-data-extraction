@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261102T093112_9fe8ecbf",
+  "document_id": "CV004",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 70,
+    "work_experience": 60,
+    "projects": 0,
+    "education": 75,
+    "skills": 20,
+    "languages": null,
+    "certifications": null,
+    "training": 80
+  },
+  "explanations": {
+    "personal_information": "The extraction includes most personal details but omits the 'details' field from the reference. The phone number is truncated, and the headline is merged with the location, which slightly alters the structure but doesn't distort meaning.",
+    "work_experience": "The extraction includes most entries but omits the 'skills' field for several positions and merges details into a single string, which reduces clarity and usability.",
+    "projects": "The extraction is empty while the reference contains a project entry, which means the project information is completely missing.",
+    "education": "The extraction includes most educational details but adds an extra 'Master Project - PrIMA' entry that was not in the reference, which introduces an unsupported addition.",
+    "skills": "The extraction contains a large number of unsupported and fragmented skill entries, many of which are not present in the reference or are misaligned with the original data.",
+    "training": "The extraction includes the training entry from the reference but merges details into a single string, which slightly reduces clarity but doesn't distort meaning."
+  },
+  "overall_score": 50.83,
+  "metrics": {
+    "judge_seconds": 28.107592999993358,
+    "input_tokens": 3035,
+    "output_tokens": 330
+  }
+}

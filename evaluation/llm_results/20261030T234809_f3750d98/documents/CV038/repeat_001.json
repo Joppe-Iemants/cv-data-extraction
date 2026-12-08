@@ -1,0 +1,28 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261030T234809_f3750d98",
+  "document_id": "CV038",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 95,
+    "projects": null,
+    "education": 100,
+    "skills": null,
+    "languages": null,
+    "certifications": 50,
+    "training": 0
+  },
+  "explanations": {
+    "work_experience": "The extraction includes all the key details from the reference, but some entries have incorrect date formatting (e.g., '1956-1958' instead of '1956' to '1958'), and some entries have redundant or incorrect location formatting (e.g., 'Naval Hospital, Guam, Marianas Islands' instead of 'Naval Hospital, Guam').",
+    "certifications": "The extraction only includes the names and dates of the certifications, but it omits the issuers and some details, such as the license numbers and locations.",
+    "training": "The extraction is empty, while the reference contains detailed training information."
+  },
+  "overall_score": 69,
+  "metrics": {
+    "judge_seconds": 25.107054999971297,
+    "input_tokens": 4543,
+    "output_tokens": 258
+  }
+}

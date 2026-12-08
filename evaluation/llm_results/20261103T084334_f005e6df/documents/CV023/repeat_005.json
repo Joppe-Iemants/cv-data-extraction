@@ -1,0 +1,28 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV023",
+  "repetition": 5,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 100,
+    "projects": 50,
+    "education": 100,
+    "skills": 50,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Emails are missing from the extraction, and weblinks have incorrect or duplicated platform information.",
+    "projects": "The 'NeuralPrune' project has an incorrect end date, and the 'skills' field is missing in the extraction.",
+    "skills": "The extraction reorganizes the skills into categories, which is acceptable, but the original skill names are not preserved, and some skills are missing."
+  },
+  "overall_score": 70,
+  "metrics": {
+    "judge_seconds": 17.994418499991298,
+    "input_tokens": 2694,
+    "output_tokens": 211
+  }
+}

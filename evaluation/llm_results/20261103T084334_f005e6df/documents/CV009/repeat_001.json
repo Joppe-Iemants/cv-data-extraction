@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV009",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 70,
+    "work_experience": 60,
+    "projects": 40,
+    "education": 70,
+    "skills": 80,
+    "languages": 100,
+    "certifications": null,
+    "training": 0
+  },
+  "explanations": {
+    "personal_information": "The headline is missing in the extraction, and the platform information for weblinks is omitted.",
+    "work_experience": "The extraction contains incorrect date ranges and adds details that are not in the reference, leading to significant distortion.",
+    "projects": "The extraction includes incorrect project names and dates, and omits the 'Master Project - PrIMA' with correct dates from the reference.",
+    "education": "The extraction incorrectly places the start and end dates for the M.Sc. Digital Media qualification and omits the 'Semester Abroad' entry.",
+    "skills": "The extraction includes some details not in the reference, but the main skill names are preserved.",
+    "training": "The extraction is empty while the reference contains training information."
+  },
+  "overall_score": 60,
+  "metrics": {
+    "judge_seconds": 22.21734530001413,
+    "input_tokens": 2045,
+    "output_tokens": 287
+  }
+}

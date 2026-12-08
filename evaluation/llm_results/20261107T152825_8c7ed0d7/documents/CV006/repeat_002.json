@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV006",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 60,
+    "work_experience": 80,
+    "projects": 70,
+    "education": 85,
+    "skills": 50,
+    "languages": 50,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Full name is misspelled (Kiister vs. Küster), headline is missing, weblinks are missing, and details are missing.",
+    "work_experience": "Most work experience entries are preserved, but some details are slightly altered or missing, and some employer names have minor typos.",
+    "projects": "The Master Project - PriMA is preserved with minor typos, but the Master Thesis is added without being in the reference, and some details are slightly altered.",
+    "education": "Most educational entries are preserved, but some details are slightly altered, and the Master Project - PriMA is incorrectly placed under education.",
+    "skills": "Only the skills from the reference are preserved, but they are formatted differently with proficiency details added, which were not in the reference.",
+    "languages": "English proficiency is added without being in the reference, and the details are not preserved."
+  },
+  "overall_score": 65.83,
+  "metrics": {
+    "judge_seconds": 24.1351457000128,
+    "input_tokens": 2859,
+    "output_tokens": 299
+  }
+}

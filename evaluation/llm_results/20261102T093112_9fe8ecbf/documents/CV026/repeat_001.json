@@ -1,0 +1,28 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261102T093112_9fe8ecbf",
+  "document_id": "CV026",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 50,
+    "projects": null,
+    "education": 100,
+    "skills": 50,
+    "languages": null,
+    "certifications": 50,
+    "training": null
+  },
+  "explanations": {
+    "work_experience": "The extraction omits the detailed descriptions and skills from the reference, replacing them with generic skill categories that do not fully capture the specific achievements and technical tools used.",
+    "skills": "The extraction includes many skills from the reference but adds additional skills not present in the reference, and omits proficiency levels and details.",
+    "certifications": "The extraction alters the name of the LSSGB certification and omits the issuer for some certifications, while retaining most other information."
+  },
+  "overall_score": 70,
+  "metrics": {
+    "judge_seconds": 20.941761500027496,
+    "input_tokens": 3345,
+    "output_tokens": 220
+  }
+}

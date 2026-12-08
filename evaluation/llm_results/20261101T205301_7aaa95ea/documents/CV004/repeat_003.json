@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261101T205301_7aaa95ea",
+  "document_id": "CV004",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 80,
+    "work_experience": 70,
+    "projects": 0,
+    "education": 85,
+    "skills": 20,
+    "languages": null,
+    "certifications": null,
+    "training": 80
+  },
+  "explanations": {
+    "personal_information": "The full name, headline, emails, location, and weblinks are preserved accurately. However, the phone number is truncated in the extraction, and the details field in the extraction contains a merged version of multiple fields, which may reduce clarity.",
+    "work_experience": "Most entries are preserved, but the extraction omits the 'skills' field for several entries, and some details are rephrased or merged in a way that may obscure the original meaning.",
+    "projects": "The extraction is empty, while the reference contains a project entry. This represents a complete omission of expected information.",
+    "education": "Most educational entries are preserved, but the extraction includes an additional 'Master Project - PrIMA' entry that was not in the reference, which may introduce confusion.",
+    "skills": "The extraction contains a large number of unsupported and fragmented skill entries, many of which are not present in the reference. This represents a significant distortion of the original data.",
+    "training": "The training entry is preserved accurately, with the same details and structure as in the reference."
+  },
+  "overall_score": 55.83,
+  "metrics": {
+    "judge_seconds": 28.183548599947244,
+    "input_tokens": 3035,
+    "output_tokens": 339
+  }
+}

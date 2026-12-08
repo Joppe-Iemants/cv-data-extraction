@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV029",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 70,
+    "work_experience": 85,
+    "projects": null,
+    "education": 100,
+    "skills": 60,
+    "languages": 100,
+    "certifications": 70,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The full name and email are correctly preserved, but the headline is missing in the extraction. The phone number has an incorrect format, and the weblink platform is misspelled.",
+    "work_experience": "Most details and skills are preserved accurately, but some details are merged into longer descriptions, which slightly reduces clarity. The 'headline' field is missing in the extraction.",
+    "skills": "The extraction groups and summarizes skills into broader categories, which omits specific tools and technologies. This results in a loss of detailed skill information.",
+    "certifications": "The GIAC certification includes additional details not in the reference, while the COBIT certification lacks a date. This introduces minor unsupported additions."
+  },
+  "overall_score": 80.83,
+  "metrics": {
+    "judge_seconds": 22.66593219997594,
+    "input_tokens": 2980,
+    "output_tokens": 272
+  }
+}

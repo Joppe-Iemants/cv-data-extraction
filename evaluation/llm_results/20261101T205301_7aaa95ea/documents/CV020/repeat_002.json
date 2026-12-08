@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261101T205301_7aaa95ea",
+  "document_id": "CV020",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 70,
+    "work_experience": 100,
+    "projects": 85,
+    "education": 100,
+    "skills": 50,
+    "languages": 50,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction includes full name, email, and location correctly. However, it adds a 'headline' and 'details' field that are not in the reference, and omits 'phones' which were not present in the reference. The 'weblinks' field has a different structure and includes a 'platform' field not present in the reference.",
+    "projects": "The extraction includes all project names, dates, and details correctly. However, it adds 'organization' and 'role' fields that are not in the reference, and omits 'skills' which were present in the reference.",
+    "skills": "The extraction includes all skill names but omits proficiency and details fields that were present in the reference. This results in a significant loss of information about the depth and context of the skills.",
+    "languages": "The extraction includes an English proficiency field, but the reference had no language information. This is an unsupported addition."
+  },
+  "overall_score": 75.83,
+  "metrics": {
+    "judge_seconds": 26.371257999970112,
+    "input_tokens": 2921,
+    "output_tokens": 325
+  }
+}

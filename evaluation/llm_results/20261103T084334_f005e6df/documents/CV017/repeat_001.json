@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV017",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 0,
+    "projects": 0,
+    "education": 95,
+    "skills": 85,
+    "languages": 95,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "work_experience": "The extraction is completely empty, missing all work experience entries from the reference.",
+    "projects": "The extraction is completely empty, missing all project entries from the reference.",
+    "education": "The extraction includes all essential education details, but the format differs slightly (e.g., GPA and thesis details are merged into the qualification field, and location is omitted).",
+    "skills": "The extraction groups skills into categories, which is a valid format, but it omits some specific tools like 'Jekyll' and 'SQL' from the details, and the structure differs from the reference.",
+    "languages": "The extraction includes all language names and proficiency levels, but the details about TOEFL and GRE scores are omitted, and the CEFR level is slightly rephrased."
+  },
+  "overall_score": 62.5,
+  "metrics": {
+    "judge_seconds": 21.50058260001242,
+    "input_tokens": 1820,
+    "output_tokens": 286
+  }
+}

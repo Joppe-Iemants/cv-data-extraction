@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV006",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 95,
+    "projects": 0,
+    "education": 95,
+    "skills": 50,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "work_experience": "The 'skills' field is missing in the extraction, which was present in the reference.",
+    "projects": "The extraction is empty, while the reference contains project information.",
+    "education": "The 'Master Project - PrIMA' is incorrectly placed in the education section in the extraction, which was a project, not an education entry.",
+    "skills": "The extraction contains many unsupported and irrelevant skills, while the reference has a more accurate and relevant list."
+  },
+  "overall_score": 68,
+  "metrics": {
+    "judge_seconds": 17.81621359998826,
+    "input_tokens": 2547,
+    "output_tokens": 213
+  }
+}

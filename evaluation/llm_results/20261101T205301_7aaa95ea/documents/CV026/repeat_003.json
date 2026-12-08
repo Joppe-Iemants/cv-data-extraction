@@ -1,0 +1,28 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261101T205301_7aaa95ea",
+  "document_id": "CV026",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 50,
+    "projects": null,
+    "education": 100,
+    "skills": 50,
+    "languages": null,
+    "certifications": 50,
+    "training": null
+  },
+  "explanations": {
+    "work_experience": "The extraction omits the detailed descriptions and skills from the reference, replacing them with generic skill categories, which significantly reduces the usability of the information.",
+    "skills": "The extraction includes many skills from the reference but omits the proficiency levels and details, reducing the depth and usability of the information.",
+    "certifications": "The extraction alters some certification names and omits the issuer for some certifications, which reduces the accuracy and usability of the information."
+  },
+  "overall_score": 70,
+  "metrics": {
+    "judge_seconds": 18.740173100028187,
+    "input_tokens": 3345,
+    "output_tokens": 216
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV003",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 85,
+    "work_experience": 50,
+    "projects": 50,
+    "education": 80,
+    "skills": null,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The full name is slightly altered by adding 'M.SC.' to the end, which is acceptable as a paraphrase. All contact details, location, and weblinks are preserved accurately. The 'details' field in the reference includes 'M.Sc.', which is moved to the full name in the extraction, but this is a minor change and does not affect the overall accuracy.",
+    "work_experience": "The extraction contains many inaccuracies and omissions. For example, the extraction merges multiple roles at the University of Bremen into a single role, which distorts the original structure. The dates, responsibilities, and details are not consistently preserved, and some entries are missing entirely. The extraction also includes additional roles and responsibilities not present in the reference.",
+    "projects": "The extraction significantly omits key details such as skills, publications, and specific technologies used in each project. The details provided are overly simplified and do not reflect the comprehensive information in the reference. Some project names and descriptions are missing or misrepresented.",
+    "education": "The extraction preserves most of the educational details, including institutions, qualifications, dates, and some details. However, the 'Master Project - PrIMA' is incorrectly placed in the education section instead of the work experience section, which is a minor misplacement but does not significantly affect the overall accuracy."
+  },
+  "overall_score": 66.25,
+  "metrics": {
+    "judge_seconds": 35.56370699999388,
+    "input_tokens": 4692,
+    "output_tokens": 366
+  }
+}

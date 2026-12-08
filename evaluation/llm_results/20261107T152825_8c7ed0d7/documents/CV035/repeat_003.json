@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV035",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 10,
+    "work_experience": 10,
+    "projects": null,
+    "education": 0,
+    "skills": 0,
+    "languages": 10,
+    "certifications": 0,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The full name is severely corrupted and contains incorrect characters. Headline is missing. Emails, phones, location, and weblinks are either missing or corrupted.",
+    "work_experience": "The extraction contains mostly corrupted and unreadable data. Most employer names, roles, dates, and details are either missing or distorted beyond recognition.",
+    "education": "The education section is completely missing in the extraction.",
+    "skills": "The skills section is completely missing in the extraction.",
+    "languages": "The language entry is corrupted and unreadable, with incorrect text and formatting.",
+    "certifications": "The certifications section is completely missing in the extraction."
+  },
+  "overall_score": 5,
+  "metrics": {
+    "judge_seconds": 21.841152500011958,
+    "input_tokens": 3806,
+    "output_tokens": 246
+  }
+}

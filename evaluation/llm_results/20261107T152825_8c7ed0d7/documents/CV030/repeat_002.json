@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV030",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 30,
+    "work_experience": 0,
+    "projects": null,
+    "education": 0,
+    "skills": 30,
+    "languages": 0,
+    "certifications": 100,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction omits most key personal details like emails, phones, and weblinks. The full name is capitalized differently, and the headline has a typo. The location is overly simplified and lacks the city.",
+    "work_experience": "The extraction is completely empty, despite the reference containing detailed work experience information.",
+    "education": "The extraction is completely empty, despite the reference containing detailed education information.",
+    "skills": "The extraction includes many skills but with incorrect names (e.g., 'Gash Flow Forecasting' instead of 'Cash Flow Forecasting') and missing proficiency levels. Some skills are duplicated or mislabeled.",
+    "languages": "The extraction is completely empty, despite the reference containing detailed language information."
+  },
+  "overall_score": 26.67,
+  "metrics": {
+    "judge_seconds": 21.34310620004544,
+    "input_tokens": 1826,
+    "output_tokens": 270
+  }
+}

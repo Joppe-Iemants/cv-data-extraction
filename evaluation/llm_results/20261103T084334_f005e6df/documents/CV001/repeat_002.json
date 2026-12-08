@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV001",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 90,
+    "work_experience": 100,
+    "projects": 85,
+    "education": 0,
+    "skills": 60,
+    "languages": 95,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Most information is preserved accurately, but the 'details' field in the extraction is empty while the reference contains data.",
+    "projects": "The 'dates' field in the extraction has an incorrect format for the second project, and the 'role' and 'client' fields are missing.",
+    "education": "The extraction is completely empty while the reference contains multiple education entries.",
+    "skills": "Only two skills are preserved, but the extraction adds proficiency details not present in the reference.",
+    "languages": "The proficiency values are correctly converted, but the German proficiency is formatted as '3 . 5' instead of '3.5'."
+  },
+  "overall_score": 71.67,
+  "metrics": {
+    "judge_seconds": 18.94482540001627,
+    "input_tokens": 1664,
+    "output_tokens": 257
+  }
+}

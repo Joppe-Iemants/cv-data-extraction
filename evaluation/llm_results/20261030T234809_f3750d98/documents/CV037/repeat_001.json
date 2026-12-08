@@ -1,0 +1,28 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261030T234809_f3750d98",
+  "document_id": "CV037",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 50,
+    "projects": null,
+    "education": 100,
+    "skills": null,
+    "languages": 50,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction omits key personal details such as birthdate, birthplace, marital status, children, and military service. The location is incorrectly placed, and some details are fragmented or misplaced.",
+    "work_experience": "The extraction merges multiple roles into a single entry, loses the chronological order, and omits several roles and details. Some roles are inaccurately described or combined.",
+    "languages": "The extraction lacks proficiency levels for the languages, which are present in the reference."
+  },
+  "overall_score": 62.5,
+  "metrics": {
+    "judge_seconds": 16.29532560001826,
+    "input_tokens": 2264,
+    "output_tokens": 202
+  }
+}

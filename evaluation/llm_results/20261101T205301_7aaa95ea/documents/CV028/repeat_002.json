@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261101T205301_7aaa95ea",
+  "document_id": "CV028",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 90,
+    "work_experience": 60,
+    "projects": null,
+    "education": 80,
+    "skills": 50,
+    "languages": 100,
+    "certifications": 50,
+    "training": 70
+  },
+  "explanations": {
+    "personal_information": "Full name, email, phone, and location are preserved accurately. However, the 'headline' and 'details' fields in the extraction contain additional information not present in the reference, which slightly reduces the score.",
+    "work_experience": "The extraction omits several key details from the reference, including specific roles, skills, and responsibilities. For example, the 'HYBRID CONTRACT' and 'ERP' details are missing, and many skills are not included.",
+    "education": "The extraction includes the correct institutions, qualifications, and dates, but omits the details provided in the reference. This reduces the score slightly.",
+    "skills": "The extraction includes most of the skills from the reference, but omits proficiency levels and details. Additionally, some skills like 'Windows 7', 'Drupal', etc., are missing.",
+    "certifications": "The extraction includes most of the certifications from the reference, but omits the issuers for several, and some details are missing.",
+    "training": "The extraction includes most of the training details from the reference, but omits the specific details and some training names."
+  },
+  "overall_score": 71.43,
+  "metrics": {
+    "judge_seconds": 28.641098099993542,
+    "input_tokens": 2701,
+    "output_tokens": 362
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV028",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 85,
+    "projects": null,
+    "education": 60,
+    "skills": 60,
+    "languages": 100,
+    "certifications": 50,
+    "training": 50
+  },
+  "explanations": {
+    "work_experience": "The extraction omits the 'HYBRID CONTRACT' detail from the first job, which is a key part of the reference. Some skills are missing, and the structure of the entries is altered, which may affect usability.",
+    "education": "The extraction combines the qualification and institution into a single field, which is not present in the reference. This makes the information less clear and usable.",
+    "skills": "The extraction omits several skills from the reference, including 'Windows 7', 'Windows 8', 'Windows 10', 'Windows 11', 'Fedora', 'Google Workspace', 'Drupal', 'PHP', 'XSL', and 'XML'.",
+    "certifications": "The extraction omits the issuer for most certifications, which is a key detail in the reference. The 'Online Teaching Certificate' is also incorrectly formatted.",
+    "training": "The extraction omits the provider for both training entries, which is a key detail in the reference. The format is also altered, making the information less clear."
+  },
+  "overall_score": 72.14,
+  "metrics": {
+    "judge_seconds": 30.076677099976223,
+    "input_tokens": 2706,
+    "output_tokens": 376
+  }
+}

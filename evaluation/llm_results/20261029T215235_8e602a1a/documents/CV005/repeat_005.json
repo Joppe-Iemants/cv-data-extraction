@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV005",
+  "repetition": 5,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 50,
+    "projects": 75,
+    "education": 100,
+    "skills": 0,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction omits the 'details' field from the reference, which contains important information about the candidate's status and academic background. The 'weblinks' field has incorrect platform labels and includes an extra 'website' link not present in the reference.",
+    "work_experience": "The extraction adds numerous skills not present in the reference, such as 'Mongo', 'Bootstrap', 'Fontawesome', 'Mocha', 'Sourcetree', 'Travis', 'Webstorm', and 'Terminal'. These additions are unsupported and distort the original data.",
+    "projects": "The extraction correctly preserves the 'Master Project - PrIMA' with accurate details and skills. However, it adds an unsupported 'Master Thesis' project not present in the reference.",
+    "skills": "The extraction includes unsupported skills and adds new skills not present in the reference. It also fails to preserve the original skill names and structure."
+  },
+  "overall_score": 55,
+  "metrics": {
+    "judge_seconds": 24.39770100003807,
+    "input_tokens": 2689,
+    "output_tokens": 303
+  }
+}

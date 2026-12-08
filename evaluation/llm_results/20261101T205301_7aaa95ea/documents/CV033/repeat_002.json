@@ -1,0 +1,28 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261101T205301_7aaa95ea",
+  "document_id": "CV033",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 85,
+    "projects": 95,
+    "education": 100,
+    "skills": 70,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "work_experience": "The extraction correctly captures most of the work experience, but there are discrepancies in employer names (e.g., 'ONQE India private Limited' instead of 'ONGC India private Limited'), which may mislead about the actual employers.",
+    "projects": "The extraction accurately preserves the project details, including names, dates, and descriptions. Minor formatting differences (e.g., 'SSP pause logic' instead of 'SSD pause logic') do not affect the meaning.",
+    "skills": "The extraction includes most of the referenced skills, but it adds unsupported skills like 'Mulesoft', 'UAT', 'Leadership', and 'Training', which were not in the reference."
+  },
+  "overall_score": 90,
+  "metrics": {
+    "judge_seconds": 21.378582199977245,
+    "input_tokens": 2250,
+    "output_tokens": 265
+  }
+}

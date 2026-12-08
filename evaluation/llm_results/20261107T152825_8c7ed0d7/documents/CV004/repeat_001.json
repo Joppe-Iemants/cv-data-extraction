@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV004",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 80,
+    "work_experience": 85,
+    "projects": 0,
+    "education": 85,
+    "skills": 80,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Full name is slightly different (Küster vs. Kuster), and weblinks have incorrect URLs. Details are missing from the extraction.",
+    "work_experience": "Most work experience entries are preserved, but some details are missing or slightly altered, and some employer names have typos.",
+    "projects": "The reference contains project information, but the extraction is empty, indicating a complete omission.",
+    "education": "Most education entries are preserved, but some details are slightly altered, and one institution is incorrectly named as 'PriMA University of Bremen'.",
+    "skills": "Most skills are preserved, but some have typos (e.g., 'Mongodhb'), and proficiency levels are missing."
+  },
+  "overall_score": 66,
+  "metrics": {
+    "judge_seconds": 20.11354560003383,
+    "input_tokens": 2276,
+    "output_tokens": 253
+  }
+}

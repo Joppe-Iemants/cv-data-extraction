@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV019",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 30,
+    "work_experience": 30,
+    "projects": 60,
+    "education": 70,
+    "skills": 50,
+    "languages": 0,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction incorrectly maps 'weblinks' and 'phones' fields, omits 'location' and 'headline', and includes unsupported content like '@ rendercv.com' and 'ff rendercv'.",
+    "work_experience": "The extraction contains significant errors, including incorrect dates, locations, and employer names. Many details are misplaced or omitted, and some entries are duplicated.",
+    "projects": "The extraction preserves most project names and details but omits the 'skills' field for both projects. The 'NeuralPrune' project's 'ImageNet' skill is missing.",
+    "education": "The extraction correctly maps most education details, but the 'dates' for Princeton University are incorrectly ordered and the 'location' for Boğaziçi University is missing.",
+    "skills": "The extraction reorganizes skills into categories but omits the 'proficiency' field and loses some specific skills like 'multi-agent RL'.",
+    "languages": "The extraction includes languages but omits the 'proficiency' field and includes empty 'details' fields, making the information unusable."
+  },
+  "overall_score": 40,
+  "metrics": {
+    "judge_seconds": 28.672751700039953,
+    "input_tokens": 3195,
+    "output_tokens": 339
+  }
+}

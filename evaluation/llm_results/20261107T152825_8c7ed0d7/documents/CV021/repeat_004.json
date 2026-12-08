@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV021",
+  "repetition": 4,
+  "category_scores": {
+    "personal_information": 30,
+    "work_experience": 85,
+    "projects": 60,
+    "education": 95,
+    "skills": 50,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction contains significant errors and omissions. Emails are missing, phone numbers are absent, and weblinks are malformed or incorrectly attributed. The location is slightly altered, and the 'details' field includes irrelevant text.",
+    "work_experience": "Most work experience details are preserved accurately, but the extraction omits 'dates' and 'client' fields, and some details are slightly rephrased or truncated. The 'skills' section is missing in the extraction.",
+    "projects": "The extraction omits 'dates' and 'skills' for some projects, and the project names are slightly altered. The 'FlashIinfer' project is misspelled, and the 'skills' field is missing in the extraction.",
+    "education": "The education details are preserved accurately, with minor formatting differences. The 'duration' field is added in the extraction, which is not present in the reference, but this is a minor addition.",
+    "skills": "The extraction reorganizes the skills into categories, which is acceptable, but it omits the original 'name' field and adds new categories like 'Languages' and 'Infrastructure' that are not in the reference."
+  },
+  "overall_score": 64,
+  "metrics": {
+    "judge_seconds": 27.42548390000593,
+    "input_tokens": 2479,
+    "output_tokens": 346
+  }
+}

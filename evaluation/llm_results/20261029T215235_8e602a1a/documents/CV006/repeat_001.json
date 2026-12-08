@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV006",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 50,
+    "projects": 50,
+    "education": 50,
+    "skills": 50,
+    "languages": 0,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction includes most personal details but significantly alters the 'details' field, which contains important professional background information. The original details were condensed and fragmented, but the extraction introduces new content and restructures the information in a way that changes its meaning.",
+    "work_experience": "The extraction includes most of the work experience details but adds new skills not present in the reference. It also restructures the information, adding fields like 'client' and 'location' that were not in the reference, which may distort the original intent.",
+    "projects": "The extraction includes the 'Master Project - PrIMA' but introduces a new 'Master Thesis' project that was not in the reference. It also adds skills not present in the reference, which may misrepresent the original information.",
+    "education": "The extraction includes most educational details but restructures and reclassifies some information, such as adding 'Fullstack Javascript Engineer' as an education qualification, which is not accurate. It also adds new details not present in the reference.",
+    "skills": "The extraction includes most skills but adds 'proficiency' and 'details' fields that were not in the reference. It also restructures the skill list, which may misrepresent the original intent.",
+    "languages": "The reference contains no language information, but the extraction adds 'English' as a language, which is an unsupported addition."
+  },
+  "overall_score": 41.67,
+  "metrics": {
+    "judge_seconds": 32.76559799996903,
+    "input_tokens": 3064,
+    "output_tokens": 399
+  }
+}

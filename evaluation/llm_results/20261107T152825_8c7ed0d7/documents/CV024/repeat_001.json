@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV024",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 95,
+    "projects": 60,
+    "education": 100,
+    "skills": 70,
+    "languages": 50,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Emails are missing, and weblinks are misrepresented or incomplete. The extraction omits the 'headline' and 'phones' fields, and the 'location' is missing a comma.",
+    "work_experience": "Most work experience details are preserved accurately, but the 'dates' and 'client' fields are missing in the extraction, which slightly reduces the completeness.",
+    "projects": "The 'dates' field is missing in the extraction, and the 'skills' field is not preserved. Some details are misplaced or omitted.",
+    "skills": "The extraction groups skills into categories, which is a valid approach, but the original skill names are not preserved directly, and some details are omitted.",
+    "languages": "The extraction includes proficiency details, but the original 'languages' category is missing, and the structure is different."
+  },
+  "overall_score": 70.83,
+  "metrics": {
+    "judge_seconds": 24.31302110000979,
+    "input_tokens": 2730,
+    "output_tokens": 296
+  }
+}

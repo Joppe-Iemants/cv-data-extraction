@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261102T093112_9fe8ecbf",
+  "document_id": "CV029",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 85,
+    "work_experience": 70,
+    "projects": null,
+    "education": 100,
+    "skills": 60,
+    "languages": 80,
+    "certifications": 60,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Full name, email, phone, and weblink are preserved accurately. The headline is expanded in the extraction, which is acceptable. However, the 'location' field is missing in the extraction, and the 'details' field is added with 'Conversant in Spanish' which is not in the reference.",
+    "work_experience": "The extraction includes most of the key details from the reference, but some specific metrics and achievements are omitted or paraphrased in a way that loses precision. For example, the 29% reduction in vulnerabilities and 45% increase in staff awareness are not explicitly mentioned.",
+    "skills": "The extraction groups and paraphrases skills, which is acceptable, but it omits specific tools and technologies listed in the reference. For example, 'Palo Alto', 'pfSense', and 'Fortinet' are not explicitly mentioned.",
+    "languages": "The Spanish proficiency is preserved, but the 'proficiency' field is missing in the extraction, and the 'details' field is added with 'Conversant' which is not in the reference.",
+    "certifications": "The extraction includes the names of the certifications but omits the issuer and date. Additionally, the 'details' field for the GIAC certification includes exam scores not present in the reference."
+  },
+  "overall_score": 75.83,
+  "metrics": {
+    "judge_seconds": 31.14899959997274,
+    "input_tokens": 2582,
+    "output_tokens": 388
+  }
+}

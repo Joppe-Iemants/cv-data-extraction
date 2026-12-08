@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV038",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 30,
+    "work_experience": 80,
+    "projects": null,
+    "education": 30,
+    "skills": null,
+    "languages": null,
+    "certifications": 50,
+    "training": 0
+  },
+  "explanations": {
+    "personal_information": "The full name is partially incorrect (missing 'T' in 'Quintous'), and all other personal details are missing from the extraction.",
+    "work_experience": "Most work experience entries are preserved, but some entries are merged or omitted, and the extraction lacks details like 'client' and 'skills' fields.",
+    "education": "The extraction includes many incorrect or fabricated entries, and the original education details are mostly missing.",
+    "certifications": "Only two out of five certifications are preserved, and the rest are either missing or incorrectly formatted.",
+    "training": "The training section is completely missing from the extraction."
+  },
+  "overall_score": 38,
+  "metrics": {
+    "judge_seconds": 20.264413799974136,
+    "input_tokens": 3437,
+    "output_tokens": 233
+  }
+}

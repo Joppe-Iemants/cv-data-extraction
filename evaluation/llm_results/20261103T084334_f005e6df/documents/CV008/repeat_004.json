@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV008",
+  "repetition": 4,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 50,
+    "projects": null,
+    "education": 100,
+    "skills": 50,
+    "languages": null,
+    "certifications": 50,
+    "training": 0
+  },
+  "explanations": {
+    "work_experience": "The extraction omits most of the detailed descriptions, technologies, and achievements from the reference, retaining only minimal information about roles, employers, and dates.",
+    "skills": "The extraction reformats the skill data into a proficiency structure but omits the 'details' field from the reference, losing the years of experience information.",
+    "certifications": "The extraction adds unsupported content (e.g., 'details' about the certifications) and omits the 'date' field from some entries, which were present in the reference.",
+    "training": "The extraction is empty, while the reference contains multiple training entries with details."
+  },
+  "overall_score": 58.33,
+  "metrics": {
+    "judge_seconds": 25.24234090000391,
+    "input_tokens": 4103,
+    "output_tokens": 279
+  }
+}

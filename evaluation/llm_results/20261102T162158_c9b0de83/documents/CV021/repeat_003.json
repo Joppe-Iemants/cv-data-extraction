@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261102T162158_c9b0de83",
+  "document_id": "CV021",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 85,
+    "work_experience": 100,
+    "projects": 95,
+    "education": 95,
+    "skills": 50,
+    "languages": 50,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Full name, email, and location are preserved. Weblinks are correctly mapped, but the 'platform' field in the extraction has lowercase values instead of the original capitalized ones, which is a minor inconsistency.",
+    "projects": "All project names, dates, and details are preserved. The 'skills' field in the extraction is empty, but the reference also does not include specific skills for projects, so this is not an omission.",
+    "education": "All education details are preserved. The 'duration' field is added in the extraction, which is not in the reference, but it is a derived value and not an unsupported addition.",
+    "skills": "The extraction includes all skill names from the reference, but the 'proficiency' and 'details' fields are missing, which are not present in the reference. This reduces the usability of the skill data.",
+    "languages": "The reference has no language information, but the extraction includes 'English' with no proficiency details, which is an unsupported addition."
+  },
+  "overall_score": 79.17,
+  "metrics": {
+    "judge_seconds": 27.35443419998046,
+    "input_tokens": 2865,
+    "output_tokens": 335
+  }
+}

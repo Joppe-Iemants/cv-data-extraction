@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261102T093112_9fe8ecbf",
+  "document_id": "CV034",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 85,
+    "work_experience": 95,
+    "projects": null,
+    "education": 100,
+    "skills": 50,
+    "languages": null,
+    "certifications": 80,
+    "training": 90
+  },
+  "explanations": {
+    "personal_information": "Full name and location are preserved accurately. Headline is slightly altered with a period at the end, but this is a minor formatting difference. Emails are preserved. Phones, weblinks, and details are missing from the extraction.",
+    "work_experience": "All key details from the reference are preserved in the extraction, including employer, role, dates, location, and details. The extraction adds a 'skills' field, which is not present in the reference, but this is not a material distortion.",
+    "skills": "The extraction includes all the skill names from the reference, but they are formatted differently with added 'proficiency' and 'details' fields that are not present in the reference. This changes the structure and meaning of the data.",
+    "certifications": "The extraction includes most of the certifications from the reference, but it omits the 'Admitted to practice' entry and the 'Licensed to practice' entry. The 'Certificate in corporate internal investigations' is renamed to 'Corporate Internal Investigations' in the extraction, which is a minor distortion.",
+    "training": "The extraction includes all the training entries from the reference, but the 'White Collar Crime Institute program' is renamed to 'White Collar Crime Institute' in the extraction, which is a minor distortion."
+  },
+  "overall_score": 83.33,
+  "metrics": {
+    "judge_seconds": 30.405148799996823,
+    "input_tokens": 2434,
+    "output_tokens": 385
+  }
+}

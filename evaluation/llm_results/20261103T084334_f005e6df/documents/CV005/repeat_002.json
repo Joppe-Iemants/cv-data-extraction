@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV005",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 70,
+    "work_experience": 60,
+    "projects": 60,
+    "education": 80,
+    "skills": 50,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Full name and headline are preserved, but the extraction adds an unsupported detail about resume templates. Email and phone are correct. Weblinks are present but with platform names in lowercase, which is a minor issue. Location is correct.",
+    "work_experience": "Most job roles and employers are preserved, but the extraction adds skills not present in the reference. Some details are duplicated or rephrased, and the dates for the Getoq Consulting role are incorrectly set to end in Nov. 2011.",
+    "projects": "The Master Project - PrIMA is preserved, but the extraction adds two new projects (Master Thesis and Semester Abroad) that are not in the reference. Skills are reduced, and some details are rephrased.",
+    "education": "The M.Sc. Digital Media and Semester Abroad are preserved. The dates and details are mostly correct. The Master Thesis is not in the reference, but it is a detail from the work experience.",
+    "skills": "The extraction includes many skills not present in the reference, and the skills from the reference are not preserved. The extraction adds proficiency and details fields that are not in the reference."
+  },
+  "overall_score": 64,
+  "metrics": {
+    "judge_seconds": 27.012565599987283,
+    "input_tokens": 2772,
+    "output_tokens": 347
+  }
+}

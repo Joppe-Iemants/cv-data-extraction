@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261102T162158_c9b0de83",
+  "document_id": "CV006",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 90,
+    "work_experience": 60,
+    "projects": 0,
+    "education": 85,
+    "skills": 30,
+    "languages": null,
+    "certifications": null,
+    "training": 80
+  },
+  "explanations": {
+    "personal_information": "All key personal information is preserved, but the extraction includes a merged details field that combines multiple pieces of information, which may reduce clarity.",
+    "work_experience": "The extraction omits key skills for most entries and includes incorrect or missing details, such as the 'client' field and 'location' field, which were not present in the reference.",
+    "projects": "The reference contains project information, but the extraction is empty, indicating a complete omission of this category.",
+    "education": "Most educational details are preserved, but the extraction includes an additional 'Master Project - PrIMA' as an education entry, which was a project in the reference, not an education.",
+    "skills": "The extraction includes many unsupported and irrelevant skills not present in the reference, and omits key skills like 'Java', 'Flex', 'Camunda', and 'BPMN.IO'.",
+    "training": "The training entry is preserved, but the extraction adds a 'provider' field that was not in the reference, which may slightly distort the original information."
+  },
+  "overall_score": 57.5,
+  "metrics": {
+    "judge_seconds": 27.595667199988384,
+    "input_tokens": 3101,
+    "output_tokens": 334
+  }
+}

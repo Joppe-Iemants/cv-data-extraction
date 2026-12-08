@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV008",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 95,
+    "projects": null,
+    "education": 100,
+    "skills": 90,
+    "languages": null,
+    "certifications": 85,
+    "training": 80
+  },
+  "explanations": {
+    "work_experience": "The extraction omits some specific technologies and achievements from the reference, such as 'HTML5/CSS3/Bootstrap3' being split into separate skills, and some achievements like 'Introduction of a complete and reliable centralized logging solution' are not fully captured.",
+    "skills": "The extraction reorganizes some skills into proficiency objects and combines 'Html' and 'CSS' into 'Html/CSS', which is a valid paraphrase. However, some skills like 'nxLog + rsyslog + graylog' are not fully captured, and 'python-ldap' is missing.",
+    "certifications": "The extraction adds some unsupported details, such as 'to prove abilities in Linux administration' and 'Intense course about the ETL technologies and the use of IBM DataStage', which are not present in the reference. Some entries are also split or rephrased.",
+    "training": "The extraction omits several training details from the reference, including the 'Jump Start Program' and 'Online Classes' details, and some entries are rephrased or split."
+  },
+  "overall_score": 91.67,
+  "metrics": {
+    "judge_seconds": 36.915963599982206,
+    "input_tokens": 4533,
+    "output_tokens": 393
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV018",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 0,
+    "projects": 0,
+    "education": 85,
+    "skills": 50,
+    "languages": 100,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "work_experience": "The extraction is empty, while the reference contains multiple work experience entries.",
+    "projects": "The extraction is empty, while the reference contains multiple project entries.",
+    "education": "The extraction includes most of the education details, but the GPA and location are merged into the qualification field, which slightly changes the structure and may reduce clarity.",
+    "skills": "The extraction groups skills into categories, which is a valid approach, but it omits some specific tools like 'Jekyll' and 'SQL' from the details, and the structure is not fully aligned with the reference."
+  },
+  "overall_score": 55.83,
+  "metrics": {
+    "judge_seconds": 18.93662559997756,
+    "input_tokens": 1807,
+    "output_tokens": 251
+  }
+}

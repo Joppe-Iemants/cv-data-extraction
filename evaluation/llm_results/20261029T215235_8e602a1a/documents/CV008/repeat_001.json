@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV008",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 50,
+    "projects": null,
+    "education": 0,
+    "skills": 50,
+    "languages": null,
+    "certifications": 50,
+    "training": 50
+  },
+  "explanations": {
+    "work_experience": "The extraction omits key details about the roles and responsibilities, merges multiple roles under the same employer, and incorrectly categorizes some roles as 'Systems Analyst' instead of 'DevOps/FullStack developer'. The skills section is also significantly altered and lacks specific technologies mentioned in the reference.",
+    "education": "The extraction completely misrepresents the education section, placing content from work experience into education and omitting all actual educational details.",
+    "skills": "The extraction significantly alters the skill list, combining and misrepresenting many technologies. It also introduces a new category 'DevOps Engineer' that is not present in the reference.",
+    "certifications": "The extraction adds unsupported certifications like 'IBM InfoSphere Advanced DataStage Essentials' and 'NOVELL eDirectory' that are not in the reference, while also misrepresenting the 'LPIC 1 - Linux administrator' certification.",
+    "training": "The extraction adds unsupported training details and misrepresents the 'Jump Start Program' by attributing it to 'Online Classes' and altering the content."
+  },
+  "overall_score": 50,
+  "metrics": {
+    "judge_seconds": 34.80222710000817,
+    "input_tokens": 4733,
+    "output_tokens": 361
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261101T205301_7aaa95ea",
+  "document_id": "CV021",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 85,
+    "work_experience": 100,
+    "projects": 95,
+    "education": 95,
+    "skills": 50,
+    "languages": 50,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Full name, email, and location are preserved. Weblinks are present but some URLs are duplicated and platform names are lowercase instead of capitalized. The 'headline' field is added in the extraction but not in the reference, which is a minor addition.",
+    "projects": "All project names, dates, and details are preserved. Skills are missing in the extraction, which is a minor omission.",
+    "education": "All education details are preserved. The 'Fullbright Scholarship' is misspelled as 'Fullbright Scholarship' in the extraction, which is a minor error.",
+    "skills": "The extraction lacks proficiency levels and details for all skills, which is a major omission.",
+    "languages": "The reference has no language information, but the extraction adds 'English' with no proficiency, which is an unsupported addition."
+  },
+  "overall_score": 79.17,
+  "metrics": {
+    "judge_seconds": 24.55345180002041,
+    "input_tokens": 2865,
+    "output_tokens": 298
+  }
+}

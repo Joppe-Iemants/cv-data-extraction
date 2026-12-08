@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261030T234809_f3750d98",
+  "document_id": "CV008",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 50,
+    "projects": null,
+    "education": 100,
+    "skills": 50,
+    "languages": null,
+    "certifications": 50,
+    "training": 0
+  },
+  "explanations": {
+    "work_experience": "The extraction omits key technologies and achievements from the reference, such as specific tools like 'MicroFocus role solution', 'cloudstack', 'nxLog + rsyslog + graylog', 'Shibboleth', 'SLES11', 'gcov', and 'jqPlot / jQuery'. It also misrepresents some technologies (e.g., 'Html/CSS' instead of 'HTML5/CSS3/Bootstrap3') and lacks detailed achievements.",
+    "skills": "The extraction misrepresents some technologies (e.g., 'Html/CSS' instead of 'HTML5/CSS3/Bootstrap3') and omits key technologies like 'MicroFocus', 'cloudstack', 'nxLog + rsyslog + graylog', 'Shibboleth', 'SLES11', 'gcov', and 'jqPlot / jQuery'. It also includes unsupported additions like 'bars' and 'value' fields.",
+    "certifications": "The extraction adds unsupported details like 'date' and 'details' fields, and includes an additional certification ('Jump Start Program') not present in the reference.",
+    "training": "The extraction contains no data for the 'training' category, while the reference contains multiple training entries."
+  },
+  "overall_score": 58.33,
+  "metrics": {
+    "judge_seconds": 35.51184650004143,
+    "input_tokens": 4429,
+    "output_tokens": 387
+  }
+}

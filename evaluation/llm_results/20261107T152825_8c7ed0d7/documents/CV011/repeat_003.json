@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV011",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 80,
+    "work_experience": null,
+    "projects": 0,
+    "education": 0,
+    "skills": 50,
+    "languages": 100,
+    "certifications": 0,
+    "training": 0
+  },
+  "explanations": {
+    "personal_information": "Most personal information is preserved, but the 'weblinks' platform fields are missing in the extraction, and the 'details' field in the extraction omits the birthdate.",
+    "projects": "The extraction is empty, while the reference contains detailed project information.",
+    "education": "The extraction is empty, while the reference contains detailed educational information.",
+    "skills": "Some skills are preserved, but many are misrepresented or omitted, and the structure is inconsistent with the reference.",
+    "certifications": "The extraction is empty, while the reference contains detailed certification information.",
+    "training": "The extraction is empty, while the reference contains detailed training information."
+  },
+  "overall_score": 32.86,
+  "metrics": {
+    "judge_seconds": 20.92863879998913,
+    "input_tokens": 2073,
+    "output_tokens": 266
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV032",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 70,
+    "work_experience": 95,
+    "projects": null,
+    "education": 90,
+    "skills": 95,
+    "languages": null,
+    "certifications": 95,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The full name is correctly capitalized, but the email has an extra space before 'williams'. The location is missing the apartment number and street, and the 'details' field is empty in the extraction.",
+    "work_experience": "The extraction preserves most of the details from the reference, with minor formatting differences. The only notable issue is the addition of 'e ' at the beginning of each detail line, which is not present in the reference.",
+    "education": "The extraction includes all the relevant details from the reference, including the GPA, graduation dates, and honors. However, the 'dates' field in the extraction has start and end dates with null values, which is not present in the reference.",
+    "skills": "The extraction includes most of the skills from the reference, with some reorganization and grouping into categories. The only notable issue is the addition of proficiency levels, which are not present in the reference.",
+    "certifications": "The extraction includes all the certifications from the reference, with minor formatting differences. The only notable issue is the use of '(ISC)?' instead of '(ISC)2' for the CISSP certification."
+  },
+  "overall_score": 89,
+  "metrics": {
+    "judge_seconds": 39.52911000000313,
+    "input_tokens": 7871,
+    "output_tokens": 341
+  }
+}

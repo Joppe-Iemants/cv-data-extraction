@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV026",
+  "repetition": 5,
+  "category_scores": {
+    "personal_information": 70,
+    "work_experience": 85,
+    "projects": null,
+    "education": 90,
+    "skills": 60,
+    "languages": null,
+    "certifications": 80,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Full name and location are preserved, but emails and phones are missing from the extraction. The 'weblinks' field contains an unsupported addition.",
+    "work_experience": "Most details and skills are preserved, but some details are misplaced (e.g., skills are listed in the extraction as separate entries rather than being part of the job descriptions). Some job titles and locations are slightly rephrased, which is acceptable.",
+    "education": "All education entries are preserved, though the 'end' date is missing for some, and 'start' dates are added where they were not in the reference.",
+    "skills": "Many skills are present, but the extraction lacks proficiency levels and details, which were included in the reference. Some skills are rephrased or omitted.",
+    "certifications": "Most certifications are preserved, but the issuer for 'Top Secret (SCI)' is missing in the extraction, and some details are omitted."
+  },
+  "overall_score": 77,
+  "metrics": {
+    "judge_seconds": 24.86504559998866,
+    "input_tokens": 3273,
+    "output_tokens": 298
+  }
+}

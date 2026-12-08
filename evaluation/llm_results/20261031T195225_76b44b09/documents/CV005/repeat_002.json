@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261031T195225_76b44b09",
+  "document_id": "CV005",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 85,
+    "projects": 0,
+    "education": 80,
+    "skills": 30,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The headline in the extraction combines location with the headline, which changes its meaning. The weblinks section is incomplete, missing the Twitter and GitHub links. The details section contains a fabricated statement about resume templates.",
+    "work_experience": "Most work experience entries are preserved accurately, but the extraction for We4IT GmbH Bremen has an empty skills array, and some details are slightly rephrased or omitted.",
+    "projects": "The extraction for the 'projects' category is completely empty, while the reference contains a project entry.",
+    "education": "The extraction includes most educational details, but the 'Master Project - PrIMA' is incorrectly placed under 'institution' and lacks the correct qualification context.",
+    "skills": "The extraction contains many unsupported additions and rephrased entries. The original skills are not preserved accurately, and many new, irrelevant skills are added."
+  },
+  "overall_score": 49,
+  "metrics": {
+    "judge_seconds": 22.920641000033356,
+    "input_tokens": 2552,
+    "output_tokens": 286
+  }
+}

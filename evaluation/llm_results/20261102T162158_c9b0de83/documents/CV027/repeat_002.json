@@ -1,0 +1,28 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261102T162158_c9b0de83",
+  "document_id": "CV027",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 85,
+    "projects": null,
+    "education": 100,
+    "skills": 50,
+    "languages": 100,
+    "certifications": 50,
+    "training": null
+  },
+  "explanations": {
+    "work_experience": "The extraction includes most of the details from the reference, but some key information like the client names for Cognizant and Infosys is missing, and the skills section is significantly expanded with unsupported additions.",
+    "skills": "The extraction reorganizes and expands the skills section with unsupported additions, and some original skills are missing or misclassified.",
+    "certifications": "The extraction includes all certification names but omits the issuer and date information, which are present in the reference."
+  },
+  "overall_score": 80.83,
+  "metrics": {
+    "judge_seconds": 22.744197400053963,
+    "input_tokens": 2384,
+    "output_tokens": 279
+  }
+}

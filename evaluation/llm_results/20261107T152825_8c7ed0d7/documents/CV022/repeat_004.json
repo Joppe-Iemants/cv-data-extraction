@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV022",
+  "repetition": 4,
+  "category_scores": {
+    "personal_information": 60,
+    "work_experience": 85,
+    "projects": 90,
+    "education": 95,
+    "skills": 50,
+    "languages": 0,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction correctly preserves full name and email, but omits location and weblinks. The weblinks include incorrect platform names and duplicate URLs, which reduces accuracy.",
+    "work_experience": "The extraction preserves most details from the reference, but omits dates and client information. Some details are slightly rephrased, which is acceptable, but the omission of dates is a notable issue.",
+    "projects": "The extraction preserves most project details and skills, but the 'duration' field is added in the extraction which is not present in the reference. This is a minor issue.",
+    "education": "The extraction preserves all key details from the reference, including institution, qualification, dates, and details. The only minor issue is the addition of 'duration' in the extraction, which is not in the reference.",
+    "skills": "The extraction includes all skill names from the reference, but omits proficiency and details. This significantly reduces the usefulness of the skill information.",
+    "languages": "The extraction includes languages that are not in the reference, and the reference explicitly states 'languages': null. This is a major issue."
+  },
+  "overall_score": 63.33,
+  "metrics": {
+    "judge_seconds": 27.3829856000375,
+    "input_tokens": 2876,
+    "output_tokens": 350
+  }
+}

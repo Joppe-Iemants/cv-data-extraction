@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261031T195225_76b44b09",
+  "document_id": "CV007",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 80,
+    "work_experience": 90,
+    "projects": 0,
+    "education": 85,
+    "skills": 50,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The full name, emails, phones, location, and weblinks are preserved accurately. However, the 'details' field in the extraction contains additional information not present in the reference, which is an unsupported addition.",
+    "work_experience": "Most work experience details are preserved accurately. The only issue is that the 'skills' field for the second job is missing, and some dates have formatting inconsistencies.",
+    "projects": "The extraction for the 'projects' category is completely empty, while the reference contains a project entry. This is a significant omission.",
+    "education": "Most educational details are preserved accurately. However, the 'Master Project - PrIMA' is incorrectly placed in the education section instead of the projects section, which changes its meaning.",
+    "skills": "The extraction contains many skills, but the proficiency values are incorrectly set to 5.0 with a maximum of 5.0, which is not consistent with the reference. Additionally, the 'Software Development', 'Consulting', and 'Project Management' entries are missing from the extraction."
+  },
+  "overall_score": 61,
+  "metrics": {
+    "judge_seconds": 25.612106800021138,
+    "input_tokens": 2535,
+    "output_tokens": 322
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV027",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 100,
+    "projects": null,
+    "education": 90,
+    "skills": 50,
+    "languages": 100,
+    "certifications": 50,
+    "training": null
+  },
+  "explanations": {
+    "education": "The extraction combines the year and percentage into the qualification field, which is acceptable, but the 'dates' field is missing, which could be considered a minor omission.",
+    "skills": "The extraction merges multiple skills into a single field and omits proficiency levels, which significantly reduces usability.",
+    "certifications": "The extraction omits issuer and date information, which are important details for certifications."
+  },
+  "overall_score": 81.67,
+  "metrics": {
+    "judge_seconds": 17.964385100000072,
+    "input_tokens": 2374,
+    "output_tokens": 219
+  }
+}

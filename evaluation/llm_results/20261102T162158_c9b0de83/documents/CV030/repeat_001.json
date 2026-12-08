@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261102T162158_c9b0de83",
+  "document_id": "CV030",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 85,
+    "projects": null,
+    "education": 0,
+    "skills": 70,
+    "languages": 50,
+    "certifications": 75,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The full name is capitalized differently, the email is incorrect, and the location is formatted differently with an extra 'A.' prefix.",
+    "work_experience": "Most work experience details are preserved, but some details are slightly rephrased or restructured, and the 'weblinks' and 'details' fields are missing in the extraction.",
+    "education": "The education section in the extraction contains details from the work experience section, which is a major error and omits the actual education information.",
+    "skills": "Most skills are preserved, but some are rephrased or restructured, and a few are missing or have incorrect names.",
+    "languages": "The extraction omits several languages and incorrectly formats the proficiency information.",
+    "certifications": "Most certifications are preserved, but one certification name is slightly rephrased, and the issuer for one certification is slightly incorrect."
+  },
+  "overall_score": 55,
+  "metrics": {
+    "judge_seconds": 23.699778400012292,
+    "input_tokens": 2436,
+    "output_tokens": 299
+  }
+}

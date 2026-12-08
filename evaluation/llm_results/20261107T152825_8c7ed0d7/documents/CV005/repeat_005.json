@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV005",
+  "repetition": 5,
+  "category_scores": {
+    "personal_information": 60,
+    "work_experience": 85,
+    "projects": 70,
+    "education": 100,
+    "skills": 50,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The full name is correctly preserved but in a different format. The headline is missing. The phone number has a typo (XX vs Xx). Weblinks are missing platform information. Details are missing.",
+    "work_experience": "Most work experience entries are preserved accurately. However, some entries have incorrect employer names (e.g., 'e4!T GmbH' vs 'We4IT GmbH'), and some details are missing or misaligned.",
+    "projects": "The 'Master Project - PrIMA' is preserved accurately. However, the 'Master Thesis' is added as a new project, which was not in the reference. Some details are slightly altered.",
+    "skills": "The extraction includes only the skill names from the reference, but the proficiency and details fields are missing, which are important for a complete skill representation."
+  },
+  "overall_score": 73,
+  "metrics": {
+    "judge_seconds": 23.032273899996653,
+    "input_tokens": 2442,
+    "output_tokens": 287
+  }
+}

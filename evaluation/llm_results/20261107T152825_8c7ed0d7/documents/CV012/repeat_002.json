@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV012",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 0,
+    "projects": null,
+    "education": 50,
+    "skills": 50,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Full name is incorrect (Debarghya Das vs Jebaresnya Das), and some email addresses are altered or missing. Weblinks are present but formatted differently, and the location is added without being in the reference.",
+    "work_experience": "The extraction is completely empty, missing all work experience details from the reference.",
+    "education": "Some educational details are preserved, but the formatting and structure differ significantly. For example, the dates and details are misplaced, and some information like 'Magna Cum Laude' and GPA is altered or missing.",
+    "skills": "Most skills are preserved, but some entries have incorrect formatting (e.g., 'ATEX' instead of 'LATEX'), and the proficiency details are not fully preserved."
+  },
+  "overall_score": 37.5,
+  "metrics": {
+    "judge_seconds": 20.744780000008177,
+    "input_tokens": 2757,
+    "output_tokens": 250
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV001",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 90,
+    "work_experience": 100,
+    "projects": 85,
+    "education": 0,
+    "skills": 70,
+    "languages": 95,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Most information is preserved accurately, but the 'details' field in the extraction is empty while the reference contains data.",
+    "projects": "The 'dates' field in the extraction has an incorrect format for the second project, and the 'role' and 'client' fields are missing, which were not present in the reference.",
+    "education": "The extraction is completely empty while the reference contains multiple education entries.",
+    "skills": "The extraction includes proficiency levels for some skills, but the original skill names are altered or misrepresented (e.g., 'C++' is linked to 'Embedded Systems').",
+    "languages": "The proficiency values are correctly converted to numeric format, though 'German' has an extra space in its proficiency value."
+  },
+  "overall_score": 73.33,
+  "metrics": {
+    "judge_seconds": 20.43988979997812,
+    "input_tokens": 1664,
+    "output_tokens": 276
+  }
+}

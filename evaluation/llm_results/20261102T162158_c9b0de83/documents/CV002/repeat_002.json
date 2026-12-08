@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261102T162158_c9b0de83",
+  "document_id": "CV002",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 80,
+    "work_experience": 90,
+    "projects": null,
+    "education": 100,
+    "skills": 50,
+    "languages": null,
+    "certifications": null,
+    "training": 95
+  },
+  "explanations": {
+    "personal_information": "The extraction includes all key personal details from the reference, but the phone number is slightly altered (missing some digits), and the weblink platform for GitHub is correctly labeled but the other weblink is labeled as 'website' instead of 'portfolio' or similar.",
+    "work_experience": "The extraction preserves most of the work experience details, but the 'dates' for the Getoq Consulting role have an incorrect format ('end': '11') and the 'skills' field is missing in the extraction.",
+    "skills": "The extraction includes most of the skills from the reference, but it adds unsupported categories like 'Global Game Jam', 'Open Source', and 'Fitness', which were not present in the reference.",
+    "training": "The extraction includes the training details from the reference, but the 'dates' for the Getoq Consulting role have an incorrect format ('end': '11')."
+  },
+  "overall_score": 83,
+  "metrics": {
+    "judge_seconds": 23.95401560002938,
+    "input_tokens": 2492,
+    "output_tokens": 300
+  }
+}

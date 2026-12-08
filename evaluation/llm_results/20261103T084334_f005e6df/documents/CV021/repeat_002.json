@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV021",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 30,
+    "work_experience": 0,
+    "projects": 0,
+    "education": 0,
+    "skills": 0,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction omits emails, phones, and headline, while the weblinks are incorrectly formatted and duplicated, with platform names misaligned.",
+    "work_experience": "The extraction is completely empty, missing all work experience data from the reference.",
+    "projects": "The extraction is completely empty, missing all project data from the reference.",
+    "education": "The extraction is completely empty, missing all education data from the reference.",
+    "skills": "The extraction is completely empty, missing all skills data from the reference."
+  },
+  "overall_score": 6,
+  "metrics": {
+    "judge_seconds": 16.3805669999565,
+    "input_tokens": 1561,
+    "output_tokens": 210
+  }
+}

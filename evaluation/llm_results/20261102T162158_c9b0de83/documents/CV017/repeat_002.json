@@ -1,0 +1,33 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261102T162158_c9b0de83",
+  "document_id": "CV017",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 70,
+    "work_experience": 95,
+    "projects": 50,
+    "education": 95,
+    "skills": 50,
+    "languages": 85,
+    "certifications": 50,
+    "training": 50
+  },
+  "explanations": {
+    "personal_information": "Full name is correctly preserved, but the email has a typo (dceetin@ethz.ch vs. dcetin@ethz.ch). The 'weblinks' have some URL and platform mismatches, and the 'details' field includes extra information not in the reference.",
+    "work_experience": "All work experience entries are preserved accurately, with minor differences in formatting and the addition of 'dates' with 'start' and 'end' fields. No material omissions or contradictions.",
+    "projects": "The 'projects' section has significant omissions. The 'details' and 'skills' fields are missing in the extraction, and the 'role' field is misaligned with the reference's 'details' field.",
+    "education": "All education entries are preserved accurately, with minor formatting differences. The 'details' field includes all relevant information from the reference.",
+    "skills": "The 'skills' section is restructured and merged into broader categories, which changes the meaning and omits specific details from the reference.",
+    "languages": "All language entries are preserved, but the 'details' field in the extraction includes additional information not present in the reference.",
+    "certifications": "The 'certifications' section is completely restructured and includes unsupported additions, such as the 'issuer' field, which is not present in the reference.",
+    "training": "The 'training' section is restructured and includes unsupported additions, such as the 'provider' field, which is not present in the reference."
+  },
+  "overall_score": 68.12,
+  "metrics": {
+    "judge_seconds": 34.72725039999932,
+    "input_tokens": 2788,
+    "output_tokens": 449
+  }
+}

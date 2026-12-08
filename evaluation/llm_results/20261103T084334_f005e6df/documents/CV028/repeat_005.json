@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV028",
+  "repetition": 5,
+  "category_scores": {
+    "personal_information": 90,
+    "work_experience": 85,
+    "projects": null,
+    "education": 60,
+    "skills": 80,
+    "languages": 100,
+    "certifications": 50,
+    "training": 70
+  },
+  "explanations": {
+    "personal_information": "Full name and contact details are preserved, but the extraction includes an unsupported 'weblinks' field and a 'details' array with no content, which is not present in the reference.",
+    "work_experience": "Most job details are preserved, but the extraction omits the 'skills' field for some entries and incorrectly places 'HYBRID CONTRACT' as a role instead of a contract type, which may mislead.",
+    "education": "The extraction merges the qualification and institution names into a single field, which is not present in the reference, and omits the 'details' field, leading to loss of clarity.",
+    "skills": "Most skills are preserved, but the extraction omits proficiency levels and details, which are present in the reference, reducing the completeness of the information.",
+    "certifications": "The extraction omits the 'issuer' field for most certifications and incorrectly formats the 'Online Teaching Certificate' by appending the provider to the name, which is not present in the reference.",
+    "training": "The extraction includes training details, but the 'provider' field is not consistently preserved, and the 'dates' field is missing for one entry, reducing the clarity of the information."
+  },
+  "overall_score": 76.43,
+  "metrics": {
+    "judge_seconds": 30.48473249998642,
+    "input_tokens": 2790,
+    "output_tokens": 379
+  }
+}

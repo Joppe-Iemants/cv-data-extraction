@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261102T162158_c9b0de83",
+  "document_id": "CV024",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 60,
+    "work_experience": 100,
+    "projects": 80,
+    "education": 100,
+    "skills": 50,
+    "languages": 50,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction includes full name, email, and location correctly, but omits the 'weblinks' platform information and adds a 'headline' and 'details' field that are not in the reference.",
+    "projects": "The extraction includes most project details correctly, but omits the 'skills' field for 'FlashInfer' and incorrectly sets the end date to null for 'NeuralPrune' instead of retaining the original start date.",
+    "skills": "The extraction includes all skill names but omits proficiency and details fields, which are present in the reference.",
+    "languages": "The extraction adds an English proficiency field that is not in the reference, while the reference is null."
+  },
+  "overall_score": 73.33,
+  "metrics": {
+    "judge_seconds": 22.067011900013313,
+    "input_tokens": 2872,
+    "output_tokens": 279
+  }
+}

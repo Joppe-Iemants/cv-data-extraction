@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV019",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 30,
+    "work_experience": 30,
+    "projects": 40,
+    "education": 90,
+    "skills": 50,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction omits emails, phones, and weblinks, and incorrectly formats location. Weblinks are misinterpreted and added with unsupported platforms.",
+    "work_experience": "The extraction contains incorrect dates, locations, and durations for most entries. It also duplicates and misattributes work experience entries, leading to significant inaccuracies.",
+    "projects": "The extraction omits dates and skills for both projects, and misclassifies the organization type. Some details are preserved, but key information is missing.",
+    "education": "The extraction accurately preserves the institutions, qualifications, dates, and details for both educational entries, with minor formatting differences.",
+    "skills": "The extraction groups skills into categories, which is a valid format, but omits the original skill names and misrepresents some skills as proficiency levels."
+  },
+  "overall_score": 48,
+  "metrics": {
+    "judge_seconds": 23.505619500007015,
+    "input_tokens": 3228,
+    "output_tokens": 272
+  }
+}

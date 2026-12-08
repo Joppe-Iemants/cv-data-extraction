@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261102T093112_9fe8ecbf",
+  "document_id": "CV019",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 80,
+    "work_experience": 100,
+    "projects": 90,
+    "education": 100,
+    "skills": 50,
+    "languages": 50,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Full name, email, and location are preserved. Weblinks have incorrect platform names and duplicate entries.",
+    "projects": "Project names, dates, and details are preserved. Skills are missing in the extraction.",
+    "skills": "All skill names are present, but proficiency and details are missing, which is a significant omission.",
+    "languages": "English is listed in the extraction, but it was not present in the reference."
+  },
+  "overall_score": 78.33,
+  "metrics": {
+    "judge_seconds": 19.137524400022812,
+    "input_tokens": 2956,
+    "output_tokens": 224
+  }
+}

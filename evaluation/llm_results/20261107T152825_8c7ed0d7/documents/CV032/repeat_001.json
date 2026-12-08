@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV032",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 70,
+    "work_experience": 95,
+    "projects": null,
+    "education": 90,
+    "skills": 95,
+    "languages": null,
+    "certifications": 95,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction omits the 'details' field from the reference, which contains important citizenship information. The 'location' field is truncated, and the email has a typo ('marcus. williams@email.com' instead of 'marcus.williams@email.com').",
+    "work_experience": "The extraction preserves most of the important details from the reference, including roles, employers, dates, and key achievements. The only minor issue is the addition of 'client' and 'duration' fields not present in the reference.",
+    "education": "The extraction includes all the important details from the reference, including institutions, qualifications, dates, and honors. The only minor issue is the addition of GPA and 'duration' fields not present in the reference.",
+    "skills": "The extraction includes all the important skills from the reference, with detailed proficiency information. The only minor issue is the addition of 'proficiency' fields not present in the reference.",
+    "certifications": "The extraction includes all the important certifications from the reference, with accurate issuer and date information. The only minor issue is the addition of 'details' field not present in the reference."
+  },
+  "overall_score": 89,
+  "metrics": {
+    "judge_seconds": 48.158382099994924,
+    "input_tokens": 9278,
+    "output_tokens": 340
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261101T205301_7aaa95ea",
+  "document_id": "CV035",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 95,
+    "work_experience": 95,
+    "projects": null,
+    "education": 95,
+    "skills": 50,
+    "languages": 100,
+    "certifications": 95,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "All key personal information is preserved, but the 'platform' field in the weblinks section has a lowercase 'linkedin' instead of the correct 'LinkedIn'.",
+    "work_experience": "Most work experience details are accurately preserved, but there are minor discrepancies such as the number of patient consultations and the number of families supported, and some details are slightly rephrased or restructured.",
+    "education": "All educational qualifications are preserved, but the 'dates' field is missing in the extraction, and the 'details' field for the Honours thesis is slightly rephrased.",
+    "skills": "The extraction contains a significant amount of redundant and rephrased information, and the skills are not presented in a structured format as in the reference.",
+    "certifications": "All certifications are preserved, but the 'date' field for the Certified Genetic Counsellor is slightly rephrased, and the 'issuer' field for the CPR certification is slightly rephrased."
+  },
+  "overall_score": 88.33,
+  "metrics": {
+    "judge_seconds": 28.623133199987933,
+    "input_tokens": 3911,
+    "output_tokens": 327
+  }
+}

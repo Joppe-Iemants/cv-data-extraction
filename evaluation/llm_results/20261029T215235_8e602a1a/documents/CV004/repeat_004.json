@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV004",
+  "repetition": 4,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 100,
+    "projects": 0,
+    "education": 50,
+    "skills": 50,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Emails and phones are missing from the extraction, and details are misplaced into the details array instead of being part of the headline or other fields.",
+    "projects": "The extraction is empty, while the reference contains project information.",
+    "education": "The extraction includes an extra 'Master Project - PrIMA' entry that was not in the reference, and the dates are restructured with some inconsistencies.",
+    "skills": "The extraction includes proficiency and details fields that were not in the reference, which distorts the original structure."
+  },
+  "overall_score": 50,
+  "metrics": {
+    "judge_seconds": 18.258691099996213,
+    "input_tokens": 2296,
+    "output_tokens": 226
+  }
+}

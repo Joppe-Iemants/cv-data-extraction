@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV034",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 30,
+    "work_experience": 0,
+    "projects": null,
+    "education": 0,
+    "skills": 0,
+    "languages": null,
+    "certifications": 0,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction contains significant errors and omissions. Full name is partially correct but has formatting issues. Headline is missing a space. Emails are incorrect and contain invalid characters. Location has formatting issues. Phones and weblinks are added without support in the reference.",
+    "work_experience": "The extraction is completely empty, while the reference contains detailed work experience. No information is preserved.",
+    "education": "The extraction is completely empty, while the reference contains detailed education information. No information is preserved.",
+    "skills": "The extraction is completely empty, while the reference contains detailed skill information. No information is preserved.",
+    "certifications": "The extraction is completely empty, while the reference contains detailed certification information. No information is preserved."
+  },
+  "overall_score": 6,
+  "metrics": {
+    "judge_seconds": 18.33016900002258,
+    "input_tokens": 1299,
+    "output_tokens": 253
+  }
+}

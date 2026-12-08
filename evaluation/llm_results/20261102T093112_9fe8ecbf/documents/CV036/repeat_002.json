@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261102T093112_9fe8ecbf",
+  "document_id": "CV036",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 60,
+    "work_experience": 85,
+    "projects": 65,
+    "education": 50,
+    "skills": null,
+    "languages": null,
+    "certifications": 0,
+    "training": 70
+  },
+  "explanations": {
+    "personal_information": "The full name is correctly preserved, but the headline has some formatting issues and includes an incorrect term 'BELLOUNDER'. The email has a typo ('bell.craft' instead of 'bellcraft.co.uk'), and the phone number is incorrectly formatted. The location is expanded but still accurate.",
+    "work_experience": "Most work experience entries are accurately preserved, including roles, dates, and locations. However, the extraction adds 'client' and 'skills' fields that were not in the reference, and some details are slightly rephrased or restructured, which may affect usability.",
+    "projects": "Most project names and dates are preserved, but some details are misaligned or rephrased. For example, the 'Casting of 2 replacement bells' project has an incorrect date, and the 'Diocesan archive cataloguing project' has an incorrect end date. Some details are also rephrased or omitted.",
+    "education": "The extraction adds an extra qualification from City & Guilds that was not in the reference, and the dates are restructured. The original B.Eng. qualification is preserved, but the formatting and additional information reduce the score.",
+    "certifications": "The extraction contains no data, while the reference includes two certifications. This is a complete omission.",
+    "training": "The training entry is preserved, but the 'provider' field is missing, and the 'details' field is empty, which slightly reduces the score."
+  },
+  "overall_score": 55,
+  "metrics": {
+    "judge_seconds": 31.923402299988084,
+    "input_tokens": 2065,
+    "output_tokens": 416
+  }
+}

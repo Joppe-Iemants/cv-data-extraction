@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV024",
+  "repetition": 5,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 100,
+    "projects": 50,
+    "education": 100,
+    "skills": 50,
+    "languages": 50,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Emails are missing from the extraction, and weblinks are incorrectly formatted with duplicate URLs and missing platform names.",
+    "projects": "Dates are missing from the extraction, and skills are not preserved.",
+    "skills": "Skills are grouped into categories in the extraction, which is a paraphrase, but the original skill names are not preserved.",
+    "languages": "Language proficiency details are missing from the extraction."
+  },
+  "overall_score": 66.67,
+  "metrics": {
+    "judge_seconds": 18.302137100021355,
+    "input_tokens": 2757,
+    "output_tokens": 220
+  }
+}

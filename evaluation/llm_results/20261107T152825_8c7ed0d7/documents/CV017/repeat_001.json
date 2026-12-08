@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV017",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 60,
+    "work_experience": 0,
+    "projects": 0,
+    "education": 80,
+    "skills": 50,
+    "languages": 85,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Full name is incorrectly formatted with spaces, and weblinks are misformatted with additional text (e.g., 'Website: dcetin.me'). The extraction omits phone number and location, which are present in the reference.",
+    "work_experience": "The extraction is empty, while the reference contains multiple work experiences with detailed roles, dates, locations, and descriptions.",
+    "projects": "The extraction is empty, while the reference contains two projects with names, dates, details, and skills.",
+    "education": "The extraction includes both degrees with correct institutions, dates, and thesis titles, but the formatting is inconsistent and some details are merged or omitted.",
+    "skills": "The extraction groups skills into categories, but the names are mislabeled (e.g., 'e Programming') and some skills are missing. The reference includes more specific and complete skill listings.",
+    "languages": "The extraction includes all languages with correct proficiency levels and some details, though the formatting is inconsistent and some details are omitted."
+  },
+  "overall_score": 45.83,
+  "metrics": {
+    "judge_seconds": 24.004447299987078,
+    "input_tokens": 1824,
+    "output_tokens": 322
+  }
+}

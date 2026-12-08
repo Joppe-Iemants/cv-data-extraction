@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV025",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 95,
+    "projects": null,
+    "education": 95,
+    "skills": 85,
+    "languages": 100,
+    "certifications": 95,
+    "training": null
+  },
+  "explanations": {
+    "work_experience": "The extraction preserves most of the work experience details, but some formatting inconsistencies (e.g., use of symbols like ¢, ~, %, and ?) and the addition of 'client': null and 'duration': null fields are present, which are not in the reference.",
+    "education": "The extraction preserves most of the education details, but the 'details' field in the reference for the B.Tech qualification includes 'CGPA 7.86/10', which is merged into the qualification name in the extraction.",
+    "skills": "The extraction combines multiple skills into broader categories (e.g., 'Delivery frameworks (Waterfall, Spiral, Evolutionary, Agile, Hybrid)'), which is a paraphrase but slightly alters the original structure. Some skills are also missing or rephrased.",
+    "certifications": "The extraction preserves most certification details, but some names are slightly altered (e.g., 'Al Essentials' instead of 'AI Essentials') and the 'issuer' field is missing, which is not present in the reference."
+  },
+  "overall_score": 95,
+  "metrics": {
+    "judge_seconds": 37.88718790002167,
+    "input_tokens": 5576,
+    "output_tokens": 388
+  }
+}

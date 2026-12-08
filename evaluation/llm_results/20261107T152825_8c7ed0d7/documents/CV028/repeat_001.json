@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV028",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 70,
+    "work_experience": 85,
+    "projects": null,
+    "education": 60,
+    "skills": 65,
+    "languages": 100,
+    "certifications": 50,
+    "training": 75
+  },
+  "explanations": {
+    "personal_information": "Full name is preserved but in a different format. Emails and phones are correctly preserved. Location is missing in the extraction. Weblinks are added but not present in the reference.",
+    "work_experience": "Most job details are preserved, but some information like location and skills are missing. The 'HYBRID CONTRACT' is correctly placed as a role, and the dates are preserved.",
+    "education": "Qualifications are preserved but with redundant and incorrect formatting. The details field is empty in the extraction, which omits important information.",
+    "skills": "Most skills are preserved, but some are merged or rephrased. Proficiency levels are missing, and some skills are not fully represented.",
+    "certifications": "Most certifications are preserved, but the issuer information is missing. The 'Online Teaching Certificate' is incorrectly formatted with the provider name.",
+    "training": "Training details are preserved, but the format is inconsistent. Some training names are duplicated or rephrased."
+  },
+  "overall_score": 72.14,
+  "metrics": {
+    "judge_seconds": 27.655667300045025,
+    "input_tokens": 2888,
+    "output_tokens": 336
+  }
+}

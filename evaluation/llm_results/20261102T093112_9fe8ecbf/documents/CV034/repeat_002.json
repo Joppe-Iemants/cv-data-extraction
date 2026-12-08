@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261102T093112_9fe8ecbf",
+  "document_id": "CV034",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 80,
+    "work_experience": 95,
+    "projects": null,
+    "education": 100,
+    "skills": 50,
+    "languages": null,
+    "certifications": 85,
+    "training": 90
+  },
+  "explanations": {
+    "personal_information": "Full name is correctly formatted, headline is preserved with minor punctuation difference, emails are preserved, location is preserved. Missing phone numbers and weblinks, but these are not present in the reference.",
+    "work_experience": "All key details from the reference are preserved, including employer, role, dates, location, and details. The extraction includes additional 'skills' fields, which are not present in the reference, but this is not a material distortion.",
+    "skills": "The extraction includes a list of skills, but they are not present in the reference. The reference contains skills in the work experience details, but they are not extracted into a dedicated 'skills' category.",
+    "certifications": "Most certifications are preserved, including name, issuer, and date. The 'Admitted to practice' certification is missing from the extraction, but it is not present in the reference.",
+    "training": "Training details are preserved, including name, provider, and dates. The 'details' field is empty in the extraction, which is acceptable as the reference does not provide details."
+  },
+  "overall_score": 83.33,
+  "metrics": {
+    "judge_seconds": 27.28589810000267,
+    "input_tokens": 2434,
+    "output_tokens": 342
+  }
+}

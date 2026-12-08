@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV005",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 50,
+    "projects": 50,
+    "education": 100,
+    "skills": 0,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction omits the 'details' field from the reference, which contains important information about the candidate's status and academic background. The 'weblinks' field has incorrect platform labels and includes an extra 'website' link not present in the reference.",
+    "work_experience": "The extraction adds numerous skills not present in the reference, such as 'Mongo', 'Bootstrap', 'Fontawesome', 'Mocha', 'Sourcetree', 'Travis', 'Webstorm', and 'Terminal'. These skills are not in the reference and are likely unsupported additions.",
+    "projects": "The extraction adds a new project 'Master Thesis' not present in the reference. The 'Master Project - PrIMA' project is partially preserved, but the 'skills' field in the extraction includes 'Algorithm' and 'Spreadsheet' which are not in the reference.",
+    "skills": "The extraction includes unsupported additions such as 'Mongo', 'Bootstrap', 'Fontawesome', 'Mocha', 'Sourcetree', 'Travis', 'Webstorm', 'Terminal', 'Java', 'Debian', 'Algorithm', and 'Spreadsheet' which are not in the reference. The reference only lists 'Software Development', 'Consulting', 'Education', 'Meteor', and other skills are not present."
+  },
+  "overall_score": 50,
+  "metrics": {
+    "judge_seconds": 30.58312919997843,
+    "input_tokens": 2689,
+    "output_tokens": 384
+  }
+}

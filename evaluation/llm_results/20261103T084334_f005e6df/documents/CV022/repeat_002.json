@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV022",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 60,
+    "work_experience": 85,
+    "projects": 70,
+    "education": 95,
+    "skills": 65,
+    "languages": 80,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction includes full name and email, but omits phone number and location. Weblinks are partially preserved, but the platform for the second link is incorrectly labeled as 'rendercv' instead of 'LinkedIn' and 'GitHub'.",
+    "work_experience": "Most work experience details are preserved accurately, but the extraction omits 'dates' and 'client' fields, which are present in the reference. This leads to some loss of temporal and contextual information.",
+    "projects": "Project names and details are preserved, but the extraction omits 'dates' and 'organization/client/role' fields, which are present in the reference. This leads to some loss of contextual information.",
+    "education": "Education details are preserved accurately, with minor formatting differences. The extraction includes all relevant information from the reference.",
+    "skills": "The extraction groups skills into categories, which is a valid approach, but it omits the original skill names and instead uses categories. This leads to some loss of detail and structure.",
+    "languages": "The extraction includes all languages from the reference, but the proficiency details are not preserved. This leads to some loss of detail."
+  },
+  "overall_score": 75.83,
+  "metrics": {
+    "judge_seconds": 28.606457399961073,
+    "input_tokens": 2790,
+    "output_tokens": 354
+  }
+}

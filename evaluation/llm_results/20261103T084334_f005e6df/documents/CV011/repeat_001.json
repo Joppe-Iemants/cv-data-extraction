@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV011",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": null,
+    "projects": 30,
+    "education": 60,
+    "skills": 20,
+    "languages": 100,
+    "certifications": 80,
+    "training": 0
+  },
+  "explanations": {
+    "personal_information": "The headline and location are missing in the extraction, and the details section has incorrect formatting and misplaced information.",
+    "projects": "Most project details are either misaligned, duplicated, or misrepresented, with some entries having incorrect names and dates.",
+    "education": "The extraction combines multiple fields into one, loses the end date, and omits the details about the program.",
+    "skills": "The extraction misrepresents the skills, grouping them into broad categories that do not match the original list.",
+    "certifications": "The extraction slightly modifies the certification name and the details, but the core information is preserved.",
+    "training": "The extraction is empty, while the reference contains valid training information."
+  },
+  "overall_score": 48.57,
+  "metrics": {
+    "judge_seconds": 21.559674100019038,
+    "input_tokens": 2104,
+    "output_tokens": 277
+  }
+}

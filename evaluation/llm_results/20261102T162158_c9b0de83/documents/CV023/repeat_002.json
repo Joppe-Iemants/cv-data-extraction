@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261102T162158_c9b0de83",
+  "document_id": "CV023",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 70,
+    "work_experience": 100,
+    "projects": 90,
+    "education": 95,
+    "skills": 50,
+    "languages": 50,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction includes full name, email, and location correctly. However, the weblinks have incorrect platform names and duplicate URLs, and the extraction adds a headline and details that are not in the reference.",
+    "projects": "The extraction includes all project names, dates, and details correctly. However, the 'skills' field in the extraction is empty, while the reference includes specific skills.",
+    "education": "The extraction includes all education details correctly. However, the name of the second university is slightly altered (Bogazici to Böğaziçi), and the scholarship name is misspelled (Fullbright to Fulbright).",
+    "skills": "The extraction includes all skill names but omits proficiency and details, which are present in the reference.",
+    "languages": "The extraction includes English but omits proficiency and details, which are present in the reference."
+  },
+  "overall_score": 75.83,
+  "metrics": {
+    "judge_seconds": 25.34591819997877,
+    "input_tokens": 2855,
+    "output_tokens": 308
+  }
+}

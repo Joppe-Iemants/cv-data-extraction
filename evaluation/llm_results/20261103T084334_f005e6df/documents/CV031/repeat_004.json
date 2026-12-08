@@ -1,0 +1,28 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV031",
+  "repetition": 4,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 100,
+    "projects": 100,
+    "education": 100,
+    "skills": 0,
+    "languages": 100,
+    "certifications": 50,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The headline and details fields are misplaced, and the weblinks platforms are corrupted or incorrect.",
+    "skills": "All skill entries are missing proficiency information, which was present in the reference.",
+    "certifications": "The 'Certified Kubernetes Administrator' certification has an incorrect issuer."
+  },
+  "overall_score": 71.43,
+  "metrics": {
+    "judge_seconds": 18.89855849999003,
+    "input_tokens": 3430,
+    "output_tokens": 215
+  }
+}

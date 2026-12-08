@@ -1,0 +1,26 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV025",
+  "repetition": 5,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 100,
+    "projects": null,
+    "education": 100,
+    "skills": 50,
+    "languages": 100,
+    "certifications": 100,
+    "training": null
+  },
+  "explanations": {
+    "skills": "The extraction combines multiple skill names into single entries, which may obscure the original structure and detail, but the core skill names are preserved."
+  },
+  "overall_score": 91.67,
+  "metrics": {
+    "judge_seconds": 18.38951329997508,
+    "input_tokens": 5562,
+    "output_tokens": 181
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261030T234809_f3750d98",
+  "document_id": "CV025",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 95,
+    "work_experience": 100,
+    "projects": null,
+    "education": 95,
+    "skills": 50,
+    "languages": 100,
+    "certifications": 100,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "All key personal information is preserved, but the location has a minor typo (Bistapur vs. Bistupur) and the platform in weblinks is lowercase.",
+    "education": "All key education details are preserved, but the CGPA is moved to the qualification field and the details array is empty.",
+    "skills": "The extraction has a significantly different structure and format compared to the reference, making it difficult to use."
+  },
+  "overall_score": 90,
+  "metrics": {
+    "judge_seconds": 29.30387239996344,
+    "input_tokens": 5633,
+    "output_tokens": 271
+  }
+}

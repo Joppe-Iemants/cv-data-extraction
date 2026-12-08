@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV007",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 40,
+    "work_experience": 60,
+    "projects": 0,
+    "education": 50,
+    "skills": 30,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The full name is slightly misspelled (KÜSTER vs. KUSTER), the location is incorrectly formatted as 'Q Bremen, Germany', and the weblinks have incorrect or malformed platform information.",
+    "work_experience": "The extraction omits the 'skills' field for most entries and incorrectly places some details in the 'role' field. Some dates and roles are also misrepresented.",
+    "projects": "The extraction is empty, while the reference contains project information.",
+    "education": "The extraction includes incorrect entries like 'Master Project - PriMA' as an institution, and some details are misplaced or altered.",
+    "skills": "The extraction contains malformed or incorrect proficiency data, and some skills are misrepresented or duplicated. The 'Consulting' and 'Project Management' entries are also incorrectly formatted."
+  },
+  "overall_score": 36,
+  "metrics": {
+    "judge_seconds": 22.036479000002146,
+    "input_tokens": 2584,
+    "output_tokens": 272
+  }
+}

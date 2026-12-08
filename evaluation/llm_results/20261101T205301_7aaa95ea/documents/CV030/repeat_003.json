@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261101T205301_7aaa95ea",
+  "document_id": "CV030",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 85,
+    "projects": null,
+    "education": 0,
+    "skills": 70,
+    "languages": 30,
+    "certifications": 75,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The full name is capitalized differently, the email is incorrect, and the location has an unnecessary prefix. The 'weblinks' and 'details' fields are missing from the extraction.",
+    "work_experience": "Most work experience details are preserved, but some details are slightly rephrased or restructured, and the 'client' field is added without support in the reference.",
+    "education": "The extraction contains incorrect education details and merges information from work experience, completely distorting the reference.",
+    "skills": "Most skills are preserved, but some are rephrased or restructured, and a few are missing. The 'proficiency' and 'details' fields are added without support in the reference.",
+    "languages": "The extraction omits several languages and misrepresents proficiency levels. It also includes unsupported details like 'Conversational' without specifying the language.",
+    "certifications": "Most certifications are preserved, but one certification name is slightly rephrased, and the 'details' field is added without support in the reference."
+  },
+  "overall_score": 51.67,
+  "metrics": {
+    "judge_seconds": 25.6303766000201,
+    "input_tokens": 2436,
+    "output_tokens": 332
+  }
+}

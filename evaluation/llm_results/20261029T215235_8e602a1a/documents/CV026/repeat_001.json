@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV026",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 70,
+    "work_experience": 85,
+    "projects": null,
+    "education": 90,
+    "skills": 50,
+    "languages": null,
+    "certifications": 95,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Full name and location are preserved, but emails and phones are missing from the extraction. The 'weblinks' field contains an unsupported addition.",
+    "work_experience": "Most details and skills are preserved, but some details are paraphrased or restructured, and some skills are replaced with generic terms.",
+    "education": "All education details are preserved, though the format of the dates is slightly altered.",
+    "skills": "The extraction contains only a subset of the skills from the reference, and many are paraphrased or restructured.",
+    "certifications": "All certifications are preserved, though the issuer for 'Top Secret (SCI)' is missing in the extraction."
+  },
+  "overall_score": 78,
+  "metrics": {
+    "judge_seconds": 21.264412199961953,
+    "input_tokens": 3022,
+    "output_tokens": 245
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV007",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 30,
+    "work_experience": 60,
+    "projects": 0,
+    "education": 40,
+    "skills": 20,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction contains significant errors, including incorrect full name (JAN KUSTER vs. JAN KÜSTER), incorrect location (Q Bremen, Germany), and invalid platform names in weblinks (h& and ©). The details field contains irrelevant and incorrect content.",
+    "work_experience": "The extraction omits the 'skills' field for most entries and misplaces some details. The role in the second entry is incorrectly formatted, and the third entry's dates are incomplete. Some details are also misplaced or altered.",
+    "projects": "The extraction is completely empty, while the reference contains project information.",
+    "education": "The extraction misplaces and misformats many education entries, including incorrect institution names, missing dates, and altered details. Some information is duplicated or misplaced.",
+    "skills": "The extraction contains invalid and nonsensical content, including null proficiency values and irrelevant details. The structure and content do not match the reference."
+  },
+  "overall_score": 30,
+  "metrics": {
+    "judge_seconds": 23.105238099989947,
+    "input_tokens": 2196,
+    "output_tokens": 298
+  }
+}

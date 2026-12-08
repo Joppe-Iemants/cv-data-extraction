@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV027",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 95,
+    "work_experience": 100,
+    "projects": null,
+    "education": 85,
+    "skills": 50,
+    "languages": 100,
+    "certifications": 50,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "All key personal information is preserved, but the extraction has a different separator ('—' vs. '–') in the location field, and the 'platform' field in the weblink is missing.",
+    "education": "The extraction combines the qualification, year, and percentage into a single field, which is acceptable, but the 'dates' field is missing, and the 'details' field is empty.",
+    "skills": "The extraction has a different structure with 'proficiency' and 'details' fields, which were not present in the reference. Many skill names are also altered or merged, leading to significant distortion.",
+    "certifications": "The extraction adds 'issuer' and 'date' fields that were not present in the reference, which is an unsupported addition. The structure is different, leading to significant distortion."
+  },
+  "overall_score": 80,
+  "metrics": {
+    "judge_seconds": 27.134934499976225,
+    "input_tokens": 2388,
+    "output_tokens": 341
+  }
+}

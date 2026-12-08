@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV017",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 0,
+    "projects": 0,
+    "education": 95,
+    "skills": 50,
+    "languages": 85,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "work_experience": "The extraction is completely empty, missing all work experience entries from the reference.",
+    "projects": "The extraction is completely empty, missing all project entries from the reference.",
+    "education": "The extraction includes all essential education details, but the 'location' and 'duration' fields are missing from both entries.",
+    "skills": "The extraction groups skills into categories, which is a valid approach, but it omits many specific skills and proficiency details from the reference.",
+    "languages": "The extraction includes most language details, but it omits the GRE scores and proficiency types for English, and the 'details' field for Turkish is empty."
+  },
+  "overall_score": 55,
+  "metrics": {
+    "judge_seconds": 20.08420370001113,
+    "input_tokens": 1784,
+    "output_tokens": 258
+  }
+}

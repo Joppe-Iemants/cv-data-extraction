@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV007",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 100,
+    "projects": 0,
+    "education": 50,
+    "skills": 50,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction omits key details like the professional headline and location formatting, and incorrectly represents weblinks with platform fields as URLs.",
+    "projects": "The extraction is empty while the reference contains project information.",
+    "education": "The extraction includes a 'Master Project - PrIMA' as an education entry, which is incorrect. It also misplaces some details.",
+    "skills": "The extraction omits many skills listed in the reference and incorrectly represents proficiency values."
+  },
+  "overall_score": 50,
+  "metrics": {
+    "judge_seconds": 17.21919540001545,
+    "input_tokens": 2232,
+    "output_tokens": 214
+  }
+}

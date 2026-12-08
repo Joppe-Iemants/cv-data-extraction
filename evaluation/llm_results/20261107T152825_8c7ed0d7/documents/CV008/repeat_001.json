@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV008",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 95,
+    "work_experience": 40,
+    "projects": null,
+    "education": 50,
+    "skills": 60,
+    "languages": null,
+    "certifications": 30,
+    "training": 0
+  },
+  "explanations": {
+    "personal_information": "Full name, headline, emails, phones, and location are preserved accurately. The extraction includes 'weblinks' and 'details' fields which were not in the reference, but this is not a material omission.",
+    "work_experience": "The extraction has a severely distorted structure, with details and skills misplaced or omitted. Key information such as technologies, achievements, and roles is either missing or misrepresented.",
+    "education": "The education section has some information preserved, but the structure is incorrect. The details are merged into the qualification field, and the 'dates' field is misused with a 'duration' parameter.",
+    "skills": "Most skills are preserved, but some are merged or misrepresented. For example, 'Html/CSS' is combined, and 'IT' is an unsupported addition.",
+    "certifications": "The extraction includes unsupported additions and misrepresentations. For example, 'NOVELL eDirectory' is listed as a certification, and the 'date' field contains irrelevant information.",
+    "training": "The extraction contains unsupported additions and misrepresentations. The 'training' section is completely different from the reference, with irrelevant details and incorrect structure."
+  },
+  "overall_score": 45.83,
+  "metrics": {
+    "judge_seconds": 33.80678750004154,
+    "input_tokens": 4626,
+    "output_tokens": 354
+  }
+}

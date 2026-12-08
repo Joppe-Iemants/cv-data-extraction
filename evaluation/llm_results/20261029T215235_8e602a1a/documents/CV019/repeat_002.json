@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV019",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 30,
+    "work_experience": 0,
+    "projects": 0,
+    "education": 0,
+    "skills": 0,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction omits emails, phones, and weblinks, and incorrectly duplicates weblinks with platform names. The 'details' field is present in the extraction but not in the reference.",
+    "work_experience": "The extraction is completely empty while the reference contains multiple work experiences with detailed information.",
+    "projects": "The extraction is completely empty while the reference contains multiple projects with detailed information.",
+    "education": "The extraction is completely empty while the reference contains detailed educational information.",
+    "skills": "The extraction is completely empty while the reference contains a comprehensive list of skills."
+  },
+  "overall_score": 6,
+  "metrics": {
+    "judge_seconds": 17.148106699984055,
+    "input_tokens": 1605,
+    "output_tokens": 223
+  }
+}

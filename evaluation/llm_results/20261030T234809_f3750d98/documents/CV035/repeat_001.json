@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261030T234809_f3750d98",
+  "document_id": "CV035",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 95,
+    "work_experience": 95,
+    "projects": null,
+    "education": 95,
+    "skills": 50,
+    "languages": 100,
+    "certifications": 95,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "All key personal information is preserved, but the 'platform' field in the weblinks section has a lowercase 'linkedin' instead of the correct 'LinkedIn'.",
+    "work_experience": "All key work experience details are preserved, but there are minor discrepancies in some details, such as the caseload numbers and the name of the hospital in one entry.",
+    "education": "All key educational details are preserved, but there are minor formatting differences, such as the addition of locations in the institution names and slight variations in the thesis description.",
+    "skills": "The extraction contains a significant amount of redundant and repetitive information, and the skills are presented in a format that is not aligned with the reference. The reference lists skills with names, while the extraction merges skills with detailed descriptions.",
+    "certifications": "All key certification details are preserved, but the 'issuer' for the CPR certification is slightly different in the extraction, and the 'date' field is formatted differently."
+  },
+  "overall_score": 88.33,
+  "metrics": {
+    "judge_seconds": 28.856263499998022,
+    "input_tokens": 3911,
+    "output_tokens": 321
+  }
+}

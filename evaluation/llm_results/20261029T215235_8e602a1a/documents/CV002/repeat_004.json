@@ -1,0 +1,28 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV002",
+  "repetition": 4,
+  "category_scores": {
+    "personal_information": 80,
+    "work_experience": 95,
+    "projects": null,
+    "education": 100,
+    "skills": 50,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Full name is capitalized differently, but the details field is missing in the extraction, which contains important information.",
+    "work_experience": "Most work experience details are preserved, but the extraction adds bullet points with periods and removes the 'skills' field, which is a minor issue.",
+    "skills": "The extraction includes only the skill names without proficiency or details, which is a significant loss of information."
+  },
+  "overall_score": 81.25,
+  "metrics": {
+    "judge_seconds": 15.384080899995752,
+    "input_tokens": 2252,
+    "output_tokens": 186
+  }
+}

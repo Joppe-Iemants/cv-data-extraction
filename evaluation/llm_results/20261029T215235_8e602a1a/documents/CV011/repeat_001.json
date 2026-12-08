@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV011",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 60,
+    "work_experience": null,
+    "projects": 70,
+    "education": 70,
+    "skills": 50,
+    "languages": 100,
+    "certifications": 50,
+    "training": 0
+  },
+  "explanations": {
+    "personal_information": "The headline and details are misplaced or omitted, and the weblinks' platforms are simplified but still accurate.",
+    "projects": "Most project names and details are preserved, but some details are rephrased or misplaced, and some project names are altered.",
+    "education": "The qualification and details are merged into one field, and the dates are reversed, but the core information is preserved.",
+    "skills": "Many skills are missing or misplaced, and some details are added that are not in the reference.",
+    "certifications": "The certification name and details are altered or misplaced, and the date format is incorrect.",
+    "training": "The training information is completely missing from the extraction."
+  },
+  "overall_score": 57.14,
+  "metrics": {
+    "judge_seconds": 21.83616519998759,
+    "input_tokens": 2298,
+    "output_tokens": 277
+  }
+}

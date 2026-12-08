@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV028",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 85,
+    "projects": null,
+    "education": 60,
+    "skills": 80,
+    "languages": 100,
+    "certifications": 50,
+    "training": 85
+  },
+  "explanations": {
+    "work_experience": "The extraction omits the 'skills' field for most entries, which was present in the reference. Some details were moved to the 'details' field, but the key information is preserved.",
+    "education": "The extraction combines the qualification and institution into a single field, which is not the same format as the reference. The 'details' field is empty, which may have lost some context.",
+    "skills": "The extraction includes most skills from the reference, but some skills like 'Windows 7', 'Windows 8', etc., are missing. The 'proficiency' field is missing for all skills.",
+    "certifications": "The extraction omits the 'issuer' field for most certifications, which was present in the reference. Some certifications are merged or misformatted, such as 'Online Teaching Certificate, Coursera'.",
+    "training": "The extraction includes most training details, but the 'provider' field is missing for some entries. The 'details' field is empty, which may have lost some context."
+  },
+  "overall_score": 80,
+  "metrics": {
+    "judge_seconds": 30.4880616000155,
+    "input_tokens": 2790,
+    "output_tokens": 373
+  }
+}

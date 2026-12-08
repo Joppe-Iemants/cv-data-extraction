@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261101T205301_7aaa95ea",
+  "document_id": "CV036",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 60,
+    "work_experience": 85,
+    "projects": 65,
+    "education": 70,
+    "skills": null,
+    "languages": null,
+    "certifications": 0,
+    "training": 80
+  },
+  "explanations": {
+    "personal_information": "The full name is correctly preserved, but the headline has some formatting issues and includes an incorrect term 'BELLOUNDER'. The email has a typo ('bell.craft' instead of 'bellcraft.co.uk'), and the phone number is incorrectly formatted. The location is expanded but still accurate.",
+    "work_experience": "Most work experience entries are accurately preserved, including roles, dates, and locations. The extraction correctly captures the details about the grandfather's workshop, though the details are slightly rephrased. However, the 'weblinks' field is missing from the extraction.",
+    "projects": "Most project names and dates are preserved, but there are inconsistencies in the dates (e.g., '2023' for a project that should be '2013'). Some details are rephrased or omitted, and the 'organization' and 'role' fields are missing in the extraction.",
+    "education": "The University of Sheffield qualification is preserved, but the dates are slightly misaligned. The City & Guilds qualification is added without being in the reference, which is an unsupported addition.",
+    "certifications": "The extraction contains no data for certifications, while the reference includes two certifications, resulting in a complete omission.",
+    "training": "The 'Full liveryman' certification is preserved, but the 'Advanced Foundry Practice' certification is missing from the extraction, which is an omission."
+  },
+  "overall_score": 60,
+  "metrics": {
+    "judge_seconds": 30.895453999983147,
+    "input_tokens": 2065,
+    "output_tokens": 405
+  }
+}

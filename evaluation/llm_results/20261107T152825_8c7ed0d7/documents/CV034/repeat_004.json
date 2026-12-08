@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV034",
+  "repetition": 4,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 0,
+    "projects": null,
+    "education": 0,
+    "skills": 0,
+    "languages": null,
+    "certifications": 0,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction contains some accurate information but omits the headline and includes errors in email formatting and location. The full name is correctly formatted, but the location has an incorrect suffix.",
+    "work_experience": "The extraction is completely empty, while the reference contains detailed work experience information.",
+    "education": "The extraction is completely empty, while the reference contains detailed education information.",
+    "skills": "The extraction is completely empty, while the reference contains detailed skill information.",
+    "certifications": "The extraction is completely empty, while the reference contains detailed certification information."
+  },
+  "overall_score": 10,
+  "metrics": {
+    "judge_seconds": 16.60722440003883,
+    "input_tokens": 1264,
+    "output_tokens": 217
+  }
+}

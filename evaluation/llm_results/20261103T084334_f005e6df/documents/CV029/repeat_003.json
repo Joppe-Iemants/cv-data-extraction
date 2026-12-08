@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV029",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 80,
+    "work_experience": 85,
+    "projects": null,
+    "education": 100,
+    "skills": 60,
+    "languages": 100,
+    "certifications": 70,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The full name and emails are preserved accurately. Phones are correctly formatted. Weblinks are present but the platform is lowercase in the extraction, which is a minor issue. The headline is missing in the extraction, which is a notable omission.",
+    "work_experience": "Most details and skills are preserved accurately. The extraction includes additional contextual information in the 'details' field, which is acceptable. However, the 'headline' and 'location' fields are missing in the extraction, which slightly reduces the score.",
+    "skills": "The extraction groups and summarizes the skills into broader categories, which is acceptable but loses the granular detail of individual tools and technologies. This results in a significant loss of specific skill information.",
+    "certifications": "The certification names are preserved, but the extraction adds additional details (e.g., exam scores) that were not present in the reference, which is an unsupported addition."
+  },
+  "overall_score": 82.5,
+  "metrics": {
+    "judge_seconds": 25.942026300006546,
+    "input_tokens": 2980,
+    "output_tokens": 314
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV023",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 85,
+    "projects": 70,
+    "education": 95,
+    "skills": 60,
+    "languages": 50,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction omits 'location' and includes incorrect 'phones' data. The 'weblinks' field has missing 'platform' information for two entries and includes a duplicate URL.",
+    "work_experience": "The extraction omits 'dates' and 'client' fields for all entries, which are important for context. However, the content of the 'details' and 'location' fields are preserved accurately.",
+    "projects": "The extraction omits 'dates' and 'skills' for some projects. The 'skills' field in the extraction is empty, while the reference includes specific skills.",
+    "education": "The extraction accurately preserves the content of the 'details' and 'dates' fields, with minor additions like 'duration' that are acceptable. The 'institution' and 'qualification' fields are preserved accurately.",
+    "skills": "The extraction reorganizes the skills into categories, which is acceptable, but omits the 'proficiency' field and includes some skills in the 'details' field rather than as standalone entries.",
+    "languages": "The extraction includes 'proficiency' as null, which is not present in the reference. The 'details' field is empty, which is not consistent with the reference."
+  },
+  "overall_score": 68.33,
+  "metrics": {
+    "judge_seconds": 28.255801299994346,
+    "input_tokens": 2645,
+    "output_tokens": 368
+  }
+}

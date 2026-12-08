@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV011",
+  "repetition": 4,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": null,
+    "projects": 30,
+    "education": 60,
+    "skills": 20,
+    "languages": 100,
+    "certifications": 80,
+    "training": 0
+  },
+  "explanations": {
+    "personal_information": "The extraction omits the headline, location, and some details, and the details section contains garbled text and incorrect phone number formatting.",
+    "projects": "The extraction contains many incorrect or garbled project names, missing details, and duplicated entries that do not match the reference.",
+    "education": "The extraction combines multiple fields into the qualification field and omits the end date, while the reference provides more structured and accurate information.",
+    "skills": "The extraction contains irrelevant categories and omits many skills listed in the reference, leading to significant loss of information.",
+    "certifications": "The extraction correctly identifies the certification name and date, but the details section is simplified and omits the URL.",
+    "training": "The extraction is empty, while the reference contains a valid training entry with details."
+  },
+  "overall_score": 48.57,
+  "metrics": {
+    "judge_seconds": 23.18353980005486,
+    "input_tokens": 2032,
+    "output_tokens": 297
+  }
+}

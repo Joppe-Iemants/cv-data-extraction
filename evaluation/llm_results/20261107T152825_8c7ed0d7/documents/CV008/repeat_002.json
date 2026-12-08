@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV008",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 50,
+    "projects": null,
+    "education": 50,
+    "skills": 50,
+    "languages": null,
+    "certifications": 50,
+    "training": 0
+  },
+  "explanations": {
+    "work_experience": "The extraction omits key details about the projects, technologies, and achievements, and incorrectly formats dates and skills. It also introduces unsupported categories like 'client' and 'location' which were not in the reference.",
+    "education": "The extraction merges the two education entries into one, omits the dates for the bachelor's thesis, and incorrectly formats the details. It also adds unsupported information about the master's thesis.",
+    "skills": "The extraction incorrectly groups 'Html' and 'CSS' into 'Html/CSS' and adds unsupported categories like 'IT'. It also omits several specific technologies from the reference.",
+    "certifications": "The extraction adds unsupported content like 'date' and 'details' fields, and introduces new certifications not present in the reference.",
+    "training": "The extraction is empty while the reference contains multiple training entries. The extraction fails to preserve any of the training information."
+  },
+  "overall_score": 50,
+  "metrics": {
+    "judge_seconds": 32.682373900024686,
+    "input_tokens": 5184,
+    "output_tokens": 330
+  }
+}

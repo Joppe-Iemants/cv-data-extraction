@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV026",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 85,
+    "projects": null,
+    "education": 100,
+    "skills": 30,
+    "languages": null,
+    "certifications": 90,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Emails and phones are missing from the extraction, and the 'weblinks' field contains unsupported content.",
+    "work_experience": "Most details and skills are preserved, but the extraction includes additional, unsupported skills that are not present in the reference.",
+    "skills": "The extraction includes only three skills from the reference, and many key skills are missing or misrepresented.",
+    "certifications": "Most certifications are preserved, but the 'issuer' field is missing for the 'Top Secret (SCI)' certification."
+  },
+  "overall_score": 71,
+  "metrics": {
+    "judge_seconds": 19.488661499985028,
+    "input_tokens": 3214,
+    "output_tokens": 218
+  }
+}

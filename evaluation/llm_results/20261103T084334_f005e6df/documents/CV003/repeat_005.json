@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV003",
+  "repetition": 5,
+  "category_scores": {
+    "personal_information": 85,
+    "work_experience": 50,
+    "projects": 80,
+    "education": 70,
+    "skills": null,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Most personal information is preserved accurately, but the extraction combines 'full_name' and 'details' into a single field, which slightly distorts the original structure.",
+    "work_experience": "The extraction contains many fabricated or misattributed work experiences, including roles and employers not present in the reference. The original work experience is largely misrepresented.",
+    "projects": "Most project details are preserved accurately, but some details are missing or misformatted, such as the missing URLs in some weblinks and the misplacement of some publication details.",
+    "education": "The extraction includes some accurate educational details, but it also includes fabricated entries such as 'Master Project - PrIMA' which were not in the reference."
+  },
+  "overall_score": 71.25,
+  "metrics": {
+    "judge_seconds": 24.160088500007987,
+    "input_tokens": 5581,
+    "output_tokens": 241
+  }
+}

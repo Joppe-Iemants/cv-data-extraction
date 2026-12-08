@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV026",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 70,
+    "work_experience": 85,
+    "projects": null,
+    "education": 100,
+    "skills": 50,
+    "languages": null,
+    "certifications": 90,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Full name and location are preserved, but emails and phones are missing from the extraction. The 'details' field contains phone and email, but they are not properly categorized under emails or phones.",
+    "work_experience": "Most of the work experience details are preserved, but the extraction includes paraphrased skills and restructured details that slightly alter the meaning. Some details are moved to the skills section, which may reduce clarity.",
+    "skills": "The extraction includes only a subset of the skills from the reference, and many are rephrased or grouped under broader categories. Key skills like 'GATES', 'ICODES', and 'SAP' are missing.",
+    "certifications": "Most certifications are preserved, but the 'issuer' for 'Top Secret (SCI)' is missing in the extraction, and some details are omitted."
+  },
+  "overall_score": 79,
+  "metrics": {
+    "judge_seconds": 23.018991700024344,
+    "input_tokens": 3152,
+    "output_tokens": 284
+  }
+}

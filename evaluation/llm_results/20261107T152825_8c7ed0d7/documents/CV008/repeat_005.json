@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV008",
+  "repetition": 5,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 50,
+    "projects": null,
+    "education": 50,
+    "skills": 50,
+    "languages": null,
+    "certifications": 0,
+    "training": 0
+  },
+  "explanations": {
+    "work_experience": "The extraction omits key details about the projects, technologies, and achievements, and incorrectly formats dates and skills. It also introduces unsupported categories like 'client' and 'location' which were not in the reference.",
+    "education": "The extraction merges the two education entries into one, omits the dates for the bachelor's thesis, and incorrectly formats the details. It also adds an extra 'details' field which was not in the reference.",
+    "skills": "The extraction incorrectly formats the skills as proficiency objects and omits several specific technologies like 'Ansible', 'Django', 'HTML5', 'CSS3', 'Bootstrap3', 'Angular', 'Java', 'IBM DataStage', 'SLES12', 'nxLog', 'rsyslog', 'graylog', 'NOVELL eDirectory', 'Shibboleth', 'ldap', 'Git', 'python-ldap', 'Sonar', 'OpenLDAP', 'JIRA', 'selenium', 'jqPlot', 'jQuery', 'Debian', 'gcov', and 'Linux' which were in the reference.",
+    "certifications": "The extraction contains unsupported additions and incorrect formatting. It adds extra certifications like 'LPIC 1 - Linux administrator', 'IBM InfoSphere Advanced DataStage Essentials', 'Jump Start Program', 'Online Classes', and 'NOVELL eDirectory' which were not in the reference.",
+    "training": "The extraction contains unsupported additions and incorrect formatting. It adds extra training entries like 'IBM InfoSphere Advanced DataStage Essentials', 'Jump Start Program', 'Online Classes', and 'NOVELL eDirectory' which were not in the reference."
+  },
+  "overall_score": 41.67,
+  "metrics": {
+    "judge_seconds": 45.90070410002954,
+    "input_tokens": 5184,
+    "output_tokens": 485
+  }
+}

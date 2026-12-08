@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV009",
+  "repetition": 4,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 50,
+    "projects": 50,
+    "education": 50,
+    "skills": 50,
+    "languages": 0,
+    "certifications": null,
+    "training": 100
+  },
+  "explanations": {
+    "personal_information": "The full name is slightly misspelled (Küster vs. Kuster), the headline is missing, phone numbers are omitted, location is missing, and some weblinks have incorrect formatting or missing platform information.",
+    "work_experience": "The extraction omits the 'dates.end' and 'location' fields for most entries, and some entries have incorrect or missing details. The 'UB' abbreviation for the University of Bremen is used, which may cause confusion.",
+    "projects": "The extraction includes a project named 'Startup Weekend' that is not in the reference, and the 'Master Project - PriMA' is slightly misspelled. The 'Global Game Jam @UB' is added without being in the reference.",
+    "education": "The extraction incorrectly places the start date for the M.Sc. Digital Media qualification and omits the 'Semester Abroad' entry from the reference.",
+    "skills": "The extraction includes some skills not in the reference, such as 'Me- teor' and 'Sourcetree', and some entries have incorrect or merged skill names.",
+    "languages": "The extraction is empty, while the reference contains language information."
+  },
+  "overall_score": 50,
+  "metrics": {
+    "judge_seconds": 28.765785700001288,
+    "input_tokens": 2024,
+    "output_tokens": 376
+  }
+}

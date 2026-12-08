@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261030T234809_f3750d98",
+  "document_id": "CV011",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": null,
+    "projects": 50,
+    "education": 50,
+    "skills": 50,
+    "languages": 100,
+    "certifications": 100,
+    "training": 50
+  },
+  "explanations": {
+    "projects": "The extraction incorrectly restructures project details, adding 'organization' and 'client' fields not present in the reference, and misrepresents the 'role' as a project start date, which distorts the original meaning.",
+    "education": "The extraction incorrectly places the graduation date in the 'start' field and omits the 'end' date, which was present in the reference, leading to a misrepresentation of the timeline.",
+    "skills": "The extraction adds proficiency bars and details not present in the reference, and includes irrelevant entries like 'intégré' which were not in the original data.",
+    "training": "The extraction adds an extra training entry 'Débutter à apprendre Python' not present in the reference, and misrepresents the 'provider' field, leading to inaccuracies."
+  },
+  "overall_score": 71.43,
+  "metrics": {
+    "judge_seconds": 25.019842400040943,
+    "input_tokens": 2505,
+    "output_tokens": 315
+  }
+}

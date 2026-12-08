@@ -1,0 +1,32 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV011",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 85,
+    "work_experience": null,
+    "projects": 70,
+    "education": 90,
+    "skills": 50,
+    "languages": 95,
+    "certifications": 60,
+    "training": 0
+  },
+  "explanations": {
+    "personal_information": "The full name, emails, phones, location, and weblinks are preserved accurately. The headline is missing in the extraction, and the details section has some content misplaced.",
+    "projects": "Most project names and details are preserved, but some information is restructured or misplaced, and some details are omitted or duplicated.",
+    "education": "The institution, qualification, and details are preserved accurately, though the dates are slightly restructured.",
+    "skills": "The extraction contains many skills, but they are not structured as in the reference, and some key details are missing or duplicated.",
+    "languages": "The languages and proficiency levels are preserved accurately, though the extraction adds numeric values not present in the reference.",
+    "certifications": "The certification name and date are preserved, but the issuer and details are slightly restructured and some information is missing.",
+    "training": "The training section is completely missing in the extraction, despite being present in the reference."
+  },
+  "overall_score": 64.29,
+  "metrics": {
+    "judge_seconds": 25.829760599997826,
+    "input_tokens": 2599,
+    "output_tokens": 323
+  }
+}

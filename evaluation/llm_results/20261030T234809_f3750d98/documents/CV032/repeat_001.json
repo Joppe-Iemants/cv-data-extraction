@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261030T234809_f3750d98",
+  "document_id": "CV032",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 85,
+    "work_experience": 95,
+    "projects": null,
+    "education": 95,
+    "skills": 80,
+    "languages": null,
+    "certifications": 95,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction preserves most personal information accurately, including full name, headline, emails, phones, location, and details. However, it adds 'weblinks' and 'Veteran Status: N/A', 'Clearance: Top Secret/SCI (Active)', and 'Federal Status: GS-14, Step 7' which were not in the reference.",
+    "work_experience": "The extraction accurately preserves the majority of work experience details, including employers, roles, dates, locations, and skills. Minor omissions and rephrasing are present, but no major factual distortions or omissions are observed.",
+    "education": "The extraction accurately preserves the majority of educational details, including institutions, qualifications, dates, and coursework. Minor rephrasing and additions are present, but no major factual distortions or omissions are observed.",
+    "skills": "The extraction includes a comprehensive list of skills, but it reorganizes and combines information from the reference, which may slightly alter the meaning. Some specific skills like 'NumPy', 'pandas', and 'caret' are included in the 'Python' category, which may not be as clear as in the reference.",
+    "certifications": "The extraction accurately preserves the majority of certification details, including names, issuers, and dates. Minor rephrasing is present, but no major factual distortions or omissions are observed."
+  },
+  "overall_score": 90,
+  "metrics": {
+    "judge_seconds": 46.0563210999826,
+    "input_tokens": 7188,
+    "output_tokens": 392
+  }
+}

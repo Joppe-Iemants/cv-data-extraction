@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV029",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 85,
+    "work_experience": 80,
+    "projects": null,
+    "education": 100,
+    "skills": 60,
+    "languages": 100,
+    "certifications": 85,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Full name, headline, emails, and phones are preserved accurately. Weblinks are present but the platform is incorrectly lowercased.",
+    "work_experience": "Most details and skills are preserved, but some information is rephrased or expanded, and some details are merged or split across entries, which may affect clarity.",
+    "skills": "The extraction groups and rephrases skills into categories, which may obscure the original list. Some specific tools and technologies are omitted or merged.",
+    "certifications": "Certifications are preserved, but the extraction adds details about exam scores not present in the reference."
+  },
+  "overall_score": 85,
+  "metrics": {
+    "judge_seconds": 22.504216900037136,
+    "input_tokens": 3445,
+    "output_tokens": 254
+  }
+}

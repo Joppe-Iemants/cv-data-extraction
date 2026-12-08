@@ -1,0 +1,32 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV009",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 40,
+    "work_experience": 60,
+    "projects": 30,
+    "education": 70,
+    "skills": 50,
+    "languages": 0,
+    "certifications": null,
+    "training": 80
+  },
+  "explanations": {
+    "personal_information": "Full name is misspelled (Küster vs. Kuster), headline is missing, phones are empty, location is missing, and weblinks have incorrect formatting and missing platform information.",
+    "work_experience": "Most job titles and dates are preserved, but the extraction includes fabricated details and skills fields that are not in the reference. Some entries have incorrect employer abbreviations (UB instead of University of Bremen).",
+    "projects": "The extraction includes fabricated project names like 'Startup Weekend' and 'Global Game Jam @UB' that are not in the reference. The 'Master Project - PriMA' is partially preserved but with incorrect formatting.",
+    "education": "The M.Sc. and Bachelor degrees are preserved, but the 'Semester Abroad' entry is missing. The dates are reversed for the M.Sc. degree, and the Bachelor degree's start date is incorrectly placed.",
+    "skills": "Some skills like 'Software Engineering' and 'Javascript' are preserved, but many are either missing or incorrectly formatted. The extraction includes fabricated skills like 'Meir TA' and 'HTML/CSS' that are not in the reference.",
+    "languages": "The extraction is empty, while the reference contains language proficiency information.",
+    "training": "The 'PM Training' entry is preserved with correct dates, but the extraction adds an unnecessary 'provider' field that is not in the reference."
+  },
+  "overall_score": 47.14,
+  "metrics": {
+    "judge_seconds": 30.804136499995366,
+    "input_tokens": 1915,
+    "output_tokens": 413
+  }
+}

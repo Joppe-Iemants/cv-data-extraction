@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV017",
+  "repetition": 4,
+  "category_scores": {
+    "personal_information": 100,
+    "work_experience": 95,
+    "projects": 95,
+    "education": 100,
+    "skills": 85,
+    "languages": 95,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "work_experience": "The extraction includes all the work experience entries from the reference, but it omits the 'Student Teaching Assistant' roles at Middle East Technical University, which are present in the reference.",
+    "projects": "The extraction includes all the project entries from the reference, but it omits the 'skills' information present in the reference.",
+    "skills": "The extraction groups skills into categories (e.g., 'Programming', 'M. Learning'), which is a valid paraphrase, but it omits the 'details' field from the reference, which contains additional information about the skills.",
+    "languages": "The extraction includes all the language entries from the reference, but it adds a 'type' and 'value' field for proficiency, which is not present in the reference, and slightly paraphrases the proficiency description."
+  },
+  "overall_score": 95,
+  "metrics": {
+    "judge_seconds": 23.577624399971683,
+    "input_tokens": 2278,
+    "output_tokens": 300
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV002",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 50,
+    "projects": null,
+    "education": 85,
+    "skills": 50,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction omits the location and weblinks, and the phone number is corrupted. The full name is capitalized differently, and the details field is empty.",
+    "work_experience": "The extraction contains corrupted employer names, missing dates, and some details are altered or missing. The 'location' field is omitted in all entries.",
+    "education": "Most educational details are preserved, but some details have minor inconsistencies, such as the formatting of dates and qualification names.",
+    "skills": "The extraction omits proficiency levels and details, and some skill names are altered or missing."
+  },
+  "overall_score": 58.75,
+  "metrics": {
+    "judge_seconds": 17.59965699998429,
+    "input_tokens": 2230,
+    "output_tokens": 216
+  }
+}

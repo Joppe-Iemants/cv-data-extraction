@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV001",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 95,
+    "work_experience": 50,
+    "projects": 70,
+    "education": 90,
+    "skills": 30,
+    "languages": 100,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Most personal information is preserved accurately, but the 'details' field in the extraction is empty while the reference contains 'Location, COUNTRY'.",
+    "work_experience": "The extraction contains significant additions like 'MOST PROUD OF' and 'STRENGTHS' not present in the reference, and some details are duplicated or misplaced.",
+    "projects": "The extraction adds 'skills' fields not present in the reference, but the core project details are preserved.",
+    "education": "The extraction preserves most educational details accurately, but some details fields are empty where the reference contains content.",
+    "skills": "The extraction misrepresents the skills by combining names and proficiencies incorrectly, and omits key skills from the reference."
+  },
+  "overall_score": 72.5,
+  "metrics": {
+    "judge_seconds": 21.292639000050258,
+    "input_tokens": 1968,
+    "output_tokens": 273
+  }
+}

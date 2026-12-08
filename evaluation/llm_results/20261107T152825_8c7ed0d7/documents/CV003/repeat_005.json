@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV003",
+  "repetition": 5,
+  "category_scores": {
+    "personal_information": 80,
+    "work_experience": 50,
+    "projects": 85,
+    "education": 70,
+    "skills": null,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Full name is slightly misspelled (Küster vs. Kuster), but the rest of the information is preserved accurately.",
+    "work_experience": "The extraction contains many fabricated work experiences not present in the reference, and some key details from the reference are missing or misrepresented.",
+    "projects": "Most project details are preserved accurately, but some project names and details are slightly rephrased or missing minor information.",
+    "education": "The extraction includes some fabricated education entries not present in the reference, and some details are rephrased or missing."
+  },
+  "overall_score": 71.25,
+  "metrics": {
+    "judge_seconds": 19.695282300002873,
+    "input_tokens": 4402,
+    "output_tokens": 213
+  }
+}

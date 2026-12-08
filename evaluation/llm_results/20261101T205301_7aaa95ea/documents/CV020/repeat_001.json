@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261101T205301_7aaa95ea",
+  "document_id": "CV020",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 70,
+    "work_experience": 100,
+    "projects": 85,
+    "education": 100,
+    "skills": 50,
+    "languages": 50,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The full name, email, and location are preserved accurately. However, the 'weblinks' section has unsupported additions (e.g., 'rendercv' without a URL) and missing platform information for some links. The 'headline' and 'details' fields in the extraction are not present in the reference and are considered unsupported additions.",
+    "projects": "The project names and details are preserved accurately. However, the 'skills' field in the extraction is empty, whereas the reference includes specific skills like 'A100 GPUs' and 'ImageNet', which are omitted.",
+    "skills": "The extraction includes all skill names from the reference, but the 'proficiency' and 'details' fields are missing, which are not present in the reference. This omission reduces the usability of the skill information.",
+    "languages": "The reference has no language information, but the extraction includes 'English' with no proficiency details, which is an unsupported addition."
+  },
+  "overall_score": 75.83,
+  "metrics": {
+    "judge_seconds": 27.354367700056173,
+    "input_tokens": 2921,
+    "output_tokens": 331
+  }
+}

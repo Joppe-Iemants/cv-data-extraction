@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV001",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 30,
+    "work_experience": 60,
+    "projects": 50,
+    "education": 0,
+    "skills": 40,
+    "languages": 20,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction contains significant errors and omissions, including incorrect email formatting, phone number formatting, location inconsistencies, and missing weblinks. Some details are misplaced or altered.",
+    "work_experience": "The extraction preserves most of the job titles and dates but includes incorrect formatting for some details and adds an unnecessary 'skills' field. Some details are prefixed with 'e', which may distort their meaning.",
+    "projects": "The extraction includes most project names and details but has incorrect formatting for dates and adds unnecessary fields like 'client' and 'role'. Some details are prefixed with 'e', which may distort their meaning.",
+    "education": "The extraction is completely empty, despite the reference containing detailed educational information.",
+    "skills": "The extraction merges some skills into a single field and omits others. It also lacks proficiency information, which is present in the reference.",
+    "languages": "The extraction has incorrect proficiency values and formats, and the proficiency type is mismatched. The details field is also incorrectly used."
+  },
+  "overall_score": 33.33,
+  "metrics": {
+    "judge_seconds": 24.169364700035658,
+    "input_tokens": 1589,
+    "output_tokens": 323
+  }
+}

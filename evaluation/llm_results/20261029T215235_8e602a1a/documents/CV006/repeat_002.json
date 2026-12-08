@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261029T215235_8e602a1a",
+  "document_id": "CV006",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 50,
+    "projects": 50,
+    "education": 50,
+    "skills": 0,
+    "languages": 50,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The 'details' field in the extraction contains paraphrased and extended information not present in the reference, which introduces unsupported content.",
+    "work_experience": "The extraction adds skills not present in the reference and includes additional fields like 'client', 'location', and 'duration' that were not in the reference.",
+    "projects": "The extraction changes the name of the project from 'Master Project - PrIMA' to 'Master Thesis' and adds skills not present in the reference.",
+    "education": "The extraction adds qualifications like 'Fullstack Javascript Engineer' and 'Master Project - PrIMA' that were not in the reference, and reorganizes the dates.",
+    "skills": "The extraction adds proficiency and details fields that were not in the reference, and the skills are not fully preserved.",
+    "languages": "The extraction adds proficiency and details fields that were not in the reference, and the language 'English' is not explicitly mentioned in the reference."
+  },
+  "overall_score": 41.67,
+  "metrics": {
+    "judge_seconds": 24.94719640002586,
+    "input_tokens": 3077,
+    "output_tokens": 313
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV038",
+  "repetition": 4,
+  "category_scores": {
+    "personal_information": 90,
+    "work_experience": 0,
+    "projects": null,
+    "education": 100,
+    "skills": null,
+    "languages": null,
+    "certifications": 80,
+    "training": 60
+  },
+  "explanations": {
+    "personal_information": "Full name has a minor error (Grews instead of Crews), but all other personal details are preserved accurately.",
+    "work_experience": "The extraction is empty, while the reference contains a comprehensive list of work experience.",
+    "certifications": "The extraction omits the professional licenses for Texas, California, and Guam, which are present in the reference.",
+    "training": "The extraction omits the internship at Good Samaritan Hospital and the radiology residency at Naval Hospital, while the fellowships are partially misrepresented."
+  },
+  "overall_score": 66,
+  "metrics": {
+    "judge_seconds": 18.53523999999743,
+    "input_tokens": 2709,
+    "output_tokens": 220
+  }
+}

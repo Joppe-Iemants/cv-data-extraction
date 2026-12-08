@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "repair",
+  "run_id": "20261102T162158_c9b0de83",
+  "document_id": "CV018",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 40,
+    "work_experience": 90,
+    "projects": 50,
+    "education": 95,
+    "skills": 0,
+    "languages": 100,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Emails and weblinks are partially corrupted with incorrect formatting. The 'full_name' is preserved, but 'weblinks' have incorrect URLs and platform information.",
+    "work_experience": "Most work experience details are preserved, but the 'skills' field is missing in the extraction, and some details are misplaced.",
+    "projects": "Project names and dates are preserved, but details and skills are missing or misplaced in the extraction.",
+    "education": "Education details are mostly preserved, with minor formatting differences in the dates and details.",
+    "skills": "The extraction completely misrepresents the skills section, grouping them into vague categories without preserving the original skill names."
+  },
+  "overall_score": 62.5,
+  "metrics": {
+    "judge_seconds": 20.756799300026614,
+    "input_tokens": 2234,
+    "output_tokens": 264
+  }
+}

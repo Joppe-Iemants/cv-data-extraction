@@ -1,0 +1,29 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV003",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 70,
+    "work_experience": 40,
+    "projects": 60,
+    "education": 60,
+    "skills": null,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Full name is slightly misspelled (Küster vs. Kuster), headline is missing, and weblinks are not properly formatted with https://.",
+    "work_experience": "Most work experience entries are fabricated or misaligned with the reference, including incorrect employers, roles, and dates. Many details are either missing or misrepresented.",
+    "projects": "Most project names and details are preserved, but some details are missing or misaligned, and some projects are not present in the extraction.",
+    "education": "Some educational details are preserved, but the Master Project - PriMA is incorrectly placed in the education section, and some details are missing or misaligned."
+  },
+  "overall_score": 57.5,
+  "metrics": {
+    "judge_seconds": 22.82560390001163,
+    "input_tokens": 4402,
+    "output_tokens": 233
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV038",
+  "repetition": 4,
+  "category_scores": {
+    "personal_information": 80,
+    "work_experience": 30,
+    "projects": null,
+    "education": 85,
+    "skills": null,
+    "languages": null,
+    "certifications": 50,
+    "training": 0
+  },
+  "explanations": {
+    "personal_information": "The full name is slightly misspelled, and some children's birth dates are incorrect or missing. However, most personal details are preserved accurately.",
+    "work_experience": "The extraction contains many incorrect or fabricated entries, including wrong employers, roles, and locations. Most of the original work experience is either misrepresented or missing.",
+    "education": "The education details are mostly preserved accurately, with minor formatting issues and some missing dates, but all key institutions and qualifications are correctly represented.",
+    "certifications": "Only a few certifications are correctly extracted, while others are misrepresented or missing. The issuer information is also incomplete or incorrect.",
+    "training": "The training section is completely missing from the extraction, despite being present in the reference."
+  },
+  "overall_score": 49,
+  "metrics": {
+    "judge_seconds": 24.6091053999844,
+    "input_tokens": 5510,
+    "output_tokens": 255
+  }
+}

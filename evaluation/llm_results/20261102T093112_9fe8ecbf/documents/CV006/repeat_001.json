@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261102T093112_9fe8ecbf",
+  "document_id": "CV006",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 90,
+    "work_experience": 60,
+    "projects": 0,
+    "education": 85,
+    "skills": 30,
+    "languages": null,
+    "certifications": null,
+    "training": 80
+  },
+  "explanations": {
+    "personal_information": "All key personal information is preserved, but the extraction includes additional details in the 'details' field that were not present in the reference.",
+    "work_experience": "The extraction includes some accurate work experience, but many entries have missing or incorrect details, and some skills are omitted or misrepresented.",
+    "projects": "The reference contains project information, but the extraction is empty, indicating a complete omission.",
+    "education": "Most educational details are preserved, but the extraction includes an additional 'Master Project - PrIMA' entry that was not in the reference.",
+    "skills": "The extraction contains many unsupported or irrelevant skills, and most of the skills from the reference are missing or misrepresented.",
+    "training": "The training entry is mostly preserved, but the extraction includes additional details in the 'details' field that were not present in the reference."
+  },
+  "overall_score": 57.5,
+  "metrics": {
+    "judge_seconds": 25.01145250000991,
+    "input_tokens": 3101,
+    "output_tokens": 291
+  }
+}

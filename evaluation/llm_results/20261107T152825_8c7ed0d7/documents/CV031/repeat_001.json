@@ -1,0 +1,32 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV031",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 0,
+    "projects": 0,
+    "education": 0,
+    "skills": 50,
+    "languages": 50,
+    "certifications": 50,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction omits the headline, location, and weblinks, and incorrectly places 'she/her' under headline instead of details. The full name is capitalized differently, and weblink URLs are corrupted.",
+    "work_experience": "The extraction is completely empty, missing all work experience details, which is a critical omission.",
+    "projects": "The extraction is completely empty, missing all project details, which is a critical omission.",
+    "education": "The extraction is completely empty, missing all education details, which is a critical omission.",
+    "skills": "The extraction includes all skill names but adds unsupported proficiency data not present in the reference. The reference lists skills without proficiency levels.",
+    "languages": "The extraction includes all language names but adds unsupported proficiency data with numeric values not present in the reference.",
+    "certifications": "The extraction includes all certification names and issuers but incorrectly sets the date for 'Certified Kubernetes Administrator' to 2022 instead of 2022 (same value), and omits the issuer for one certification."
+  },
+  "overall_score": 28.57,
+  "metrics": {
+    "judge_seconds": 30.29230309999548,
+    "input_tokens": 3821,
+    "output_tokens": 341
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261102T093112_9fe8ecbf",
+  "document_id": "CV009",
+  "repetition": 2,
+  "category_scores": {
+    "personal_information": 95,
+    "work_experience": 90,
+    "projects": 0,
+    "education": 85,
+    "skills": 80,
+    "languages": 100,
+    "certifications": null,
+    "training": 95
+  },
+  "explanations": {
+    "personal_information": "All key personal information is preserved, but the phone number has some masking differences, and the 'weblinks' platform fields have minor formatting differences.",
+    "work_experience": "The extraction preserves the main details of the work experience, but it omits the original employer names (e.g., 'University of Bremen' is replaced with 'UB'), and the 'dates' format is standardized, which is acceptable.",
+    "projects": "The reference contains a project entry, but the extraction is empty, indicating a complete omission of project information.",
+    "education": "The extraction includes most of the education details, but it omits the 'Semester Abroad' entry and incorrectly places the 'Bachelor Studies' start date as a start date rather than a start date with an end date.",
+    "skills": "The extraction includes most of the skills, but it merges 'HTML' and 'CSS' into 'HTML/CSS', and it omits the 'Research', 'Consulting', 'Projects', and 'Design' skills.",
+    "training": "The training entry is preserved with the correct date format, but the 'provider' field is missing, which is not a major issue."
+  },
+  "overall_score": 77.86,
+  "metrics": {
+    "judge_seconds": 28.575216899975203,
+    "input_tokens": 1771,
+    "output_tokens": 378
+  }
+}

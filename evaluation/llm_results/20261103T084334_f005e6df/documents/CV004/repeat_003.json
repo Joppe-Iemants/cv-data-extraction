@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261103T084334_f005e6df",
+  "document_id": "CV004",
+  "repetition": 3,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 0,
+    "projects": 0,
+    "education": 0,
+    "skills": 0,
+    "languages": null,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "Emails and phones are missing from the extraction, and details are misplaced as URLs and contact info.",
+    "work_experience": "The extraction is empty, while the reference contains multiple work experience entries.",
+    "projects": "The extraction is empty, while the reference contains a project entry.",
+    "education": "The extraction is empty, while the reference contains multiple education entries.",
+    "skills": "The extraction is empty, while the reference contains multiple skill entries."
+  },
+  "overall_score": 10,
+  "metrics": {
+    "judge_seconds": 15.315334599989,
+    "input_tokens": 1319,
+    "output_tokens": 198
+  }
+}

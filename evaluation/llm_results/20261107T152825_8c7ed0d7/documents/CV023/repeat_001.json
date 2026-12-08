@@ -1,0 +1,30 @@
+{
+  "model": "qwen3:8b",
+  "prediction_source": "original",
+  "run_id": "20261107T152825_8c7ed0d7",
+  "document_id": "CV023",
+  "repetition": 1,
+  "category_scores": {
+    "personal_information": 50,
+    "work_experience": 85,
+    "projects": 70,
+    "education": 95,
+    "skills": 50,
+    "languages": 100,
+    "certifications": null,
+    "training": null
+  },
+  "explanations": {
+    "personal_information": "The extraction omits 'location' and includes incorrect phone number '9', while 'weblinks' are misrepresented. Some details are present but not fully aligned with the reference.",
+    "work_experience": "Most work experience details are preserved, but the extraction omits 'dates' and 'client' fields, and some details are slightly rephrased or missing minor information.",
+    "projects": "The extraction omits 'dates' and 'skills' for some projects, and some details are rephrased or missing minor information.",
+    "education": "The extraction accurately preserves most educational details, with minor additions like 'duration' that are not in the reference but do not distort the meaning.",
+    "skills": "The extraction reorganizes and groups skills into categories, which is not present in the reference, and omits some specific skills like 'multi-agent RL'."
+  },
+  "overall_score": 75,
+  "metrics": {
+    "judge_seconds": 25.372342899965588,
+    "input_tokens": 2793,
+    "output_tokens": 308
+  }
+}
