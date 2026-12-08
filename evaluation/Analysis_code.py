@@ -1,6 +1,7 @@
 """Plot timing and structured-fact F1 for the archived extraction runs."""
 
 import json
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 from statistics import mean
@@ -10,7 +11,12 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import FormatStrFormatter, LogLocator
 
 
-ROOT = Path(__file__).resolve().parents[1]
+# Allow notebook imports without setting PYTHONPATH.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+
+from cv_extraction.paths import PATHS, attempt_path
+
+
 LABELS = {
     "20261029T215235_8e602a1a": "Native text",
     "20261030T234809_f3750d98": "Vision · combined optimizations",
@@ -28,7 +34,7 @@ def _read_json(path):
 
 
 def _archived_runs():
-    manifest = _read_json(ROOT / "data" / "manifest.json")
+    manifest = _read_json(PATHS.manifest)
     return manifest["archived_runs"].items()
 
 
@@ -58,7 +64,7 @@ def _has_successful_repair(attempt):
 
 
 def _usable_extraction_reports(run):
-    folder = ROOT / "data" / run["path"]
+    folder = PATHS.data / run["path"]
     for path in (folder / "documents").glob("*/repeat_*/report.json"):
         report = _read_json(path)
         if report["status"] in {"completed", "success"}:
@@ -123,7 +129,7 @@ def _add_cv_category_legend(ax, legend_handles):
 
 def plot_cv_extraction_times():
     """Show one timing dot per CV and archived configuration."""
-    manifest = _read_json(ROOT / "data" / "manifest.json")
+    manifest = _read_json(PATHS.manifest)
     runs = list(manifest["archived_runs"].items())
     categories = {document["id"]: document["category"] for document in manifest["documents"]}
     legend_handles = {}
@@ -196,7 +202,7 @@ def plot_average_accuracy():
     """Show pooled structured-fact F1 with scored-attempt coverage."""
     rows = []
     for run_id, run in _archived_runs():
-        path = ROOT / "evaluation" / "results" / run_id / "summary.json"
+        path = PATHS.mathematical_results / run_id / "summary.json"
         value = None
         annotation = "Evaluation missing"
         if path.is_file():
@@ -217,7 +223,7 @@ def plot_average_accuracy():
 
 
 def _cv_accuracy_scores(run_id):
-    reports = ROOT / "evaluation" / "results" / run_id / "documents"
+    reports = PATHS.mathematical_results / run_id / "documents"
     counts_by_cv = defaultdict(Counter)
     for path in sorted(reports.glob("*/repeat_*.json")):
         report = _read_json(path)
@@ -237,7 +243,7 @@ def _cv_accuracy_scores(run_id):
 
 def plot_cv_accuracy():
     """Show one pooled structured-fact F1 score per CV and configuration."""
-    manifest = _read_json(ROOT / "data" / "manifest.json")
+    manifest = _read_json(PATHS.manifest)
     runs = list(manifest["archived_runs"].items())
     categories = {document["id"]: document["category"] for document in manifest["documents"]}
     legend_handles = {}
@@ -337,7 +343,7 @@ def plot_execution_outcomes():
 
 def plot_cv_execution_outcomes():
     """Show the outcome mix for each planned CV in each archived run."""
-    manifest = _read_json(ROOT / "data" / "manifest.json")
+    manifest = _read_json(PATHS.manifest)
     runs = list(manifest["archived_runs"].items())
     categories = {document["id"]: document["category"] for document in manifest["documents"]}
     initials = {
@@ -416,7 +422,7 @@ def _error_type(error):
 
 
 def _execution_errors_by_cv(run, *, include_repairs=False):
-    folder = ROOT / "data" / run["path"]
+    folder = PATHS.data / run["path"]
     counts_by_cv = defaultdict(Counter)
     for path in (folder / "documents").glob("*/repeat_*/report.json"):
         report = _read_json(path)
@@ -472,7 +478,7 @@ def plot_execution_errors():
 
 def plot_cv_execution_errors(*, include_repairs=False):
     """Show recorded error types and PDF page counts for each CV and configuration."""
-    manifest = _read_json(ROOT / "data" / "manifest.json")
+    manifest = _read_json(PATHS.manifest)
     runs = list(manifest["archived_runs"].items())
     pages = {doc["id"]: doc["page_count"] for doc in manifest["documents"]}
     cv_ids = sorted({cv_id for _, run in runs for cv_id in run["document_attempts"]})
@@ -526,7 +532,7 @@ def show_cv_json(run_id, cv_id, repetition=1):
     if not 1 <= repetition <= run["repetitions_per_document"]:
         raise ValueError(f"Choose a repetition from 1 to {run['repetitions_per_document']}.")
 
-    folder = ROOT / "data" / run["path"]
+    folder = PATHS.data / run["path"]
     config = _read_json(folder / "config.json")
     stage = next((stage["name"] for stage in reversed(config["stages"])
                   if stage["method"] in {"llm_structuring", "vlm_structuring"}), None)
@@ -534,7 +540,7 @@ def show_cv_json(run_id, cv_id, repetition=1):
         print(f"Run {run_id} has no CV structuring stage.")
         return
 
-    attempt = folder / "documents" / cv_id / f"repeat_{repetition:03d}"
+    attempt = attempt_path(folder, cv_id, repetition)
     output = attempt / stage / "extraction.json"
     if not output.is_file():
         report = attempt / "report.json"

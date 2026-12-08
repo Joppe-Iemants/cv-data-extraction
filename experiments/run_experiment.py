@@ -13,8 +13,7 @@ from cv_extraction.storage import save_json
 from cv_extraction.config import select_split, validate_stages
 from cv_extraction.monitoring.reporting import build_document_summaries
 from cv_extraction.monitoring.hardware import capture_hardware
-
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+from cv_extraction.paths import PATHS, PROJECT_ROOT, attempt_path
 
 
 def git_output(*arguments):
@@ -57,8 +56,7 @@ def prepare_config(config_path: Path) -> dict:
 
     # Incase of rerun this gets skipped(because the config will already contain inputs)
     if "inputs" not in config:
-        manifest_path = PROJECT_ROOT / "data" / "manifest.json"
-        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        manifest = json.loads(PATHS.manifest.read_text(encoding="utf-8"))
 
         documents = manifest["documents"]
 
@@ -67,7 +65,7 @@ def prepare_config(config_path: Path) -> dict:
         if split_name is not None:
             documents = select_split(
                 documents,
-                PROJECT_ROOT / "data" / "splits.json",
+                PATHS.splits,
                 split_name
             )
 
@@ -113,7 +111,7 @@ def prepare_config(config_path: Path) -> dict:
         config["inputs"] = []
 
         for document in documents:
-            path = PROJECT_ROOT / "data" / document["file"]
+            path = PATHS.data / document["file"]
 
             if not path.is_file():
                 raise FileNotFoundError(f"Selected PDF is missing: {document['id']} at {path}")
@@ -180,7 +178,7 @@ def main():
     )
     environment = capture_environment()
     
-    run_directory = PROJECT_ROOT / "results" / run_id
+    run_directory = PATHS.extraction_results / run_id
     run_directory.mkdir(parents=True, exist_ok=False)
 
     save_json(run_directory / "config.json", config)
@@ -192,12 +190,7 @@ def main():
         pdf_path = PROJECT_ROOT / document["file"]
 
         for repetition in range(1, config["repetitions"] + 1):
-            output_directory = (
-                run_directory
-                / "documents"
-                / document["id"]
-                / f"repeat_{repetition:03d}"
-            )
+            output_directory = attempt_path(run_directory, document["id"], repetition)
             def on_stage_finished(stage_report, output):
                 save_stage(
                     output_directory,

@@ -7,6 +7,7 @@ from pathlib import Path
 
 from pydantic import ValidationError
 
+from ...paths import ProjectPaths, attempt_path
 from ...schemas import RawCV
 from ...storage import save_json
 from ..categories import CATEGORIES
@@ -14,7 +15,6 @@ from .scoring import COUNTS, evaluate, metrics
 from ...extraction.registry import STAGE_METHODS
 
 VERSION = "1.5"
-ROOT = Path(__file__).resolve().parents[4]
 
 def read_json(path):
     return json.loads(path.read_text(encoding="utf-8-sig"))
@@ -23,10 +23,11 @@ def read_json(path):
 def resolve_run(root, manifest, run_id):
     if Path(run_id).name != run_id or run_id in {".", ".."}:
         raise ValueError("Run IDs must be folder names.")
-    active = root / "results" / run_id
+    paths = ProjectPaths(root)
+    active = paths.extraction_results / run_id
     selected = manifest.get("archived_runs", {}).get(run_id, {})
-    saved = root / "data" / selected.get("path", f"archived_runs/{run_id}")
-    if not saved.resolve().is_relative_to((root / "data").resolve()):
+    saved = paths.data / selected["path"] if "path" in selected else paths.archived_runs / run_id
+    if not saved.resolve().is_relative_to(paths.data.resolve()):
         raise ValueError("Archived-run paths must stay within data.")
     candidates = [path for path in (active, saved) if (path / "config.json").is_file()]
     if not candidates:
@@ -53,11 +54,12 @@ def repaired_prediction(attempt, attempt_report, stage_name):
 
 
 def evaluate_run(root, run_id, overwrite=False):
-    manifest = read_json(root / "data/manifest.json")
+    paths = ProjectPaths(root)
+    manifest = read_json(paths.manifest)
     run_dir = resolve_run(root, manifest, run_id)
     config_path = run_dir / "config.json"
     config = read_json(config_path)
-    destination = root / "evaluation/results" / run_id
+    destination = paths.mathematical_results / run_id
     if destination.exists() and not overwrite:
         raise FileExistsError(f"{destination} already exists. Use --overwrite to replace it.")
     reports, references = [], {}
@@ -67,7 +69,7 @@ def evaluate_run(root, run_id, overwrite=False):
     for document in config["inputs"]:
         cv_id = document["id"]
         entry = catalog.get(cv_id)
-        ref_path = root / "data" / (entry or {}).get("path", f"references/{cv_id}.json")
+        ref_path = paths.data / (entry or {}).get("path", f"references/{cv_id}.json")
         reference, reference_error = None, None
         if not entry or not ref_path.exists():
             reference_error = "missing_reference"
@@ -80,7 +82,7 @@ def evaluate_run(root, run_id, overwrite=False):
         if ref_path.exists():
             references.setdefault(cv_id, {})["path"] = str(ref_path.relative_to(root))
         for repetition in range(1, config["repetitions"] + 1):
-            attempt = run_dir / "documents" / cv_id / f"repeat_{repetition:03d}"
+            attempt = attempt_path(run_dir, cv_id, repetition)
             report = {"document_id": cv_id, "repetition": repetition, "overall": None}
             attempt_report = read_json(attempt / "report.json") if (attempt / "report.json").exists() else {}
             repair_path = repaired_prediction(attempt, attempt_report, stage_name)
@@ -132,6 +134,7 @@ def evaluate_run(root, run_id, overwrite=False):
                "overall": metrics(totals), "categories": {k: metrics(v) for k, v in category_totals.items()}}
     save_json(destination / "config.json", settings)
     for report in reports:
-        save_json(destination / "documents" / report["document_id"] / f"repeat_{report['repetition']:03d}.json", report)
+        report_path = attempt_path(destination, report["document_id"], report["repetition"]).with_suffix(".json")
+        save_json(report_path, report)
     save_json(destination / "summary.json", summary)
     return summary

@@ -5,9 +5,8 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from ..extraction.registry import STAGE_METHODS
+from ..paths import PROJECT_ROOT, ProjectPaths, attempt_path
 from ..schemas import RawCV
-
-ROOT = Path(__file__).resolve().parents[3]
 
 
 @dataclass(frozen=True)
@@ -17,7 +16,7 @@ class CVPair:
     extraction_source: str
 
 
-def load_cv_pair(run_id: str, cv_id: str, repetition: int, *, root: Path = ROOT) -> CVPair:
+def load_cv_pair(run_id: str, cv_id: str, repetition: int, *, root: Path = PROJECT_ROOT) -> CVPair:
     """Load one CV pair. For a batch, reuse an ArchivedRun instance."""
     archive = ArchivedRun(run_id, root=root)
     return archive.load_pair(cv_id, repetition)
@@ -26,9 +25,10 @@ def load_cv_pair(run_id: str, cv_id: str, repetition: int, *, root: Path = ROOT)
 class ArchivedRun:
     """Read the manifest and configuration once for all attempts in a run."""
 
-    def __init__(self, run_id: str, *, root: Path = ROOT):
-        self._data_dir = (root / "data").resolve()
-        manifest = read_json(self._data_dir / "manifest.json")
+    def __init__(self, run_id: str, *, root: Path = PROJECT_ROOT):
+        paths = ProjectPaths(root)
+        self._data_dir = paths.data.resolve()
+        manifest = read_json(paths.manifest)
         archive = manifest["archived_runs"].get(run_id)
         if archive is None:
             raise ValueError(f"Unknown archived run: {run_id}")
@@ -51,7 +51,7 @@ class ArchivedRun:
         if not 1 <= repetition <= self.repetitions:
             raise ValueError(f"Choose a repetition from 1 to {self.repetitions}.")
 
-        attempt_dir = self.directory / "documents" / cv_id / f"repeat_{repetition:03d}"
+        attempt_dir = attempt_path(self.directory, cv_id, repetition)
         extraction_path, extraction_source = self._find_extraction(attempt_dir)
         reference_path = self._find_reference(cv_id)
 

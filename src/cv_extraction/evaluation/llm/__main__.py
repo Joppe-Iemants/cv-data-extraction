@@ -3,15 +3,13 @@
 import argparse
 from statistics import mean
 
+from ...paths import PATHS, attempt_path
 from ...storage import save_json
-from ..inputs import ROOT, ArchivedRun
+from ..inputs import ArchivedRun
 from .judge import DEFAULT_JUDGE_MODEL, judge_cv
 
-RESULTS_DIR = ROOT / "evaluation" / "llm_results"
-
-
 def _score_attempt(run_id, cv_id, repetition, pair):
-    destination = RESULTS_DIR / run_id / "documents" / cv_id / f"repeat_{repetition:03d}.json"
+    destination = attempt_path(PATHS.llm_results / run_id, cv_id, repetition).with_suffix(".json")
     scores, explanations, timing = judge_cv(pair.reference, pair.extraction)
     applicable_scores = [score for score in scores.values() if score is not None]
     overall_score = round(mean(applicable_scores), 2) if applicable_scores else None
